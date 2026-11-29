@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: ""
+    url: "https://ilook.epg.one/GFGDU5GN37YRF8"
   },
    {
     url: "http://iptv.910501.xyz/"
