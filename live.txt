@@ -1,508 +1,523 @@
-#更新时间：2026/11/30 10:45:07
+#更新时间：2026/11/30 12:10:32
 抖音直播,#genre#
-iz（国一火舞） - 国服火舞婉儿/巅峰宝石/2000分以下净胜2把,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120529724675195753_hiquhd5/index.m3u8?expire=1796640047&sign=e007c615ffb586135496d98297e25779&volcSecret=e007c615ffb586135496d98297e25779&volcTime=1796640047&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-ZcVmu1
-都亭夷🔆 - 听琴，静心,http://pull-hls-q1.douyincdn.com/third/stream-120529366714417981_uhd5/playlist.m3u8?keeptime=00093a80&wsSecret=9548b7683885ddefbe9edadd4282abe1&wsTime=6b0d52af&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-ccGlwe
-老杨头八点偷菜 - 免费洗地教程 出840....,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696990599662273356.m3u8?expire=1796640047&sign=2495bcb705c73d57d000685159cdc388&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-8VygGZ
-ice - 挑战单排五连胜,http://pull-hls-l11.douyincdn.com/game/stream-696989517602095903.m3u8?expire=1796640047&sign=1675b31bf9eaa90b2552bbe92a78c3fb&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-cZEQHd
-易妹（海斗版） - 难道真是碗里挑一的添柴,http://pull-t5.douyincdn.com/thirdgame/stream-7713906593772899087_hiquhd5/index.m3u8?expire=1796640047&sign=7bfa30c67a4e1fca7d895f8468f7ded9&volcSecret=7bfa30c67a4e1fca7d895f8468f7ded9&volcTime=1796640047&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-gaGf2a
-𝑇.麦麦ᵐ🌾 - 𝑇.麦麦ᵐ🌾正在直播,http://pull-hls-q1.douyincdn.com/thirdgame/stream-408760234513269566/playlist.m3u8?keeptime=00093a80&wsSecret=88be269fbbf4e6eaf5ed32edd492b137&wsTime=6b0d52af&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-qzQWGF
-卷卷茶 - 播给某个吃醋大王看,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120529652866614121/index.m3u8?expire=1796640047&sign=a3b2dc606c5f75f0b133f8ac3d5d490a&volcSecret=a3b2dc606c5f75f0b133f8ac3d5d490a&volcTime=1796640047&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-2ysaAD
-月下（第五人格） - 万场约瑟夫/逆风教学/思路清晰,http://pull-hls-t13.douyincdn.com/thirdgame/stream-696990239142970171_hiquhd5.m3u8?expire=1796640047&sign=01b4eb1bac42b6686f57876a143ccadf&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-rW8oNT
-贝贝（地铁逃生） - 陪我打一万场地铁  好不好,http://pull-hs-f5.flive.douyincdn.com/game/stream-696990078755930910/index.m3u8?expire=1796640047&sign=13064269bd4cfe57384266679baab6c3&volcSecret=13064269bd4cfe57384266679baab6c3&volcTime=1796640047&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-20261130184046F85B2281E19DAAF5B42B-X3eDJl
-良心24h对掏房 - 对掏来   我开卡,http://pull-hs-f5.flive.douyincdn.com/game/stream-120529587107791646/index.m3u8?expire=1796640047&sign=fcbf2a211acf5e7d68dab607a4d51c11&volcSecret=fcbf2a211acf5e7d68dab607a4d51c11&volcTime=1796640047&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261130184046F85B2281E19DAAF5B42B-ruZZ4q
-包包QuQ ᶞᵀᴮ - 重生之我是主播（小奶团）,http://pull-hls-l11.douyincdn.com/thirdgame/stream-408759998490870604.m3u8?expire=1796640047&sign=3a93eb3334a4d484e9c1cb3822e1b72f&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-HXS30J
-天霸龙猫577（三角洲行动） - 买命速通5AW  天才德穆兰+GTI超人（超级总监）,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-120529435437302538_hiquhd5/index.m3u8?expire=1796640047&sign=7056a5adda681f3f9ea4fc9d897eb4e9&volcSecret=7056a5adda681f3f9ea4fc9d897eb4e9&volcTime=1796640047&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-HPUBJg
-琴酒（和平精英） - 海岛最猛最温柔最耐心带粉主播,http://pull-t5.douyincdn.com/thirdgame/stream-408759613092004667_hiquhd5/index.m3u8?expire=1796640047&sign=8ebf72d574a9391af37813cb1f0b1946&volcSecret=8ebf72d574a9391af37813cb1f0b1946&volcTime=1796640047&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-PAQNgB
-牢李 - 辅助的王,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408760106876666729/index.m3u8?expire=1796640047&sign=02da7f2fbd703787da513290fd3c3b4f&volcSecret=02da7f2fbd703787da513290fd3c3b4f&volcTime=1796640047&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-3us96B
-手机智能灸 - 生物电小黑膏设备源头工厂正在直,http://pull-hls-l6.douyincdn.com/stage/stream-120529394971181087/index.m3u8?k=5e01176831058c39&t=1796640047&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-ZI4Hlu
-甜CC - 电子榨菜已就位,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696990520405394186_hiquhd5/index.m3u8?expire=1796640047&sign=2ea657b46131dd7411c5daef41681ada&volcSecret=2ea657b46131dd7411c5daef41681ada&volcTime=1796640047&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-E1bV6A
-爆爆壳 - 我的世界消灭僵尸！！！！,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120529350678020940.m3u8?expire=1796640047&sign=35fd977d8d3fe17008c0b7d230a34f5d&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261130184046F85B2281E19DAAF5B42B-h7P6En
-王者荣耀不语（夏洛特） - 历史w7绝活夏洛特，还是骚扰野怪最自在,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120529691864728425/index.m3u8?expire=1796640047&sign=484161908b0b881731e743f9c0742c72&volcSecret=484161908b0b881731e743f9c0742c72&volcTime=1796640047&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-ar3Xd8
-粥子（国服安琪拉） - 小国安琪拉，巅峰一路碾压,http://pull-cold-f5.douyincdn.com/thirdgame/stream-120529729982563177_hiquhd5/index.m3u8?expire=1796640047&sign=38f97a25b13727eb582e805b4a41d2a5&volcSecret=38f97a25b13727eb582e805b4a41d2a5&volcTime=1796640047&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-uUDlGA
-yez（三角洲行动） - AZ3跑刀讲师，绝密核电站混烟大王，挑战完成100个天才鼠鼠,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696990579866469196_hiquhd5.m3u8?expire=1796640047&sign=9f7f91fb4ee2ff58f57b9e38334baf86&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184046F85B2281E19DAAF5B42B-DdfNOc
-韩娇儿🔥和平精英 - 纯经典温柔甜妹/温柔说话不压力/带粉天花板,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120529724212773708_hiquhd5.m3u8?expire=1796640048&sign=d066d16f952afffed0edb8639c290c07&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184047D74F542B722E485E6F52-r9OQMe
-张之维 - 斩尽世间天骄,http://pull-hls-t13.douyincdn.com/thirdgame/stream-120529790784242491.m3u8?expire=1796640048&sign=279eb290af0c40447d7f2fa4113fe892&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261130184047D74F542B722E485E6F52-Bn6Pr1
-冬冬（国服女野王） - 国服百段女野王/1万8分国服女韩信/在线带粉胜率99%/能走路就能赢,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120529601872003916.m3u8?expire=1796640048&sign=a4636f84c4b2de487c7ad78d7dd6cb9b&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-20261130184047D74F542B722E485E6F52-7azh2d
-小辞（无畏契约） - 赋能带队带粉1t4/圆梦粉丝超凡/新粉体验,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-408760228343710474/index.m3u8?expire=1796640048&sign=cc9eca7fa1dca21391b7c6fc75ca7810&volcSecret=cc9eca7fa1dca21391b7c6fc75ca7810&volcTime=1796640048&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261130184047D74F542B722E485E6F52-332mx6
+兔美姨（三角洲行动） - 兔美姨（三角洲行动）正在直播,http://pull-t3.douyincdn.com/thirdgame/stream-120529998685406011.m3u8?auth_key=1796643524-0-0-f23562845a6f63a9320dcaa3a31d328f&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-lAYKZZ
+逸伦（12.3生日版） - 冲双s台球手,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-408760336190014218_hiquhd5/index.m3u8?expire=1796645324&sign=9112a26948f18fcd06d7e64418a1bc8d&volcSecret=9112a26948f18fcd06d7e64418a1bc8d&volcTime=1796645324&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-DrOihk
+苟分大队 - 苟分大队正在直播,http://pull-hls-l1.douyincdn.com/game/stream-696990628310155317/playlist.m3u8?keeptime=00093a80&wsSecret=831b35430facd6ff7ba517cf4f108af3&wsTime=6b0d674c&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-2cMnUk
+子杰 杰西（地铁逃生） - 地铁免费扶贫主播,http://pull-hls-l11.douyincdn.com/thirdgame/stream-408760512403473228_hiquhd5.m3u8?expire=1796645324&sign=5802ef465ba2ac668c786890d8be46d4&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-K2KdFE
+小明阿甘工作室（仙阁大杰） - 万象棋最高的山白歌三分，学会轻松上6000分,http://pull-cold-f5.douyincdn.com/thirdgame/stream-408760474154828649/index.m3u8?expire=1796645324&sign=3a13e36e6c18bb6bea3bbbda09e11134&volcSecret=3a13e36e6c18bb6bea3bbbda09e11134&volcTime=1796645324&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-VOZm6C
+戟戏（墨守重度依赖） - 新赛季快速开荒,http://pull-hs-f5.flive.douyincdn.com/game/stream-696990947486466846/index.m3u8?expire=1796645324&sign=957e4568d1c8af917523a79cb9d8976e&volcSecret=957e4568d1c8af917523a79cb9d8976e&volcTime=1796645324&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-M7jPxn
+小年（和平精英） - 新人主播/多赛季战神/战神带队猛猛吃鸡加分/速过晋级赛,http://pull-t3.douyincdn.com/thirdgame/stream-120530204733735739_hiquhd5.m3u8?auth_key=1796643524-0-0-10d14232286e6de5deb9937adbf1bbb2&exp_hrchy=c1&arch_hrchy=c1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-72JmuU
+墨龟💢（只玩T1辅） - 哈啰龟蜜，你来啦?~,http://pull-hls-q13.douyincdn.com/thirdgame/stream-696990465039795006.m3u8?expire=1796645324&sign=9d8cbb30dd6157f042146e0f204b6086&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-wgr11v
+月亮sup - 抖音第一辅助,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696990729114485580.m3u8?expire=1796645324&sign=59dbbc508a4b5b242bacbfc5bc92e2a8&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-uwW76m
+牢赵（三角洲行动） - 潮汐监狱跑刀教学，挑战新赛季天才鼠鼠，地图讲解,http://pull-hls-q26.douyincdn.com/thirdgame/stream-696990679580541758_hiquhd5.m3u8?expire=6b16a1cc&sign=d0ee4b043dbb3379f37691df55016e44&major_anchor_level=common&exp_hrchy=h1&arch_hrchy=h1&t_id=037-202611302008439030492885AD2CD51E79-QBhzXP
+老黑狙击手 - 海岛狙神/海岛骑兵,http://pull-t3.douyincdn.com/thirdgame/stream-120529747430605627_hiquhd5.m3u8?auth_key=1796643524-0-0-a6f54ae65e1aaf1e286b592e82b2599f&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-BfwxnY
+蜗牛🐌🐌 - 双马尾背带裤，我叫蜗牛你记住,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696990806286533386_uiquhd5/index.m3u8?expire=1796645324&sign=7cedd3bb8453aac94e2ddff272f47e31&volcSecret=7cedd3bb8453aac94e2ddff272f47e31&volcTime=1796645324&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-UbjNfT
+老被动（地铁防炸版） - 打架打不过 速刷刷不着,http://pull-cold-f5.douyincdn.com/thirdgame/stream-696990962111480681_hiquhd5/index.m3u8?expire=1796645324&sign=8f6a826d9a12604e0f72bcf3f14bf8ce&volcSecret=8f6a826d9a12604e0f72bcf3f14bf8ce&volcTime=1796645324&exp_hrchy=c1&major_anchor_level=common&arch_hrchy=c1&t_id=037-202611302008439030492885AD2CD51E79-GagwXM
+松许大剑豪 - 松许大剑豪正在直播,http://pull-hs-f5.flive.douyincdn.com/third/stream-696990948553654955_uhd5/index.m3u8?expire=1796645324&sign=4c3b598b73b2187396bc16f0cdec9b39&volcSecret=4c3b598b73b2187396bc16f0cdec9b39&volcTime=1796645324&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-z1u4fL
+骚球dnf帐号 - 鉴定你就来,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-408760577645347594/index.m3u8?expire=1796645324&sign=5401e9970f58a3398d782815159100d3&volcSecret=5401e9970f58a3398d782815159100d3&volcTime=1796645324&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-1hBbWL
+林昕晴 - 抽幸运观众 不玩也抽,http://pull-hls-l11.douyincdn.com/game/stream-696990534690931487.m3u8?expire=1796645324&sign=4a9fea1f751ae1012b49c43e81eb3ae6&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-3UavOZ
+坝王（恩师司琛） - 新人主播第一次开播,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-408760261220500234/index.m3u8?expire=1796645324&sign=0319145dcda44a001d039b66698c4f2c&volcSecret=0319145dcda44a001d039b66698c4f2c&volcTime=1796645324&arch_hrchy=w1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-34Xdtk
+CF夏佐 - 明天更新了，再玩一把,http://pull-q3.douyincdn.com/thirdgame/stream-120530047270650686_uiquhd5.m3u8?auth_key=1796643524-0-0-b88fb20c1487c116b0f4051a5ff1e72e&arch_hrchy=h1&exp_hrchy=h1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-rTv681
+山泽（第五人格版） - 可以只看我吗,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120530060827427660.m3u8?expire=1796645324&sign=aaa64355bafc7f1b82dbeeb681759732&major_anchor_level=common&arch_hrchy=c1&exp_hrchy=c1&t_id=037-202611302008439030492885AD2CD51E79-f4zf3e
+浅念（20405哪吒） - 稳个标,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-408759826621399818_hiquhd5/index.m3u8?expire=1796645324&sign=9ab584cb096131bc470dcd386a96f28c&volcSecret=9ab584cb096131bc470dcd386a96f28c&volcTime=1796645324&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611302008439030492885AD2CD51E79-Z9EIg9
+小离（大国阿离） - 巅峰最高2458，大国阿离，中路万花筒,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120530000023389004.m3u8?expire=1796645325&sign=3b263b349fe7d01f0b6ff82ed558f012&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026113020084479CBDE0C8BE314072F02-R6YIc6
+白鸟愚你勘日落 - 纯爱流愚人金,http://pull-hls-l1.douyincdn.com/game/stream-408760094186274869/playlist.m3u8?keeptime=00093a80&wsSecret=2862ff64e05efd7dd98d1d15276ef7bf&wsTime=6b0d674d&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-2026113020084479CBDE0C8BE314072F02-nBoEw9
+梓心 - 安静享受国服李白极致手法,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696990726690177868_hiquhd5.m3u8?expire=1796645325&sign=539d99adbb062b88bedcd978d35f0f9a&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026113020084479CBDE0C8BE314072F02-CvLkQg
+熊熊奕 - 文静河童,http://pull-t3.douyincdn.com/thirdgame/stream-120529849103156027.m3u8?auth_key=1796643525-0-0-8fa42d05cc0e83a53788c2e5df0cfc9b&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-2026113020084479CBDE0C8BE314072F02-Th7jRM
 快手直播,#genre#
-A 🔥玛莉🔥🐰🐰? - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/i8ErcsjROKM_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=4bf53d0f3bcbc32df5f56c12d3b41ad7&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-美娜🔥才艺 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/MWpgDjBiTI8_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=e8a9caa8913f9189125bd88bf0392d86&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-燕子🍀230🍀 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YWhXUrObpE0_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=f4106a3adb631957b109fe08c711fddc&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-山子--不啻微芒 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/4CArN8h5jFE_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=f60f753893b17eb441542ab4d6f2d037&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-爱黎宝吖 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/01RE5xVO1dU_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=9b914d676e3fe43d7b25bbb08f5ae618&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-小龙女【忧郁集团】 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YqovO53cdw4_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=eba5ff7a2fa271b5b08ae3288d47eeeb&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-小晨晨😜搞笑日常 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YZrei5Ot4Hg_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=e566c256464cf4624be26b0eddc7497a&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-坐大奔的玉芬 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/D1HyiDad88g_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=c02b86775646acf828f6c9b42edbd2a2&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-张默冉 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/-K3E6PQCJL8_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=a59d47896c2623d85e60484ef35c9bca&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-火凤凰 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/de7jdMSQjw8_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=ecb38f576ef62d617287ea71514014c0&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-辽宁晴宝 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/kvYyTR-Bg10_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=39415dbd42c1c793b97a9f2b4c4ac4da&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-宋暖🐯 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/ES9txzuAutg_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=914529ede5c022ff181a8323aa212dfc&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
-yuan🐰 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/QRSAL2NHRSE_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=e8dbb4279fe16f3a7f0455bca2eac992&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-单身二丫 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/WG6QOZlCpys_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=f1f5f1f20caa42166f7df8ac8d352cb2&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-文宝·2026不忘初心 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Z1q8G75o0ls_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=a78664b4e54cc2ddcffcf827a109dc4a&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-HS-越南燕 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/SXS2QOYUenI_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=7b70c505a75c95eca4c09249e405712e&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-青 柠 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/PMFS_r85boc_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=28808bc3e6ee394b483576b1a522a510&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-光点Koi - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/TQMTcxHssZg_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=eefe0a8f0cab2e29e6f779d774de5084&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-金魚儿 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/nBHm-DiVx6Q_ShowAvcHdL0-AuditAvcOriginL3.flv?hwTime=6b0ea431&hwSecret=f9f5d6b04a05a232629c1c4cd569c98b&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&srcStrm=nBHm-DiVx6Q&ss=s23&tfc_buyer=0
-妮宝宝很温柔💋 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/jQtDODMKVXM_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=b656ab41dfbf079bb64b4f801ffe821c&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-妙妙 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/W4Yc5uVqONA_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=08d818a01d9da2a459045909d0d2624f&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-阳阳 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/O86iiuL5cOc_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=de4ab0c4a1c55577e51f4c71461ed297&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-平安18560 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/JjnEwXcWNwk_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=f97e911ab41078f11499afbcef3a4861&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-珑亦菲 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/IOOMKdGZYHE_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=4dd20644cb4819a574210183b5c28087&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-爱妃～ - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/c6CcZ6AWCMQ_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=1f87818bc4b5c0dd39e25b78d7852947&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-单身玫瑰 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/yQLX7lbsVok_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=e8dd83450c96006e7afafa4e7e999324&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-乔欣欣q🧸 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/1rn1niXysbs_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=af238099af08614e8f4eefc6ca4be4dd&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-呆老大 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/SQfdsotCC4Y_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=0b16c4ae5ef8ff1f751acf49ea8f4186&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-萍萍爱跳舞💃 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YaBmDBK84xA_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=89b5b99ff1cb45cb4e31901dfebfc249&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-小羊姐姐🐑 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/9Jg0dRSyKjs_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=9ddfeba6ba0c012ed6c75584e8cd32d4&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-欢欢 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/1sMy66K_GBg_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=32afc67e9948fc2e5cfe05ef9bce3441&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-豆沙包. - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/R3rrPMSB55A_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=30117ea2afefa35bf963a2b169fa9465&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-好运单 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/yaahgJ0z1aE_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=99293ca409b300153726dbfb53908234&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-知知✨ - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/kX9pLbXlRDE_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=5559f603a069bd00349cb5f9cb7205d9&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-小怡（私信封） - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/cpJiVfXS7kI_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=6145c63a771ccd08387fa1e2a37e8060&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-小寻 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/ia_K9jaSgrw_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=df3cbc09ae818f36eaf33e0713e012c7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
--佳欣.在逃公主🐽 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/S8go8-Gu8QA_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=7f2fa7d1192361693611cb54aa82be5e&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-QQ欣 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/gUcRAlcexis_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=5e286113ede7aebaaca5ebbf18fb319f&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-满哆 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/YKgqxOK-2gU_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=a55129c3389dbf4201401e0c2162edd5&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-小芋圆 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/JkfalNyyk3c_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=c8ffc8389c47953ba6d52064e0336784&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-你的团团子 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/CRJFU1EQHcc_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=8b59fbe29cdfbc3e0eef1b475e2d053b&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-十 六. - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/bhkCsMoJ0RY_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=5e7a5caa746035c953545251d2be7b63&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-O米o米 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/cOjtTs03E-o_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=dfc6fa515c7901f4b79f14b8105df9f6&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-猫猫319 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/EDPM28cjEOI_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=b534a4e6f3699dacfaa0153d04640299&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
-圆圆 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/9uP7S9iCSuI_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=9c04e21b30c2ea743c78ca129ed169fb&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
-宝妈妹妹 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/793c5cibaMk_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=6b31acdb63a843cce49a1ef240bd0f4e&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
-NF-小木女团 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/ssDIUjBoMSw_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=c1e352ae178b15a2b0cb7fdc277788c9&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-漫城KOI - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/Cafry1LKmdg_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=45769bbf741a95e7d4ee110ba807450c&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-Fly–墨韵 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/QCfgng3azf0_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=ef421351265532be7119d436b827db5d&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-库伦美丽 - 快手直播,https://hw-origin.pull.yximgs.com/gifshow/HFo2TuMz1HQ_ShowAvcHdL0.flv?hwTime=6b0ea431&hwSecret=4fecffddd66e42292ff659645ce8dd18&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
+轩姐🐟 ᶻʸʷ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Chrq-VcOPII_ShowAvcHdL0.flv?txSecret=2fcd061adf248494103c5179a20fda8b&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
+HS-越南燕 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/SXS2QOYUenI_ShowAvcHdL0.flv?txSecret=d7f8d8e7856e89d0cc40881f740958d9&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
+辣条🫦张 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/tRC5bgj1ADU_ShowAvcHdL0.flv?txSecret=9b85e48995e0b0991c966c242acc34c5&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+国哥（晚7点18） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Ep0qDzssv0k_ShowAvcHdL0.flv?txSecret=1df482fc69c3ac8ea51fa86c40d979b5&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+大丫二丫🔥歌舞团🔥 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/DKhlsX5X9SY_ShowAvcHdL0.flv?txSecret=70f6b83237c65acc8254f2dec15be9b5&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
+A 🔥玛莉🔥🐰🐰? - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/9RYvY3ub74o_ShowAvcHdL0.flv?txSecret=e9f211e1ece31bf84b4e9363a971f72b&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
+燕子🍀230🍀 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/PAw-rTXxwjg_ShowAvcHdL0.flv?txSecret=29543c4925a399457f58f1535a2172cd&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+炸弹妹在越南【30号青梅生日】 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Gmq_vY3K1uQ_ShowAvcHdL0.flv?txSecret=4f738cccb24eb5094618c745ff685d74&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+山子--不啻微芒 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/4CArN8h5jFE_ShowAvcHdL0.flv?txSecret=b8fda3f79a1a4e4ce66f9f0af04f148c&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+安琪拉.🍔 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/a8IXxPVXdr8_ShowAvcHdL0.flv?txSecret=2046dc4f65ba2037a4402894df7a4b53&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+允晴 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BBySST99vjg_ShowAvcHdL0.flv?txSecret=dfb71a32edadab22fb1884a4301fca2f&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
+小杨 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/FT9bb9OHV0I_ShowAvcHdL0.flv?txSecret=e86c588839bed25d7d7607c607efed0c&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=2012&no_script=1&ss=s23&pushMode=1&tfc_buyer=0
+邓邓 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/G5vWt_zaTCk_ShowAvcHdL0.flv?txSecret=7177cdc1dc54f53cf7662df11d953bf9&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+小晨晨😜搞笑日常 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/YZrei5Ot4Hg_ShowAvcHdL0.flv?txSecret=0c73b78d8f379f8dd7df311498587100&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+珑亦菲 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/rZ8JU6RdtG0_ShowAvcHdL0.flv?txSecret=a14f8661cf202414cf9303b5c7675182&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+青青好乖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Iwsx5Y1ZxjI_ShowAvcHdL0.flv?txSecret=709d06ada879950127aa64c022e45e2a&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
+田田 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Gf4Y7JhZWEk_ShowAvcHdL0.flv?txSecret=7a101f8724d972a1c20a0d90cab6a4fe&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+⊹软软喵 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/rd13_m8Wn9o_ShowAvcHdL0.flv?txSecret=f2cb30aaa43ea2bd31be3a23798bc97e&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
+麦•兜 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/NTxZXYbFtwM_ShowAvcHdL0.flv?txSecret=b9a12ba4762d17507051ecac7b2e8006&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+馨宝（单身）🫦 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/rPLgeg-EwxA_ShowAvcHdL0.flv?txSecret=a80c38c6986d7a629ba7810ea16342c7&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
+宝儿💕🌻 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/GSFspeZmQuo_ShowAvcHdL0.flv?txSecret=30b5d3838e5e6c03cffddbca87fbef66&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
+摆烂小鱼 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/plWvEpFUm_M_ShowAvcHdL0.flv?txSecret=662c53a014e2f78c371b9cfc2078d855&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+小爽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1xlHnzEjA04_ShowAvcHdL0.flv?txSecret=2c434852913cec615c025d8cdf4d5efd&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+南楠 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/vd5xfxYzKuU_ShowAvcHdL0.flv?txSecret=929524a32f7a11dc4e8626b418781ca6&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
+哆哆【酒蒙子】 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Sz3LDHKwsIc_ShowAvcHdL0.flv?txSecret=783bb30f012bb12dc0170331373f7321&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
+十一 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/UlOK_Y6zFBs_ShowAvcHdL0.flv?txSecret=8785b007b7df16f8009738e0aabafb09&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
+我叫图图 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/tNpQnoFDvoE_ShowAvcHdL0.flv?txSecret=7ef9d94c4ffdcadd112ce1a2d6e877ff&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+丽丽不跳舞 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/sSH-tIo2FxQ_ShowAvcHdL0.flv?txSecret=cb5d477c523d98a671e074f8fa0a2ce1&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+Tc-淋淋叁 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/eVTvL63uS-c_ShowAvcHdL0.flv?txSecret=292176c9b0d3091ee712ad84f471c4de&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
+火凤凰 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/de7jdMSQjw8_ShowAvcHdL0.flv?txSecret=2f241560133cbde227665a53ef9ee175&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+阿宁 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/jARkLd_G-dU_ShowAvcHdL0.flv?txSecret=158797e969d17df9534be30e3b47b217&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
+云妹🌈 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ZHnoJoCQi34_ShowAvcHdL0.flv?txSecret=607507de6137c1cddc43b3807b74541c&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
+迷恋的荣儿 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/NOclynXR2mE_ShowAvcHdL0.flv?txSecret=914f091aff26eca82cdffbc14989206e&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
+Cc.月见里 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/gO99LVaCtHU_ShowAvcHdL0.flv?txSecret=8ef855e352cecf2a923f41b77d2cc7ff&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
+周嬛嬛 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/IGVArKCjA2U_ShowAvcHdL0.flv?txSecret=2a1294b8e41a46d793374a249d09bac8&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+90后颖妹 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/8Msj3okqcv0_ShowAvcHdL0.flv?txSecret=255d4e01095e740d6c8c5de1cda48eb9&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+公主 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/4Dt3lIVodaA_ShowAvcHdL0.flv?txSecret=06d0670403c3975552257a095df21864&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+七七（七老板） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/FhUrklGtiw4_ShowAvcHdL0.flv?txSecret=31aeea7f426176b8b1796ff19b6fce76&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
+野路遇佳人 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BPrBL8Udi0g_ShowAvcHdL0.flv?txSecret=b67f3b8ebb63e9fbb2f40d772c15c2c2&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+三呆酱兽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/6ZM4_rVmYk8_ShowAvcHdL0.flv?txSecret=804a3772a9132192ac29dfe29502a243&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
+-佳欣.在逃公主🐽 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/S8go8-Gu8QA_ShowAvcHdL0.flv?txSecret=8d8a0af9c6ba47c316b4bcc88f51cd2a&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
+你的团团子 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/CRJFU1EQHcc_ShowAvcHdL0.flv?txSecret=498a1fb9285c5b8c0d422f4ef1180122&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
+燕姐👠爱跳 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/LomsrXq3GsM_ShowAvcHdL0.flv?txSecret=cf3c084ea7a027d9b933777d8da9c817&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=watchmen&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
+沫沫子🐣 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/fL_gK0a15Dg_ShowAvcHdL0.flv?txSecret=692797b84303f9519468efc9f52d8ed9&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
+你的初恋雨沫妹妹丫 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JOI5migf5f4_ShowAvcHdL0.flv?txSecret=50d82d049a2897bf1fa84c08d7df5705&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
+小寻 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ia_K9jaSgrw_ShowAvcHdL0.flv?txSecret=29b0f2d78e7025b158c8677ceef5198d&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+QQ欣 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/gUcRAlcexis_ShowAvcHdL0.flv?txSecret=92d268343c2ffa05ee97a015cd1326cb&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
+满哆 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/YKgqxOK-2gU_ShowAvcHdL0.flv?txSecret=9b52d37f530e42c53fff375feb9a24d4&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+小芋圆 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/JkfalNyyk3c_ShowAvcHdL0.flv?txSecret=dc8eff77e713b3b45b2905a44edf9c3c&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
+🚗萍姐在路上☀ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/d9ggKL_9L_w_ShowAvcHdL0.flv?txSecret=72fba9aafb402f3d45423f8ab6a0c263&txTime=6b0eb8ce&stat=Xl9e1A7ae9L%2F430jPw3mZsJGSYOn0GRzrGxAAl%2FM%2Fl%2BCvplilyn3K4OH6FiJIIf7&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
 虎牙直播,#genre#
-小小小酷哥-组织 - 虎牙直播,https://baheyi.pages.dev/huya/1995
+杨齐家丶 - 虎牙直播,https://baheyi.pages.dev/huya/60066
+RASH悲喜 - 虎牙直播,https://baheyi.pages.dev/huya/988
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:10188", DANK1NG - 虎牙直播,https://baheyi.pages.dev/huya/10188
+彡彡九户外 - 虎牙直播,https://baheyi.pages.dev/huya/485503
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:5213", 小小米粒儿ya【国服白】 - 虎牙直播,https://baheyi.pages.dev/huya/5213
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:6952", 盛世-仙女湖 - 虎牙直播,https://baheyi.pages.dev/huya/6952
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:115959", AG绝迹 - 虎牙直播,https://baheyi.pages.dev/huya/115959
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:123321", CSBOY - 虎牙直播,https://baheyi.pages.dev/huya/123321
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:5213", 小小米粒儿ya【国服白】 - 虎牙直播,https://baheyi.pages.dev/huya/5213
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:24275469", Cute-头号可爱 - 虎牙直播,https://baheyi.pages.dev/huya/24275469
-彡彡九户外 - 虎牙直播,https://baheyi.pages.dev/huya/485503
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660101", 穿越火线赛事 - 【预告】26号11点半  WK vs WLVS  2026CFS世界总决赛入围赛,https://baheyi.pages.dev/huya/660101
 Letme严君泽 - 虎牙直播,https://baheyi.pages.dev/huya/518518
-陈子豪 - 虎牙直播,https://baheyi.pages.dev/huya/199300
+一斤-798 - 虎牙直播,https://baheyi.pages.dev/huya/88798
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:152843", 书香、小柠吖【亚妹】 - 虎牙直播,https://baheyi.pages.dev/huya/152843
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:6952", 盛世-仙女湖 - 虎牙直播,https://baheyi.pages.dev/huya/6952
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:75234", FR-少女日记- - 虎牙直播,https://baheyi.pages.dev/huya/75234
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660101", 穿越火线赛事 - 【预告】26号11点半  WK vs WLVS  2026CFS世界总决赛入围赛,https://baheyi.pages.dev/huya/660101
 Zz1tai姿态 - 虎牙直播,https://baheyi.pages.dev/huya/333003
-志龙798 - 虎牙直播,https://baheyi.pages.dev/huya/29819169
-【节奏】 - 虎牙直播,https://baheyi.pages.dev/huya/476644
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660115", 永劫无间赛事 - 【重播】2026NBPL秋季赛,https://baheyi.pages.dev/huya/660115
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:154932", HR-小雨伞 - 虎牙直播,https://baheyi.pages.dev/huya/154932
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52647", Dae-感觉至上 - 虎牙直播,https://baheyi.pages.dev/huya/52647
-壮壮-798 - 虎牙直播,https://baheyi.pages.dev/huya/66798
-狂鸟丶单身狗-90327 - 虎牙直播,https://baheyi.pages.dev/huya/482
-RASH悲喜 - 虎牙直播,https://baheyi.pages.dev/huya/988
-请叫我奇老师丶 - 虎牙直播,https://baheyi.pages.dev/huya/52577
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:168212", 星晴-全是美女 - 虎牙直播,https://baheyi.pages.dev/huya/168212
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:388399", 世杰【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/388399
-朝朝-798 - 虎牙直播,https://baheyi.pages.dev/huya/55798
-温柔惠oO - 虎牙直播,https://baheyi.pages.dev/huya/530708
-鲤鱼炫【牛牛】 - 虎牙直播,https://baheyi.pages.dev/huya/25294100
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:12290", eStar-草莓 - 虎牙直播,https://baheyi.pages.dev/huya/12290
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:617369", AH丶小瑶【超白】 - 虎牙直播,https://baheyi.pages.dev/huya/617369
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880214", 虎牙斯诺克 - 【21点丁俊晖】张安达6-0横扫晋级      2026斯诺克英锦赛资格赛,https://baheyi.pages.dev/huya/880214
-天九-798 - 虎牙直播,https://baheyi.pages.dev/huya/99798
-小鸡不好惹【能心】 - 虎牙直播,https://baheyi.pages.dev/huya/152684
-QX-洛言【国服婉儿】 - 虎牙直播,https://baheyi.pages.dev/huya/31393913
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:825801", 完美世界电竞频道一 - 1win vs Nemiga PGL新加坡Major2026 Stage2,https://baheyi.pages.dev/huya/825801
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:158368", 早安琳【尊师鲶鱼】 - 虎牙直播,https://baheyi.pages.dev/huya/158368
-云端体育 - 虎牙直播,https://baheyi.pages.dev/huya/31189969
+Karsamzing苏弟 - 虎牙直播,https://baheyi.pages.dev/huya/116864
 林佳茵【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/88668
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:102411", 神超 - 虎牙直播,https://baheyi.pages.dev/huya/102411
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:51888", 小豹子【豹豹黄】 - 虎牙直播,https://baheyi.pages.dev/huya/51888
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:168212", 星晴-全是美女 - 虎牙直播,https://baheyi.pages.dev/huya/168212
+kRYST4L - 虎牙直播,https://baheyi.pages.dev/huya/222523
+陈子豪 - 虎牙直播,https://baheyi.pages.dev/huya/199300
+【节奏】 - 虎牙直播,https://baheyi.pages.dev/huya/476644
+集梦张开朗【233】 - 虎牙直播,https://baheyi.pages.dev/huya/233
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:673958", 【Miu】苏晓 - 虎牙直播,https://baheyi.pages.dev/huya/673958
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:24275469", Cute-头号可爱 - 虎牙直播,https://baheyi.pages.dev/huya/24275469
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660006", 和平精英官方赛事 - 2026PEL夏季赛常规赛第四周周决赛,https://baheyi.pages.dev/huya/660006
+狂鸟丶单身狗-90327 - 虎牙直播,https://baheyi.pages.dev/huya/482
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:791120", Suk - 虎牙直播,https://baheyi.pages.dev/huya/791120
+Blue组织 - 虎牙直播,https://baheyi.pages.dev/huya/19951
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:91389", Hot-小美不小 - 虎牙直播,https://baheyi.pages.dev/huya/91389
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52647", Dae-感觉至上 - 虎牙直播,https://baheyi.pages.dev/huya/52647
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660115", 永劫无间赛事 - 【重播】2026NBPL秋季赛,https://baheyi.pages.dev/huya/660115
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:321123", CSBOY-Mo - 虎牙直播,https://baheyi.pages.dev/huya/321123
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31375998", MY-羽紫柒 - 虎牙直播,https://baheyi.pages.dev/huya/31375998
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31403873", 书香、小小沅 - 虎牙直播,https://baheyi.pages.dev/huya/31403873
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:825801", 完美世界电竞频道一 - 1win vs Nemiga PGL新加坡Major2026 Stage2,https://baheyi.pages.dev/huya/825801
+雪芙-798 - 虎牙直播,https://baheyi.pages.dev/huya/521798
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:147165", ATB-M2舞团 - 虎牙直播,https://baheyi.pages.dev/huya/147165
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880214", 虎牙斯诺克 - 【21点丁俊晖】张安达6-0横扫晋级      2026斯诺克英锦赛资格赛,https://baheyi.pages.dev/huya/880214
+ALpb马平 - 虎牙直播,https://baheyi.pages.dev/huya/668
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52027", 极品女教官 - 虎牙直播,https://baheyi.pages.dev/huya/52027
+温柔惠oO - 虎牙直播,https://baheyi.pages.dev/huya/530708
+集梦罗玉姬子【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/919
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:154932", HR-小雨伞 - 虎牙直播,https://baheyi.pages.dev/huya/154932
+云端体育 - 虎牙直播,https://baheyi.pages.dev/huya/31189969
+baicaiovo - 虎牙直播,https://baheyi.pages.dev/huya/691406
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:12290", eStar-草莓 - 虎牙直播,https://baheyi.pages.dev/huya/12290
+鲤鱼炫【牛牛】 - 虎牙直播,https://baheyi.pages.dev/huya/25294100
+集梦心心-【116】 - 虎牙直播,https://baheyi.pages.dev/huya/31403023
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:388399", 世杰【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/388399
+罗尼万【斯诺克鬼才】 - 虎牙直播,https://baheyi.pages.dev/huya/389031
+小鸡不好惹【能心】 - 虎牙直播,https://baheyi.pages.dev/huya/152684
+炉石春哥 - 虎牙直播,https://baheyi.pages.dev/huya/312410
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159471", 小正-世一马超 - 虎牙直播,https://baheyi.pages.dev/huya/159471
+集梦会长【-超跑116-】 - 虎牙直播,https://baheyi.pages.dev/huya/116
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31348884", QY-小源源【耳机】 - 虎牙直播,https://baheyi.pages.dev/huya/31348884
 老唐-斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/27599671
-森森酱-798 - 虎牙直播,https://baheyi.pages.dev/huya/31313657
-老实人sask - 虎牙直播,https://baheyi.pages.dev/huya/579236
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31361662", 梦境-阿遇【国一玄策】 - 虎牙直播,https://baheyi.pages.dev/huya/31361662
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660679", 虎牙无畏契约赛事 - 【预告】25日HP vs NTC无畏契约解说杯,https://baheyi.pages.dev/huya/660679
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:102411", 神超 - 虎牙直播,https://baheyi.pages.dev/huya/102411
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:20641", 托马斯CzH - 虎牙直播,https://baheyi.pages.dev/huya/20641
+QX-洛言【国服婉儿】 - 虎牙直播,https://baheyi.pages.dev/huya/31393913
+小六子【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/616
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880351", 虎牙精舞门 - 全天热舞 每日营业！,https://baheyi.pages.dev/huya/880351
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880625", 虎牙斯诺克副舞台 - 【21点袁思俊】斯佳辉3-6遗憾淘汰   2026斯诺克英锦赛资格赛,https://baheyi.pages.dev/huya/880625
-大锤酱798 - 虎牙直播,https://baheyi.pages.dev/huya/57798
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:125764", 烟雨、李多多sweetie - 虎牙直播,https://baheyi.pages.dev/huya/125764
-王者故氏-全国一射手 - 虎牙直播,https://baheyi.pages.dev/huya/31368994
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:10076", AG美黎 - 虎牙直播,https://baheyi.pages.dev/huya/10076
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:862048", 奇领小可欣 - 虎牙直播,https://baheyi.pages.dev/huya/862048
-琳琳体育 - 虎牙直播,https://baheyi.pages.dev/huya/30942606
-集梦罗玉姬子【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/919
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31369777", HT-澜德【国服澜】 - 虎牙直播,https://baheyi.pages.dev/huya/31369777
-QG-小六六 - 虎牙直播,https://baheyi.pages.dev/huya/159319
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:66518", 溜溜冲吖 - 虎牙直播,https://baheyi.pages.dev/huya/66518
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:95000", 正恒韩冬【贝弟】发财虎 - 虎牙直播,https://baheyi.pages.dev/huya/95000
-红魔鲁小胖 - 虎牙直播,https://baheyi.pages.dev/huya/24302120
-Blue组织 - 虎牙直播,https://baheyi.pages.dev/huya/19951
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159471", 小正-世一马超 - 虎牙直播,https://baheyi.pages.dev/huya/159471
-baicaiovo - 虎牙直播,https://baheyi.pages.dev/huya/691406
-ALpb马平 - 虎牙直播,https://baheyi.pages.dev/huya/668
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:291302", 恩婉Lumi - 虎牙直播,https://baheyi.pages.dev/huya/291302
-斯诺克群说 - 虎牙直播,https://baheyi.pages.dev/huya/31018325
-玖笙-77 - 虎牙直播,https://baheyi.pages.dev/huya/31371543
-小六子【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/616
 微竞-古手羽 - 虎牙直播,https://baheyi.pages.dev/huya/941103
-瓦莉拉 - 虎牙直播,https://baheyi.pages.dev/huya/100270
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31434093", 书香、安安a - 虎牙直播,https://baheyi.pages.dev/huya/31434093
-龙3木 - 虎牙直播,https://baheyi.pages.dev/huya/26245146
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31369973", 苏苏【巅峰第一辅】 - 虎牙直播,https://baheyi.pages.dev/huya/31369973
-小唐【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/19950
-解说海威 - 虎牙直播,https://baheyi.pages.dev/huya/262985
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:640056", 哲易直胡说 - 虎牙直播,https://baheyi.pages.dev/huya/640056
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:520306", 允儿baby、 - 虎牙直播,https://baheyi.pages.dev/huya/520306
-斯洛克阿皓 - 虎牙直播,https://baheyi.pages.dev/huya/31163062
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31357081", DT丶清清【暃司马懿】 - 虎牙直播,https://baheyi.pages.dev/huya/31357081
-集美小怡【ZKL】 - 虎牙直播,https://baheyi.pages.dev/huya/52233
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:28511836", JJ麻将 - 【直播】2026巅峰杯第三季！,https://baheyi.pages.dev/huya/28511836
-QG-软棉棉 - 虎牙直播,https://baheyi.pages.dev/huya/30801864
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:824290", 聚优丶皮皮蚊小可爱 - 虎牙直播,https://baheyi.pages.dev/huya/824290
-小虎牙直播FM - 虎牙直播,https://baheyi.pages.dev/huya/29076690
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31371587", 泪总作疼【国一镜】 - 虎牙直播,https://baheyi.pages.dev/huya/31371587
-雪芙-798 - 虎牙直播,https://baheyi.pages.dev/huya/521798
-Y4nG杨吉吉 - 虎牙直播,https://baheyi.pages.dev/huya/127452
-Wsy、3胖 - 虎牙直播,https://baheyi.pages.dev/huya/33147
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31384506", 仙女-岛岛 - 虎牙直播,https://baheyi.pages.dev/huya/31384506
-小强电脑装机 - 虎牙直播,https://baheyi.pages.dev/huya/28947271
-云翔-嘟嘟 - 虎牙直播,https://baheyi.pages.dev/huya/31374136
-AA【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/19956
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:651346", 王大白- - 虎牙直播,https://baheyi.pages.dev/huya/651346
-QG-甜秘秘【财】 - 虎牙直播,https://baheyi.pages.dev/huya/124179
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31435742", JS-宁宁 - 虎牙直播,https://baheyi.pages.dev/huya/31435742
-俊哥中英粤斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/31371024
-飓小刃【国一镜暃】 - 虎牙直播,https://baheyi.pages.dev/huya/31370428
-冷水鱼【AJ】 - 虎牙直播,https://baheyi.pages.dev/huya/158967
-老中医 - 虎牙直播,https://baheyi.pages.dev/huya/599934
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:528300", 安德罗妮丶 - 虎牙直播,https://baheyi.pages.dev/huya/528300
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31381770", 仙女-汤圆 - 虎牙直播,https://baheyi.pages.dev/huya/31381770
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:20072814", 虎牙斯诺克10号桌 - 丁俊晖6-3高阳，强势晋级审判轮第四轮！ 2026斯诺克英锦赛,https://baheyi.pages.dev/huya/20072814
-拾光、是点妹 - 虎牙直播,https://baheyi.pages.dev/huya/152746
-清清子【能心】【幸运版】 - 虎牙直播,https://baheyi.pages.dev/huya/159184
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:153478", AG小袋 - 虎牙直播,https://baheyi.pages.dev/huya/153478
-拉风龙 - 虎牙直播,https://baheyi.pages.dev/huya/88863
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:520920", 250、图图【低调】 - 虎牙直播,https://baheyi.pages.dev/huya/520920
-风驰逐影 - 虎牙直播,https://baheyi.pages.dev/huya/31434285
+狂鸟丶小宇热游-90098 - 虎牙直播,https://baheyi.pages.dev/huya/10098
 蜜小涛-【国一诸葛】 - 虎牙直播,https://baheyi.pages.dev/huya/31400581
+小唐【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/19950
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52192", QY-懒懒大王【聋瞎】 - 虎牙直播,https://baheyi.pages.dev/huya/52192
+风驰逐影 - 虎牙直播,https://baheyi.pages.dev/huya/31434285
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:125764", 烟雨、李多多sweetie - 虎牙直播,https://baheyi.pages.dev/huya/125764
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:61127", 77天赋少女 - 虎牙直播,https://baheyi.pages.dev/huya/61127
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31400681", Up-曦曦 - 虎牙直播,https://baheyi.pages.dev/huya/31400681
+瑞秋儿【能心】恩师凯文 - 虎牙直播,https://baheyi.pages.dev/huya/33001
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:520228", 奈奈【小点心】 - 虎牙直播,https://baheyi.pages.dev/huya/520228
+斯诺克群说 - 虎牙直播,https://baheyi.pages.dev/huya/31018325
+梦境一岁穗 - 虎牙直播,https://baheyi.pages.dev/huya/31336101
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660679", 虎牙无畏契约赛事 - 【预告】25日HP vs NTC无畏契约解说杯,https://baheyi.pages.dev/huya/660679
+Y4nG杨吉吉 - 虎牙直播,https://baheyi.pages.dev/huya/127452
+今晚小雪798 - 虎牙直播,https://baheyi.pages.dev/huya/30827137
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:136174", 书香、棠棠棠 - 虎牙直播,https://baheyi.pages.dev/huya/136174
+琳琳体育 - 虎牙直播,https://baheyi.pages.dev/huya/30942606
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159125", Up-桃花【国1云缨影】 - 虎牙直播,https://baheyi.pages.dev/huya/159125
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:10076", AG美黎 - 虎牙直播,https://baheyi.pages.dev/huya/10076
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:340204", fydaddy - 虎牙直播,https://baheyi.pages.dev/huya/340204
+集美小怡【ZKL】 - 虎牙直播,https://baheyi.pages.dev/huya/52233
+冷水鱼【AJ】 - 虎牙直播,https://baheyi.pages.dev/huya/158967
+猫儿2斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/148658
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31369777", HT-澜德【国服澜】 - 虎牙直播,https://baheyi.pages.dev/huya/31369777
+瓦莉拉 - 虎牙直播,https://baheyi.pages.dev/huya/100270
+老实人sask - 虎牙直播,https://baheyi.pages.dev/huya/579236
 小鱼儿-798 - 虎牙直播,https://baheyi.pages.dev/huya/31310428
-风华-小超梦OvO - 虎牙直播,https://baheyi.pages.dev/huya/598349
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:158936", 书香、宋依 - 虎牙直播,https://baheyi.pages.dev/huya/158936
+划线王-马惠明斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/153793
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31361662", 梦境-阿遇【国一玄策】 - 虎牙直播,https://baheyi.pages.dev/huya/31361662
+憨憨是只猫呢 - 虎牙直播,https://baheyi.pages.dev/huya/159327
 webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:77357", 校长 - 虎牙直播,https://baheyi.pages.dev/huya/77357
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:156451", QM丨杨小羊 - 虎牙直播,https://baheyi.pages.dev/huya/156451
-湖北佬 - 虎牙直播,https://baheyi.pages.dev/huya/14726556
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31436534", DT丶热衷【国1玄策】 - 虎牙直播,https://baheyi.pages.dev/huya/31436534
-集梦橙子【116】白又白 - 虎牙直播,https://baheyi.pages.dev/huya/157963
-WE957 - 虎牙直播,https://baheyi.pages.dev/huya/890001
-TG-泡泡【锦鲤版】 - 虎牙直播,https://baheyi.pages.dev/huya/31331137
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159352", 书香丶冷冷 - 虎牙直播,https://baheyi.pages.dev/huya/159352
-强哥-斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/31218113
+冰冰【16028】 - 虎牙直播,https://baheyi.pages.dev/huya/152713
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:862048", 奇领小可欣 - 虎牙直播,https://baheyi.pages.dev/huya/862048
+老王说台球147 - 虎牙直播,https://baheyi.pages.dev/huya/30950161
+王者故氏-全国一射手 - 虎牙直播,https://baheyi.pages.dev/huya/31368994
+QG-小六六 - 虎牙直播,https://baheyi.pages.dev/huya/159319
+老中医 - 虎牙直播,https://baheyi.pages.dev/huya/599934
+樱子Eiko【AJ】【518】 - 虎牙直播,https://baheyi.pages.dev/huya/158325
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:145362", Ck-晚心 - 虎牙直播,https://baheyi.pages.dev/huya/145362
+俊哥中英粤斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/31371024
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31375998", MY-羽紫柒 - 虎牙直播,https://baheyi.pages.dev/huya/31375998
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:834297", MAX-温柔 - 虎牙直播,https://baheyi.pages.dev/huya/834297
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31421", 慎独 - 虎牙直播,https://baheyi.pages.dev/huya/31421
+沈不凡【1995】】 - 虎牙直播,https://baheyi.pages.dev/huya/199589
+蔚璃-林心儿 - 虎牙直播,https://baheyi.pages.dev/huya/31393027
+龙3木 - 虎牙直播,https://baheyi.pages.dev/huya/26245146
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31365774", 予神【世界第一马超】 - 虎牙直播,https://baheyi.pages.dev/huya/31365774
+解说海威 - 虎牙直播,https://baheyi.pages.dev/huya/262985
+郭枫荷 - 虎牙直播,https://baheyi.pages.dev/huya/139473
+AA【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/19956
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:341336", 吧啦【1212】 - 虎牙直播,https://baheyi.pages.dev/huya/341336
+小虎牙体育 - 虎牙直播,https://baheyi.pages.dev/huya/29812501
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31369973", 苏苏【巅峰第一辅】 - 虎牙直播,https://baheyi.pages.dev/huya/31369973
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:640056", 哲易直胡说 - 虎牙直播,https://baheyi.pages.dev/huya/640056
+吐司大王OUO【AJ】【518】 - 虎牙直播,https://baheyi.pages.dev/huya/148971
+小青团-【AJ】 - 虎牙直播,https://baheyi.pages.dev/huya/158956
+webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31435742", JS-宁宁 - 虎牙直播,https://baheyi.pages.dev/huya/31435742
+红魔鲁小胖 - 虎牙直播,https://baheyi.pages.dev/huya/24302120
 斗鱼直播,#genre#
-TEC33Svan - 长沙出差～,https://baheyi.pages.dev/douyu/11073934
 玩机器丶Machine - 小众宝藏结晶直播间 6657,https://baheyi.pages.dev/douyu/6979222
-yyfyyf - 陪伴每一天！,https://baheyi.pages.dev/douyu/9999
+yyfyyf - 魔兽世界无限五Feng来咯,https://baheyi.pages.dev/douyu/9999
+MrGemini - Gemini：陪伴型主播！！,https://baheyi.pages.dev/douyu/36252
 国民大舅哥 - 【day5】224团播 s11赛季,https://baheyi.pages.dev/douyu/182102
 成都55张 - 恭喜鬼鬼第一恭喜旻哥星耀至尊,https://baheyi.pages.dev/douyu/4386404
+TEC33Svan - 长沙出差～,https://baheyi.pages.dev/douyu/11073934
 QuQu非常规大师 - 蒙古 vs A队 MAJOR直播,https://baheyi.pages.dev/douyu/178432
 20岁天才歌手Running - Running 决胜天命圈D2真人战场,https://baheyi.pages.dev/douyu/2448877
-MrGemini - Gemini：陪伴型主播！！,https://baheyi.pages.dev/douyu/36252
 徐不快乐 - 祝你天天开心7300160,https://baheyi.pages.dev/douyu/7300160
 我叫鬼鬼呀 - 山林从不向四季起誓&nbsp;枯荣随缘,https://baheyi.pages.dev/douyu/6496945
+DL丶拖米 - 下午不播，去马场其他人播播间看哦,https://baheyi.pages.dev/douyu/793400
 白鲨AyoM - CFS世界赛白鲨加油！,https://baheyi.pages.dev/douyu/12821
-龙四爷攻略组 - 蓝色星原公测，启动！,https://baheyi.pages.dev/douyu/479079
-洞主丨歌神洞庭湖 - 欢乐时光已经开始了！,https://baheyi.pages.dev/douyu/138243
-豌豆仙仙儿 - 十二点半来,https://baheyi.pages.dev/douyu/12282113
-可可or - 今天休息^,https://baheyi.pages.dev/douyu/12767534
 pigff - PUBG爆破模式12月2日即将上线,https://baheyi.pages.dev/douyu/24422
+艾米呀ii - 香香软软小蛋糕~,https://baheyi.pages.dev/douyu/12836439
+晚柠cc - 什么 你怎么知道的,https://baheyi.pages.dev/douyu/8141359
+仙某某 - 神秘的直播间 88080,https://baheyi.pages.dev/douyu/1457640
+洞主丨歌神洞庭湖 - 欢乐时光已经开始了！,https://baheyi.pages.dev/douyu/138243
+和平精英官方赛事 - 直播|和平精英全球总决赛绿组Day2,https://baheyi.pages.dev/douyu/999
+可可or - 今天休息^,https://baheyi.pages.dev/douyu/12767534
+叶子户外 - 恭喜空客哥荣升王者至尊！！！,https://baheyi.pages.dev/douyu/244548
+王者荣耀 - 王者S46新赛季前瞻直播,https://baheyi.pages.dev/douyu/9426960
 地下城与勇士手游官方 - DNFU嘉年华直播盛典，玩点新动作！,https://baheyi.pages.dev/douyu/8727119
 JT丶浩克大魔王 - 梦想小院日常 明天出发老朱家过年,https://baheyi.pages.dev/douyu/4489985
+小阿青Angel - 河南唱歌 正在演唱中。。。。。,https://baheyi.pages.dev/douyu/9693493
 邦Sa - 大师局硬核指挥！专业团队冲分教学！,https://baheyi.pages.dev/douyu/5720533
 鹿小鸣l - 冬天到了 该上分了！ 10040721,https://baheyi.pages.dev/douyu/10040721
-阿杰老师Hx - 嗓子疼话少 认真冲巅峰,https://baheyi.pages.dev/douyu/12892279
+三酒OuO - 风吹哪页读哪页。,https://baheyi.pages.dev/douyu/2421040
+艺瑟妃 - 170小空姐在线应聘,https://baheyi.pages.dev/douyu/6999879
 卡司一星梦阁1 - 愿好运如春风常驻，轻抚岁月，温柔你每段路,https://baheyi.pages.dev/douyu/10799022
-奇点一可口可乐 - 斗鱼大事件！,https://baheyi.pages.dev/douyu/8799916
+阿杰老师Hx - 嗓子疼话少 认真冲巅峰,https://baheyi.pages.dev/douyu/12892279
+潇潇【南波家族】 - 《潇潇客栈》斗地主大赛！,https://baheyi.pages.dev/douyu/9495657
 孙悟空丨兰林汉 - 兰林汉：来啦！双倍亲密度！！！,https://baheyi.pages.dev/douyu/475252
-啦啦啦不是狗狗狗 - 鹿鹿鹿：jjc启动！,https://baheyi.pages.dev/douyu/633019
-VG丶762 - 马场云南行,https://baheyi.pages.dev/douyu/2492146
-周笙zs - 哥哥可以刷点嘛，小钱办大事,https://baheyi.pages.dev/douyu/771592
-爱约一青花瓷 - 进入领取肤白貌美女友,https://baheyi.pages.dev/douyu/171
-阿涛皎月Carry - 美测八王局米局 今天大丰收！,https://baheyi.pages.dev/douyu/6560603
-山东棋王弈哥 - 继续冲击1000！！,https://baheyi.pages.dev/douyu/844947
-梨落秋溪 - 美测练练新阵容,https://baheyi.pages.dev/douyu/594019
-一点甜酱 - 在线寻找顶级魔王护~,https://baheyi.pages.dev/douyu/12877400
-主播大飞纪实 - 斯里兰卡纪实日行一善,https://baheyi.pages.dev/douyu/11799200
-靓旭 - 燃尽了！歇一天！1号上班！,https://baheyi.pages.dev/douyu/1165924
-疯奶丶大硕 - 大锤八十小锤秒,https://baheyi.pages.dev/douyu/5324055
-eStarPro花海 - 王者万象棋启动！,https://baheyi.pages.dev/douyu/5688727
-高千惠Missy - 武汉邱淑贞,https://baheyi.pages.dev/douyu/8811234
-怡可心呀 - 别翻了  就我了 7888746,https://baheyi.pages.dev/douyu/7888746
-阿福Afuuu - 【双倍】 Maybe not today,https://baheyi.pages.dev/douyu/1967734
-椰汁糕冬瓜强 - 鱼姚妹jor季前赛,https://baheyi.pages.dev/douyu/63136
-diyy刘頔 - 宁波小团双倍积分,https://baheyi.pages.dev/douyu/231059
-幺鸡oi - 舞蹈主播崴脚版......,https://baheyi.pages.dev/douyu/12905144
-考拉-24K音乐盒子 - 【极品点唱】第一首免费！,https://baheyi.pages.dev/douyu/10952867
-娜子nAzi - 斗鱼娜子回来了！,https://baheyi.pages.dev/douyu/6210028
-余小C真的很强 - 余小C：每天都是元气满满的一天！,https://baheyi.pages.dev/douyu/1126960
-叫我老陈就好了 - 来这里开心就好！！！ 74960,https://baheyi.pages.dev/douyu/74960
-福宝Lee - 标题随意想象,https://baheyi.pages.dev/douyu/7624425
-谢彬DD - 喂 在吗?进来看Show了.,https://baheyi.pages.dev/douyu/110
-午夜抹抹茶 - 【茶超】足球训练营-30日1.5倍开启,https://baheyi.pages.dev/douyu/80432
+小幺不吃辣椒 - 猜你会喜欢这里 12466797,https://baheyi.pages.dev/douyu/12466797
+豌豆仙仙儿 - 十二点半来,https://baheyi.pages.dev/douyu/12282113
+啦啦啦不是狗狗狗 - 大师赛：8点驴鸽vs方丈,https://baheyi.pages.dev/douyu/633019
 丶丸儿 - 雄鹰归来~~~,https://baheyi.pages.dev/douyu/4254408
-素柠i - 双视角-慢摇舞天花板,https://baheyi.pages.dev/douyu/8386014
+diyy刘頔 - 宁波小团双倍积分,https://baheyi.pages.dev/douyu/231059
+奇点一可口可乐 - 斗鱼大事件！,https://baheyi.pages.dev/douyu/8799916
+主播大飞纪实 - 斯里兰卡纪实日行一善,https://baheyi.pages.dev/douyu/11799200
+名流兄弟【南波家族】 - 美测8王者集训,https://baheyi.pages.dev/douyu/98697
+阿涛皎月Carry - 美测八王局米局 今天大丰收！,https://baheyi.pages.dev/douyu/6560603
+VG丶762 - 马场云南行,https://baheyi.pages.dev/douyu/2492146
+今同 - 我只在乎这心动前所未有 唱歌,https://baheyi.pages.dev/douyu/6519050
+高千惠Missy - 武汉邱淑贞,https://baheyi.pages.dev/douyu/8811234
+虔诚LL - 马场桂林的故事,https://baheyi.pages.dev/douyu/3666
+山东棋王弈哥 - 继续冲击1000！！,https://baheyi.pages.dev/douyu/844947
+疯奶丶大硕 - 大锤八十小锤秒,https://baheyi.pages.dev/douyu/5324055
+小美佳呀 - 大王你今天想我了吗,https://baheyi.pages.dev/douyu/10106809
+梨落秋溪 - 美测练练新阵容,https://baheyi.pages.dev/douyu/594019
+靓旭 - 视频更新啦！1号七点上班！,https://baheyi.pages.dev/douyu/1165924
+神棍老师麦迪文 - 神棍老师：偶尔迟到的直播间,https://baheyi.pages.dev/douyu/4767111
+考拉-24K音乐盒子 - 【极品点唱】第一首免费！,https://baheyi.pages.dev/douyu/10952867
+幺鸡oi - 舞蹈主播崴脚版......,https://baheyi.pages.dev/douyu/12905144
+叫我老陈就好了 - 来这里开心就好！！！ 74960,https://baheyi.pages.dev/douyu/74960
+椰汁糕冬瓜强 - 鱼姚妹jor季前赛,https://baheyi.pages.dev/douyu/63136
+娜子nAzi - 斗鱼娜子回来了！,https://baheyi.pages.dev/douyu/6210028
+仙呗呗丶 - 斗鱼半个卡戴珊~,https://baheyi.pages.dev/douyu/10666351
+冷风yys - 闲时唠唠嗑，迷茫时排解者,https://baheyi.pages.dev/douyu/1417930
+墨衣moyi - 今天8点来哦,https://baheyi.pages.dev/douyu/8834570
+eStarPro花海 - 王者万象棋启动！,https://baheyi.pages.dev/douyu/5688727
+福宝Lee - 标题随意想象,https://baheyi.pages.dev/douyu/7624425
 Zhou陈尧 - 88660~,https://baheyi.pages.dev/douyu/88660
 子丘【南波家族】 - 周二丘游记女嘉宾心动初印象！,https://baheyi.pages.dev/douyu/558004
-虔诚LL - 马场桂林的故事,https://baheyi.pages.dev/douyu/3666
-宁波小骚骚0oO - 祝大家11月开心快乐,https://baheyi.pages.dev/douyu/796449
 XROCK年鹏Enpi - CFS八强赛第一天，CNCF加油,https://baheyi.pages.dev/douyu/5389181
+林芊又 - 冷感美铝❤,https://baheyi.pages.dev/douyu/5012670
+爱约一青花瓷 - 进入领取肤白貌美女友,https://baheyi.pages.dev/douyu/171
 甄知棒 - 阵容万花筒，你想看的都有,https://baheyi.pages.dev/douyu/3014399
 陈浩南丶ABS - [钻粉5.4倍+双倍亲密]传奇威龙王！,https://baheyi.pages.dev/douyu/9122413
-林品如M - 林品如回来了～世贤我好想你,https://baheyi.pages.dev/douyu/12871061
-松籽呀 - 非常757女团：钻粉活动来袭,https://baheyi.pages.dev/douyu/11752233
+谢彬DD - 喂 在吗?进来看Show了.,https://baheyi.pages.dev/douyu/110
+婵崽ovo - 祝你天天开心 12901978,https://baheyi.pages.dev/douyu/12901978
 南枫阿i - 来这里起飞就好了,https://baheyi.pages.dev/douyu/3436094
 米尔Miru - 单枪天才少年死一把送通行证,https://baheyi.pages.dev/douyu/12894332
 李李超欧 - 【CSTG】茶超训练营,https://baheyi.pages.dev/douyu/12485490
-榆宝77 - 祝fufu越来越好,https://baheyi.pages.dev/douyu/12658511
-涂涂吃饱了 - 甜过初恋哇～,https://baheyi.pages.dev/douyu/10952213
-萌君宝宝 - 办卡上车~每一天都要开心鸭！~,https://baheyi.pages.dev/douyu/4716349
-石页的第一根矛s - 石页：海克斯大乱斗，精彩的博弈,https://baheyi.pages.dev/douyu/593392
-三角洲行动赛事 - 【重播】恭喜RSG夺得烽火世界杯冠军！,https://baheyi.pages.dev/douyu/12510244
-金裕祯 - 我们都好运常在,https://baheyi.pages.dev/douyu/12841701
-橘猫酱R - 有没有心软的神宠我！,https://baheyi.pages.dev/douyu/5516960
-穿越火线运营团队 - 直播|CFS世界赛 白鲨 vs EP,https://baheyi.pages.dev/douyu/605964
-湫汲 - 每天4点播 有车位！！！！！！！,https://baheyi.pages.dev/douyu/5171942
-老皮历险记 - 震惊!这游戏居然这么好玩!,https://baheyi.pages.dev/douyu/2140934
-蜡笔小莎 - 你回来啦1120,https://baheyi.pages.dev/douyu/11968334
-恰饭丶DZZ - 最后半月的s18,https://baheyi.pages.dev/douyu/309763
-Zy梓洋 - 【CSTG】Zy：下午到家啵,https://baheyi.pages.dev/douyu/656750
-果小果是个弟弟 - PUBG爆破模式12月2日即将上线！、,https://baheyi.pages.dev/douyu/6558897
-橘子miya - 至善至美天秤座,https://baheyi.pages.dev/douyu/5852816
 易惜文O - 小事化面包 大事化蛋糕,https://baheyi.pages.dev/douyu/11518380
+宅大剩 - 你的未来可妻~,https://baheyi.pages.dev/douyu/9212066
+萌君宝宝 - 办卡上车~每一天都要开心鸭！~,https://baheyi.pages.dev/douyu/4716349
+老皮历险记 - 震惊!这游戏居然这么好玩!,https://baheyi.pages.dev/douyu/2140934
+午夜抹抹茶 - 【茶超】足球训练营-30日1.5倍开启,https://baheyi.pages.dev/douyu/80432
+宁波小骚骚0oO - 祝大家11月开心快乐,https://baheyi.pages.dev/douyu/796449
+菌子大王 - 我拿到电鳗发电机了 能和你在一起吗,https://baheyi.pages.dev/douyu/12674024
+三角洲行动赛事 - 【重播】恭喜RSG夺得烽火世界杯冠军！,https://baheyi.pages.dev/douyu/12510244
+穿越火线运营团队 - 直播|CFS世界赛 TL vs STS,https://baheyi.pages.dev/douyu/605964
+石页的第一根矛s - 石页：海克斯大乱斗，精彩的博弈,https://baheyi.pages.dev/douyu/593392
+金裕祯 - 我们都好运常在,https://baheyi.pages.dev/douyu/12841701
+涂涂吃饱了 - 甜过初恋哇～,https://baheyi.pages.dev/douyu/10952213
+scboy - 魔兽世界无限五Feng来啦,https://baheyi.pages.dev/douyu/3484
+恰饭丶DZZ - 最后半月的s18,https://baheyi.pages.dev/douyu/309763
+小鱼籽丫 - 小鱼：双倍钻粉狂欢,https://baheyi.pages.dev/douyu/11285255
+松籽呀 - 非常757女团：钻粉活动来袭,https://baheyi.pages.dev/douyu/11752233
+榆宝77 - 祝fufu越来越好,https://baheyi.pages.dev/douyu/12658511
+果小果是个弟弟 - PUBG爆破模式12月2日即将上线！、,https://baheyi.pages.dev/douyu/6558897
+Zy梓洋 - 【CSTG】Zy：下午到家啵,https://baheyi.pages.dev/douyu/656750
 解说HasFin - 佐野柴田白鸟新狗！,https://baheyi.pages.dev/douyu/190448
+橘猫酱R - 有没有心软的神宠我！,https://baheyi.pages.dev/douyu/5516960
+橘子miya - 至善至美天秤座,https://baheyi.pages.dev/douyu/5852816
 兔子璐璐 - 麻辣辣辣辣 7571257,https://baheyi.pages.dev/douyu/7571257
-特特zzz - 桂林山水甲天下 8813116,https://baheyi.pages.dev/douyu/8813116
-小野绿子midori - 【欢迎点歌】合肥第二歌姬,https://baheyi.pages.dev/douyu/9713879
+赖小峰 - 【赖小峰】宁波大行动,https://baheyi.pages.dev/douyu/93936
 小白鸽WhiteDove - 崔崔：钻粉宠粉日！超多福利！138钻粉！,https://baheyi.pages.dev/douyu/228989
-bulaQoQ - CSGO添彩糕手少女,https://baheyi.pages.dev/douyu/10674166
+周笙zs - 哥哥可以刷点嘛，小钱办大事,https://baheyi.pages.dev/douyu/771592
+小野绿子midori - 【欢迎点歌】合肥第二歌姬,https://baheyi.pages.dev/douyu/9713879
 噗噗大王0v0 - 备战妹3努力变强,https://baheyi.pages.dev/douyu/12905922
-Sc一幸未晚 - 请善待二旬老人,https://baheyi.pages.dev/douyu/10294278
-Tyloo骄阳 - 马场桂林团播！Day6,https://baheyi.pages.dev/douyu/6049122
+特特zzz - 桂林山水甲天下 8813116,https://baheyi.pages.dev/douyu/8813116
+bulaQoQ - CSGO添彩糕手少女,https://baheyi.pages.dev/douyu/10674166
+尖尖同学Zzz - 唱歌小姐姐~福往者福来 爱出者爱返~,https://baheyi.pages.dev/douyu/457200
 神牛教丶教主 - 咬人鹅队上单牛教主,https://baheyi.pages.dev/douyu/432697
-咔咔酱kaka - 等你好久了~广东,https://baheyi.pages.dev/douyu/12842381
+Tyloo骄阳 - 马场桂林团播！Day6,https://baheyi.pages.dev/douyu/6049122
 王拉奇 - 【小奶团】GTA我来辣!!,https://baheyi.pages.dev/douyu/11144156
-幼崽Sama【南波家族】 - 和甜妹一起无畏契约咯,https://baheyi.pages.dev/douyu/12863136
+-花花 - 不要偷偷看啦,https://baheyi.pages.dev/douyu/12894302
+CSGO馒头 - 聊聊天打打游戏 6959154,https://baheyi.pages.dev/douyu/6959154
 Weirdo桃花岛主 - 7点ATE胜者组决赛！,https://baheyi.pages.dev/douyu/11637620
+幼崽Sama【南波家族】 - 和甜妹一起无畏契约咯,https://baheyi.pages.dev/douyu/12863136
+Sc一幸未晚 - 请善待二旬老人,https://baheyi.pages.dev/douyu/10294278
 北港ovo - 晚上好！！ 10267847,https://baheyi.pages.dev/douyu/10267847
+小歪ouo - 以稳六国服 娱乐一下,https://baheyi.pages.dev/douyu/10740395
 冲酱ccc - 桂林团播启动冲冲冲,https://baheyi.pages.dev/douyu/2561523
+绿子呀丶 - 唱情歌 美丽加笨等于灾难,https://baheyi.pages.dev/douyu/2701816
+小书妤o - 我想把你抱进夜里~新人,https://baheyi.pages.dev/douyu/12916717
 阿乐fps - 新人主播！需要支持！谢谢喵！,https://baheyi.pages.dev/douyu/7459835
-宁清颜 - 莫名其妙刷点？,https://baheyi.pages.dev/douyu/12750069
-晚潇X - 善有善报&nbsp;你有我抱～～,https://baheyi.pages.dev/douyu/12892227
-小铭XiaoMing阿 - 【小铭】龙游,https://baheyi.pages.dev/douyu/2140364
+湫汲 - 每天4点播 有车位！！！！！！！,https://baheyi.pages.dev/douyu/5171942
 狼人杀洛阳 - 三角洲摸红摸卡,https://baheyi.pages.dev/douyu/535321
-fufu哦 - 浙江第一温柔主播,https://baheyi.pages.dev/douyu/469277
-小露椰椰 - 还可观看两分钟,https://baheyi.pages.dev/douyu/12697029
-斗鱼吃鸡赛事 - 【叮当杯】总决赛重播,https://baheyi.pages.dev/douyu/100
-阿豪ei - 美测王八局 ！！！ 7421029,https://baheyi.pages.dev/douyu/7421029
-风笛ovo - 风笛：赛季初上分,https://baheyi.pages.dev/douyu/10362982
-JK口罩卡 - 杭州杭州！,https://baheyi.pages.dev/douyu/4673521
-非常小丶陈 - 非常757小陈之在233偷偷发育！,https://baheyi.pages.dev/douyu/11598427
-小乐碎片 - 钻石双倍嘻嘻哈哈,https://baheyi.pages.dev/douyu/9680646
-黑欢喜 - 耳石症犯了【双倍亲密】,https://baheyi.pages.dev/douyu/2456621
-expro食物 - 明天又是新的一天 807771,https://baheyi.pages.dev/douyu/807771
-一加一大王 - 【非常互娱】11月最后一天啦～,https://baheyi.pages.dev/douyu/12505425
-大余ya - 175 天秤座 会炒土豆丝,https://baheyi.pages.dev/douyu/9383155
-宋77o - ˇ ❤可爱要加冰，爱7要走心yo,https://baheyi.pages.dev/douyu/4822328
-欧根er - 有分同享带粉冲分！王者万象棋,https://baheyi.pages.dev/douyu/5140547
-帽子戏法Chess - 夺命象棋飞刀王，刁钻绝情手段,https://baheyi.pages.dev/douyu/4487219
-虎虎酱koi - 恭喜旻哥荣升星耀！！！,https://baheyi.pages.dev/douyu/12811045
-鱼玥一第七秒 - 发财 被爱 好运常在 12786302,https://baheyi.pages.dev/douyu/12786302
-骇客H4cker - dota之神回归第一天,https://baheyi.pages.dev/douyu/7314971
-lqscrisp - 天才决斗降临,https://baheyi.pages.dev/douyu/2739447
-YTG丶落幕 - 黄金双倍马场桂林团播,https://baheyi.pages.dev/douyu/9756096
 酷狗直播,#genre#
-美羊羊kk - 美羊羊kk,https://baheyi.pages.dev/kugou/51087636
-稀饭my - 稀饭my,https://baheyi.pages.dev/kugou/51082838
-艺涵Athena - 艺涵Athena,https://baheyi.pages.dev/kugou/5179240
-n柚柚n - n柚柚n,https://baheyi.pages.dev/kugou/51202198
+兔小呆吖 - 兔小呆吖,https://baheyi.pages.dev/kugou/6212970
 Morning清慕 - Morning清慕,https://baheyi.pages.dev/kugou/3809716
-小叶子Zzzo - 小叶子Zzzo,https://baheyi.pages.dev/kugou/50972476
-新人李李吖 - 新人李李吖,https://baheyi.pages.dev/kugou/51203849
-赵君黛 - 赵君黛,https://baheyi.pages.dev/kugou/51095791
-佳怡16号生日版 - 佳怡16号生日版,https://baheyi.pages.dev/kugou/51092972
-杨幂o - 杨幂o,https://baheyi.pages.dev/kugou/6751731
-困困包11 - 困困包11,https://baheyi.pages.dev/kugou/51098120
-涉外北北同學 - 涉外北北同學,https://baheyi.pages.dev/kugou/4624270
-Bz舞媚娘柒月 - Bz舞媚娘柒月,https://baheyi.pages.dev/kugou/3624549
-By秦七七7777777 - By秦七七7777777,https://baheyi.pages.dev/kugou/1567532
-闪闪shining - 闪闪shining,https://baheyi.pages.dev/kugou/50682078
-小小兔唔Owo - 小小兔唔Owo,https://baheyi.pages.dev/kugou/51084372
-林雨萱r - 林雨萱r,https://baheyi.pages.dev/kugou/3404876
-胡小闹ovo - 胡小闹ovo,https://baheyi.pages.dev/kugou/51089207
-li江淮月 - li江淮月,https://baheyi.pages.dev/kugou/50953973
-佳怡88888888 - 佳怡88888888,https://baheyi.pages.dev/kugou/51091250
-雪团团呀 - 雪团团呀,https://baheyi.pages.dev/kugou/51204982
-小鱼宝a - 小鱼宝a,https://baheyi.pages.dev/kugou/50678562
-丁屿夕 - 丁屿夕,https://baheyi.pages.dev/kugou/5801596
-飞伊1 - 飞伊1,https://baheyi.pages.dev/kugou/50814859
-新人安予 - 新人安予,https://baheyi.pages.dev/kugou/51202191
-新人月光mm - 新人月光mm,https://baheyi.pages.dev/kugou/51097931
-DS啤得水 - DS啤得水,https://baheyi.pages.dev/kugou/50721415
-DS尐布丁 - DS尐布丁,https://baheyi.pages.dev/kugou/50541718
-DS叁叁 - DS叁叁,https://baheyi.pages.dev/kugou/50738092
-星联汇甜十安8 - 星联汇甜十安8,https://baheyi.pages.dev/kugou/6929351
-纯欲欣宝 - 纯欲欣宝,https://baheyi.pages.dev/kugou/50641385
-迪迪kk - 迪迪kk,https://baheyi.pages.dev/kugou/51092136
-哇塞若澜 - 哇塞若澜,https://baheyi.pages.dev/kugou/3962471
 葫芦娃oo - 葫芦娃oo,https://baheyi.pages.dev/kugou/51095826
-HR望舒 - HR望舒,https://baheyi.pages.dev/kugou/51206284
-小香猪ovo - 小香猪ovo,https://baheyi.pages.dev/kugou/51202842
-六六接第陪 - 六六接第陪,https://baheyi.pages.dev/kugou/51203984
-白允熙333 - 白允熙333,https://baheyi.pages.dev/kugou/51202628
-娇娇xiuxin - 娇娇xiuxin,https://baheyi.pages.dev/kugou/1597916
-WL0598桂凤 - WL0598桂凤,https://baheyi.pages.dev/kugou/51095297
-欢乐逗y - 欢乐逗y,https://baheyi.pages.dev/kugou/3108079
-你的沐瑶吖吖 - 你的沐瑶吖吖,https://baheyi.pages.dev/kugou/4658140
-花臻臻 - 花臻臻,https://baheyi.pages.dev/kugou/51056164
-林淼淼666666 - 林淼淼666666,https://baheyi.pages.dev/kugou/51097592
+FY兮兮大王 - FY兮兮大王,https://baheyi.pages.dev/kugou/51203191
+迪迪kk - 迪迪kk,https://baheyi.pages.dev/kugou/51092136
+晨儿 - 晨儿,https://baheyi.pages.dev/kugou/1058130
+丁屿夕 - 丁屿夕,https://baheyi.pages.dev/kugou/5801596
+小叶子Zzzo - 小叶子Zzzo,https://baheyi.pages.dev/kugou/50972476
+苏微微 - 苏微微,https://baheyi.pages.dev/kugou/4268259
+桃汐然 - 桃汐然,https://baheyi.pages.dev/kugou/51032698
+董星甜 - 董星甜,https://baheyi.pages.dev/kugou/51029262
+雪团团呀 - 雪团团呀,https://baheyi.pages.dev/kugou/51204982
+赵君黛 - 赵君黛,https://baheyi.pages.dev/kugou/51095791
+困困包11 - 困困包11,https://baheyi.pages.dev/kugou/51098120
+苏颜ss - 苏颜ss,https://baheyi.pages.dev/kugou/51094720
+美羊羊kk - 美羊羊kk,https://baheyi.pages.dev/kugou/51087636
+念念不死S - 念念不死S,https://baheyi.pages.dev/kugou/5964212
+小鱼宝a - 小鱼宝a,https://baheyi.pages.dev/kugou/50678562
+Me知恩 - Me知恩,https://baheyi.pages.dev/kugou/4230257
+欣小琳 - 欣小琳,https://baheyi.pages.dev/kugou/1405079
+VV喵大喵 - VV喵大喵,https://baheyi.pages.dev/kugou/51098214
+九儿红火火 - 九儿红火火,https://baheyi.pages.dev/kugou/50249329
+奶糖可奈斯吖 - 奶糖可奈斯吖,https://baheyi.pages.dev/kugou/51080569
+琪琪8888888 - 琪琪8888888,https://baheyi.pages.dev/kugou/5642145
+羊娜娜c - 羊娜娜c,https://baheyi.pages.dev/kugou/1597934
+卡卡崽o - 卡卡崽o,https://baheyi.pages.dev/kugou/50670956
+闪闪shining - 闪闪shining,https://baheyi.pages.dev/kugou/50682078
+腾东新人羊羊 - 腾东新人羊羊,https://baheyi.pages.dev/kugou/51094267
+钱笑笑很哇塞吖 - 钱笑笑很哇塞吖,https://baheyi.pages.dev/kugou/4501753
+柳如烟新人 - 柳如烟新人,https://baheyi.pages.dev/kugou/51068708
+新人月光mm - 新人月光mm,https://baheyi.pages.dev/kugou/51097931
 美涵m - 美涵m,https://baheyi.pages.dev/kugou/51201856
-新人米宝 - 新人米宝,https://baheyi.pages.dev/kugou/51202805
-MJ一椰椰 - MJ一椰椰,https://baheyi.pages.dev/kugou/51081987
-DS温茶 - DS温茶,https://baheyi.pages.dev/kugou/51205707
-糖欣Baby - 糖欣Baby,https://baheyi.pages.dev/kugou/6012108
-Jz嘟嘟 - Jz嘟嘟,https://baheyi.pages.dev/kugou/51094213
-Jz小怡 - Jz小怡,https://baheyi.pages.dev/kugou/51092696
+布听布听呀 - 布听布听呀,https://baheyi.pages.dev/kugou/51080197
+星联汇奶糕 - 星联汇奶糕,https://baheyi.pages.dev/kugou/51096035
+玥猫子 - 玥猫子,https://baheyi.pages.dev/kugou/5439731
+程轩儿 - 程轩儿,https://baheyi.pages.dev/kugou/4576905
+李知知e - 李知知e,https://baheyi.pages.dev/kugou/4982946
+许言l - 许言l,https://baheyi.pages.dev/kugou/50964601
+qz雨微 - qz雨微,https://baheyi.pages.dev/kugou/51091435
+李夜熙 - 李夜熙,https://baheyi.pages.dev/kugou/3060401
+星联汇甜十安8 - 星联汇甜十安8,https://baheyi.pages.dev/kugou/6929351
+我勒个大土豆 - 我勒个大土豆,https://baheyi.pages.dev/kugou/51053524
+秋晴CC - 秋晴CC,https://baheyi.pages.dev/kugou/5613842
+W陆宛之 - W陆宛之,https://baheyi.pages.dev/kugou/5680451
+DS尐布丁 - DS尐布丁,https://baheyi.pages.dev/kugou/50541718
+腾东新人晚烬 - 腾东新人晚烬,https://baheyi.pages.dev/kugou/51206035
+新人李一卓 - 新人李一卓,https://baheyi.pages.dev/kugou/51203547
+壳壳c - 壳壳c,https://baheyi.pages.dev/kugou/51202184
+橙子呀ro - 橙子呀ro,https://baheyi.pages.dev/kugou/3589547
+新人安予 - 新人安予,https://baheyi.pages.dev/kugou/51202191
+妄书yi - 妄书yi,https://baheyi.pages.dev/kugou/4920784
+唐烟语 - 唐烟语,https://baheyi.pages.dev/kugou/50975159
+DS啤得水 - DS啤得水,https://baheyi.pages.dev/kugou/50721415
 来疯直播,#genre#
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418788", 甜心的银多多 - 甜心的银多多,https://baheyi.pages.dev/laifeng/9418788
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418753", 甜心有亿万 - 甜心有亿万,https://baheyi.pages.dev/laifeng/9418753
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8177513", 程佳祎 - 程佳祎 - 新主播第一天,https://baheyi.pages.dev/laifeng/8177513
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418825", 小美老师 - 小美老师,https://baheyi.pages.dev/laifeng/9418825
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9416464", 公主椰 - 公主椰 - 你的女朋友正在直播啦,https://baheyi.pages.dev/laifeng/9416464
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8149461", 一米 - 一米 - 一米,https://baheyi.pages.dev/laifeng/8149461
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:53648", 伊娃永记曾好 - 伊娃永记曾好 - 好的,https://baheyi.pages.dev/laifeng/53648
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9413864", MN土豆 - MN土豆,https://baheyi.pages.dev/laifeng/9413864
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418788", 甜心的银多多 - 甜心的银多多,https://baheyi.pages.dev/laifeng/9418788
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8139066", 怶怶 - 怶怶 - 新年好,https://baheyi.pages.dev/laifeng/8139066
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9416810", 葵儿 - 葵儿 - ~做你亲手养大的玫瑰~,https://baheyi.pages.dev/laifeng/9416810
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8177513", 程佳祎 - 程佳祎 - 新主播第一天,https://baheyi.pages.dev/laifeng/8177513
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8105750", 歌手এꦿ  娅歆 - 歌手এꦿ  娅歆,https://baheyi.pages.dev/laifeng/8105750
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8177232", ⁴肆月❤清歌 - ⁴肆月❤清歌 - 来听歌了,https://baheyi.pages.dev/laifeng/8177232
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418879", 锦溪阁 - 锦溪阁,https://baheyi.pages.dev/laifeng/9418879
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8173933", 一诺吖 - 一诺吖,https://baheyi.pages.dev/laifeng/8173933
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8070292", 迪丽♫奥力给 - 迪丽♫奥力给 - 一个爱唱歌的,https://baheyi.pages.dev/laifeng/8070292
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:621896", 有逼格是我呀 - 有逼格是我呀 - 大哥们都好,https://baheyi.pages.dev/laifeng/621896
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8138715", 纯儿恭喜缨子43 - 纯儿恭喜缨子43,https://baheyi.pages.dev/laifeng/8138715
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9418763", 没错我是Ty - 没错我是Ty,https://baheyi.pages.dev/laifeng/9418763
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8164713", 暖☆暖 - 暖☆暖,https://baheyi.pages.dev/laifeng/8164713
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8149461", 一米 - 一米 - 一米,https://baheyi.pages.dev/laifeng/8149461
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8141391", 卑微旎旎 - 卑微旎旎,https://baheyi.pages.dev/laifeng/8141391
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8177366", 方圆♬♪♩♫ - 方圆♬♪♩♫ - 带你飞,https://baheyi.pages.dev/laifeng/8177366
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8162225", 可爱的小废物吖 - 可爱的小废物吖 - 么么哒,https://baheyi.pages.dev/laifeng/8162225
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:634797", 班长恭喜云缨43 - 班长恭喜云缨43 - 一个勇往直前努力拼搏的班长,https://baheyi.pages.dev/laifeng/634797
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8122883", 潼潼~ - 潼潼~ - 别在外面看了，还不进,https://baheyi.pages.dev/laifeng/8122883
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:648946", 没错我是大湿 - 没错我是大湿 - 在外面整会,https://baheyi.pages.dev/laifeng/648946
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8179880", 妍妍加油鸭 - 妍妍加油鸭,https://baheyi.pages.dev/laifeng/8179880
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8183505", 丽吖 - 丽吖 - 茫茫人海中  缘来是你,https://baheyi.pages.dev/laifeng/8183505
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:47434", 小妖唱歌给你听 - 小妖唱歌给你听,https://baheyi.pages.dev/laifeng/47434
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8164713", 暖☆暖 - 暖☆暖,https://baheyi.pages.dev/laifeng/8164713
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8156603", 捡只月亮 - 捡只月亮,https://baheyi.pages.dev/laifeng/8156603
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:47788", 进进。 - 进进。,https://baheyi.pages.dev/laifeng/47788
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8146213", 新主播瑞琳 - 新主播瑞琳,https://baheyi.pages.dev/laifeng/8146213
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9415629", 笑笑⁵²⁰ - 笑笑⁵²⁰,https://baheyi.pages.dev/laifeng/9415629
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8030202", 可乐·有毒 - 可乐·有毒 - Come on萨计划,https://baheyi.pages.dev/laifeng/8030202
 m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9414492", 紫烟 - 紫烟,https://baheyi.pages.dev/laifeng/9414492
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8183511", 小u. - 小u.,https://baheyi.pages.dev/laifeng/8183511
+m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9415629", 笑笑⁵²⁰ - 笑笑⁵²⁰,https://baheyi.pages.dev/laifeng/9415629
 Twitch直播,#genre#
 加藤純一うん〇ちゃん - ハイゲFIANLの出演者一人一人に感謝を述べていく放送,https://baheyi.pages.dev/twitch/kato_junichi0817
-StRoGo - 🔴 Astralis 1:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот,https://baheyi.pages.dev/twitch/strogo
+StRoGo - 🔴 Astralis 1:1 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот,https://baheyi.pages.dev/twitch/strogo
 PGL - [A] Astralis vs. The MongolZ - PGL Major Singapore 2026 - Stage 2 - Round 4 - Advancement Match,https://baheyi.pages.dev/twitch/pgl
-bySL4M - Astralis [1:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit,https://baheyi.pages.dev/twitch/bysl4m
-ゆゆうた押忍 - ハイゲ 楽しかったんだよ,https://baheyi.pages.dev/twitch/yuyuta0702
-Bijusan - VCT 2027 開幕特番をまったり見るびざいゆ Supported by Riot Games,https://baheyi.pages.dev/twitch/bijusan
+布団ちゃんと申します - ハイゲfinalとても楽しんでしまい、記憶が混濁している男の放送,https://baheyi.pages.dev/twitch/indegnasen0706
+bySL4M - Astralis [1:1] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit,https://baheyi.pages.dev/twitch/bysl4m
+PGL_CS2 - [B] 100 Thieves vs. PVISION - PGL Major Singapore 2026 - Stage 2 - Round 4 - Elimination Match,https://baheyi.pages.dev/twitch/pgl_cs2
+k4sen - おい@9,https://baheyi.pages.dev/twitch/k4sen
 summit1g - 60 Rogue WoW Forever. Streamer has not gotten mad at games in <1> days. - !journey for %10 off - !starforge @StarforgeSystems,https://baheyi.pages.dev/twitch/summit1g
-sasatikk - 山本強盗団 ROB RUN Day1 w/ ゆうた mh,https://baheyi.pages.dev/twitch/sasatikk
-PGL_CS2 - [B] FlyQuest vs. Eternal Fire - PGL Major Singapore 2026 - Stage 2 - Round 4 - Elimination Match,https://baheyi.pages.dev/twitch/pgl_cs2
-Lazvell - VCT 2027 開幕特番 Supported by Riot Games #PR,https://baheyi.pages.dev/twitch/lazvell
-ironmouse - 🔴DROPS🔴SHORT LATINA STAYING UP LATE| !starframe !ironmart !weverse !glamb !omocat !cheeky !ht !starforge !tts !merch !razer,https://baheyi.pages.dev/twitch/ironmouse
-yourragegaming - 🔥TWITTER REACTS🔥GTA 6 STORYMODE(69% COMPLETION),https://baheyi.pages.dev/twitch/yourragegaming
-cs2_paragon_ru - [RU] REDZONE | Astralis [1:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs  @siberiancaster & @Roma_roo,https://baheyi.pages.dev/twitch/cs2_paragon_ru
 melharucos - NASRAL 2026 - Ждем главное событие года,https://baheyi.pages.dev/twitch/melharucos
-CoconutB - SOLO ROBBING THE RUN,https://baheyi.pages.dev/twitch/coconutb
-royals - 🔴FRONT PAGE STREAM🔴 • USE CODE ROYALSFN #ad !discord !socials !dono,https://baheyi.pages.dev/twitch/royals
+ironmouse - 🔴DROPS🔴SHORT LATINA STAYING UP LATE| !starframe !ironmart !weverse !glamb !omocat !cheeky !ht !starforge !tts !merch !razer,https://baheyi.pages.dev/twitch/ironmouse
+Bijusan - まったりびざいゆ,https://baheyi.pages.dev/twitch/bijusan
+あゆたろうだよ - ハイゲ振り返り視聴会場,https://baheyi.pages.dev/twitch/ayutarochan
+cs2_paragon_ru - [RU] REDZONE | Astralis [1:1] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs  @siberiancaster & @Roma_roo,https://baheyi.pages.dev/twitch/cs2_paragon_ru
+夢野あかり - 20時からＤＤ二次会,https://baheyi.pages.dev/twitch/akarindao
+stariy_bog - ПАТЧ  НАШЕЛ ИМБУ  16000 ММР  УСТАЛ  ПОДНИМАЮ РЕЙТИНГ  ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ,https://baheyi.pages.dev/twitch/stariy_bog
 JLTomy - [SUBATHON MIAMI] Papote avec @Aenot ! | !holy !free !astro !bfd !tr,https://baheyi.pages.dev/twitch/jltomy
+あっさりしょこー - お疲れさまでした,https://baheyi.pages.dev/twitch/assarisyoko1
+steel - ИРЛ СНЕГ СУГРОБЫ -40 ПАРНЫЙ ДРИФТ | !bb !tg,https://baheyi.pages.dev/twitch/steel
+cs2_maincast - [UA] Astralis vs The MongolZ (1-1) BO3 | PGL Major Singapore 2026: Stage 2 | by @kvan & @lyonder_cast,https://baheyi.pages.dev/twitch/cs2_maincast
+TenZ - T1 TENZ,https://baheyi.pages.dev/twitch/tenz
 enzzai - ☀️ДУБАЙ | МОУШНГЕЙТ ПАРК | ДЕНЬ 3 W/ @WHYLOLLYCRY | !ggsel,https://baheyi.pages.dev/twitch/enzzai
-aiyumisidee - поднимаю СНГ с колен | !онлик !boosty !туз !iq !чсв,https://baheyi.pages.dev/twitch/aiyumisidee
-Maximilian_DOOD - LETHAL COMPA...er  SPECIES UNKNOWN w/YoVideogames,https://baheyi.pages.dev/twitch/maximilian_dood
-xRohat - @Gleggmire ZU BESUCH! | CHARITY STREAM - TAG 30 | !spende !spendenziel | !wolt !revolut !inzone !supercell !scuf,https://baheyi.pages.dev/twitch/xrohat
-Valkyrae - 🔴IM HOME! VARIETY GAMIN ✨ WON JASONtheWEENIE'S VALORANT TOURNAMENT! (also live on yt),https://baheyi.pages.dev/twitch/valkyrae
-Kyedae - REAL CHUNGUS HOURS (got 3rd in JTW tourney),https://baheyi.pages.dev/twitch/kyedae
-samueletienne - LA MATINÉE EST TIENNE (vous m'avez manqué),https://baheyi.pages.dev/twitch/samueletienne
-el_yuste - [SORTEO HOY] PP gana. Vox Sube. ¿Qué puede aprender la izq? LDLV 10:30 Game Awards. Expansión Silksong - !proton !ldlv3 !incogni,https://baheyi.pages.dev/twitch/el_yuste
-Koma - 9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg,https://baheyi.pages.dev/twitch/koma
-fl0m - PGL Major Singapore 2026 - Stage 2 - Round 4,https://baheyi.pages.dev/twitch/fl0m
-maxim - MAXIM vs CHAT | !pmm !razer !snocks !koro !holzkern #Werbung,https://baheyi.pages.dev/twitch/maxim
+CR_rion - VCT2027 開幕特番ウォチパ Supported by Riot Games,https://baheyi.pages.dev/twitch/cr_rion
 pelaajatcom - ✨ PGL Major Singapore Stage 2 ✅ Astralis vs The MongolZ ✅🎙️ @oonraimo & @SamppaCS2 ✨,https://baheyi.pages.dev/twitch/pelaajatcom
-印尼乙,#genre#
-印尼乙 伯斯古古杜斯 vs 棉兰 - 直播7,https://hello.ooo0ooo.top/live/4641196.m3u8
-印尼乙 伯斯古古杜斯 vs 棉兰 - 原声5,https://pul-tenm.gkykp.com/live/sd-1-4641196.m3u8?txSecret=a131ae0ebd4395f93fe0f3b67a53edf6&txTime=6B0E9C08
+老皮 - 【老皮】 GTA6 DOW4快上了啊！！！,https://baheyi.pages.dev/twitch/mobilmobil
+fl0m - PGL Major Singapore 2026 - Stage 2 - Round 4,https://baheyi.pages.dev/twitch/fl0m
+xRohat - LETZTER TAG CHARITY STREAM - TAG 30 | !spende !spendenziel | !wolt !revolut !inzone !supercell !scuf,https://baheyi.pages.dev/twitch/xrohat
+Maximilian_DOOD - LETHAL COMPA...er  SPECIES UNKNOWN w/YoVideogames,https://baheyi.pages.dev/twitch/maximilian_dood
+CoconutB - SOLO ROBBING THE RUN,https://baheyi.pages.dev/twitch/coconutb
+Koma - 9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg,https://baheyi.pages.dev/twitch/koma
+中NBL,#genre#
+中NBL 杭州经纬 vs 烟台白燕 - 直播13,https://hello.ooo0ooo.top/live/3960568.m3u8
+中NBL 杭州经纬 vs 烟台白燕 - 原声10,https://pul-tenm.gkykp.com/live/sd-2-3960568.m3u8?txSecret=2982cc5e438554446f9922a6b92af112&txTime=6B0EB8A0
+乌克超,#genre#
+乌克超 库德里夫卡 vs 哈尔科夫冶金 - 直播4,https://hello.ooo0ooo.top/live/4569733.m3u8
+乌克超 库德里夫卡 vs 哈尔科夫冶金 - 原声1,https://pul-tenm.gkykp.com/live/sd-1-4569733.m3u8?txSecret=b996626ba56fdf66e443a7576c2bd3a2&txTime=6B0EB8A0
+亚杯预,#genre#
+亚杯预 斯里兰卡 vs 科威特 - 直播15,https://hello.ooo0ooo.top/live/3943524.m3u8
+亚杯预 斯里兰卡 vs 科威特 - 原声2,https://pul-tenm.gkykp.com/live/sd-2-3943524.m3u8?txSecret=3434c0529527bdc6db7b427780c76f1a&txTime=6B0EB8A0
+亚美超,#genre#
+亚美超 萨达拉帕特 vs 阿拉拉特亚美尼亚 - 直播12,https://hello.ooo0ooo.top/live/4578965.m3u8
+亚美超 萨达拉帕特 vs 阿拉拉特亚美尼亚 - 原声9,https://pul-tenm.gkykp.com/live/sd-1-4578965.m3u8?txSecret=83dd8053a5bfce1c0745e37bcf0e426f&txTime=6B0EB8A0
 印度甲,#genre#
 印度甲 斯雷尼迪FC vs 喀拉拉邦 - 直播3,https://hello.ooo0ooo.top/live/4660100.m3u8
-印度甲 斯雷尼迪FC vs 喀拉拉邦 - 原声8,https://pul-tenm.gkykp.com/live/sd-1-4660100.m3u8?txSecret=a20babb088fb70140f4c1f1122503573&txTime=6B0EA388
+印度甲 斯雷尼迪FC vs 喀拉拉邦 - 原声8,https://pul-tenm.gkykp.com/live/sd-1-4660100.m3u8?txSecret=d7d0f64e8ab6645891e6d4032b7c0a8c&txTime=6B0EB8A0
 印班超,#genre#
 印班超 阿格尼普拉 vs 卡纳塔卡启动 - 直播2,https://hello.ooo0ooo.top/live/4673321.m3u8
-缅甸联,#genre#
-缅甸联 蒂察尔阿尔曼 vs 雅丹纳博 - 直播5,https://hello.ooo0ooo.top/live/4640990.m3u8
-缅甸联 蒂察尔阿尔曼 vs 雅丹纳博 - 原声2,https://pul-tenm.gkykp.com/live/sd-1-4640990.m3u8?txSecret=fd191eade221aace25b28286ba42b3d0&txTime=6B0EA388
-韩女甲,#genre#
-韩女甲 友利银行女篮 vs 新韩银行大鸟女篮 - 直播11,https://hello.ooo0ooo.top/live/3946120.m3u8
-韩女甲 友利银行女篮 vs 新韩银行大鸟女篮 - 原声4,https://pul-tenm.gkykp.com/live/sd-2-3946120.m3u8?txSecret=1646c255a5982b2ab3e07af7d16d91f9&txTime=6B0EA388
+沙特甲,#genre#
+沙特甲 安瓦尔 vs 祖尔菲 - 直播14,https://hello.ooo0ooo.top/live/4602070.m3u8
+沙特甲 安瓦尔 vs 祖尔菲 - 原声3,https://pul-tenm.gkykp.com/live/sd-1-4602070.m3u8?txSecret=cd1c1176c2a9f90ad40b22c85a5ec91c&txTime=6B0EB8A0
 赛事回放,#genre#
-11-30 13:35 印班超 皇家班加罗尔 vs 星联队 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5eef97935001834830405202917/playlist_eof.m3u8?t=6b0d97f8&us=0a39ef3959&sign=40bc5959b7b346af3464d0fe4d625519
-11-30 11:35 日篮B2 冈山三环 vs 名古屋战鹰 (72-63) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/062f34ed5001834830343400820/playlist_eof.m3u8?t=6b0d981b&us=605bf3acd5&sign=7ac559482e92425f8916e6dfb3e17e6f
-11-30 11:00 墨西超 蓝十字 vs 莱昂 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/361368a05001834830347295625/playlist_eof.m3u8?t=6b0d9863&us=0ed154b80c&sign=bf652b0317888b604ec180628db12c5a
-11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba9448e05001834830288046654/playlist_eof.m3u8?t=6b0d98d2&us=f803c51ef5&sign=1139aecee8a96e7ea88f97ff37e60092
-11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0dd66a8b5001834830343799487/playlist_eof.m3u8?t=6b0d98d2&us=f803c51ef5&sign=549d4ca02c645fde84cafee3df4405af
-11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5586f79b5001834830378850601/playlist_eof.m3u8?t=6b0d98d2&us=f803c51ef5&sign=35976324710bfbd61b5e4e22be6a8572
-11-30 09:30 NBA 勇士 vs 快船 (105-103) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d6a734eb5001834830332859996/playlist_eof.m3u8?t=6b0d97f4&us=9bcd3038a0&sign=e0442b35540d4870d48cfc92ea3bcdc1
-11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/506e7fff5001834830218541579/playlist_eof.m3u8?t=6b0d97f4&us=9bcd3038a0&sign=a6d6cf4df76ad04d580d904ef9e744b7
-11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2eb9d895001834830383259778/playlist_eof.m3u8?t=6b0d97f4&us=9bcd3038a0&sign=26907339975517c64c3257e5a2ec2349
-11-30 09:00 墨西超 瓜达拉哈拉 vs 帕丘卡 (4-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/168eb93a5001834830381147382/playlist_eof.m3u8?t=6b0d97ba&us=6778f88fc6&sign=065c1f9fd5376e18642403d086afdf74
-11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a82e39d75001834830369240019/playlist_eof.m3u8?t=6b0d98ec&us=9516bf7d86&sign=166a0e5d6cb146a9f00d4d17315888e7
-11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0a30abf05001834830336800511/playlist_eof.m3u8?t=6b0d98ec&us=9516bf7d86&sign=ab690b4b4b17d2b9aeb834874e3efc5f
-11-30 07:30 哥伦甲 麦德林独立 vs 云斯卡尔达斯 (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c140bebe5001834830366242846/playlist_eof.m3u8?t=6b0d9882&us=0b24bd7f41&sign=a903ce47ad9b5a3e12de12ff332d718f
-11-30 07:30 智利甲 拉卡莱拉联 vs 康塞普西翁大学 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/556f33365001834830280191183/playlist_eof.m3u8?t=6b0d98bc&us=c20f2c5e73&sign=8a72a1a6a43e7c36a1c2ccabbc01065b
-11-30 07:30 智利甲 努布伦斯 vs 科布雷萨尔 (2-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/804be4655001834830365794923/playlist_eof.m3u8?t=6b0d98f5&us=950e9f724f&sign=be8d80180ef3f9a306f6b0a181ff3943
-11-30 07:30 阿甲 博卡青年 vs 拉普拉塔体操 (0-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/163e381d5001834830374393407/playlist_eof.m3u8?t=6b0d98fc&us=0ce2806f3e&sign=04e438937e89ee31e506ec47fa785eeb
-11-30 07:30 智利甲 埃弗顿VM vs 奥伊金斯 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/172044d35001834830207531174/playlist_eof.m3u8?t=6b0d981d&us=3e88af0ce8&sign=b539159da0b68da6918b15321ef9fa2e
-11-30 07:30 智利甲 奥达科斯 vs 帕莱斯蒂诺 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/98ab6e785001834830321643934/playlist_eof.m3u8?t=6b0d97bc&us=0adf9b0f34&sign=5a94a47afb6e3356484ad7ea8a190615
-11-30 07:15 国际友谊 阿根廷女足 vs 德国女足 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/19d191a15001834830207684296/playlist_eof.m3u8?t=6b0d97e2&us=ff1db2674e&sign=1fcde19497934ce4a5c8d5f7d7c60db2
-11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba33a2d35001834830209902107/playlist_eof.m3u8?t=6b0d981e&us=da6a7f39b2&sign=1614a44b065de98be958b60a6ec1be70
-11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/85b98d585001834830277205354/playlist_eof.m3u8?t=6b0d981e&us=da6a7f39b2&sign=cdfdca4d800b14201fc61039ec526b6e
-11-30 07:00 NCAA 加州州立弗雷斯诺分校 vs 南达科他州立大学 (81-79) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/795029f45001834830372200935/playlist_eof.m3u8?t=6b0d9826&us=e38fb5cb06&sign=846bbe42ab901b7833af4914b56d3c35
-11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e487ddda5001834830370476325/playlist_eof.m3u8?t=6b0d9895&us=ec52c8f8e6&sign=a6df52ea2fbf151459595b98807f1567
-11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e24570035001834830370387873/playlist_eof.m3u8?t=6b0d9895&us=ec52c8f8e6&sign=2ebcd5bbb2f331b845d7cc5d69a07066
-11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e90b4d795001834830370651662/playlist_eof.m3u8?t=6b0d9895&us=ec52c8f8e6&sign=d2fec12836fc3a0c158ab012bfb50497
-11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d856c1a05001834830363191578/playlist_eof.m3u8?t=6b0d98f5&us=950e9f724f&sign=ff8aabd80bf6df9bd26bac0b093c10a4
-11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16e9fa865001834830207501110/playlist_eof.m3u8?t=6b0d98f5&us=950e9f724f&sign=0320e8ad198736ac414be89d2cc37b51
-11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c11edfa5001834830331965370/playlist_eof.m3u8?t=6b0d98f5&us=950e9f724f&sign=b4a484fe20b08d1c30a66348aad24244
-11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5015d6bf5001834830320808768/playlist_eof.m3u8?t=6b0d982d&us=6773a27234&sign=13eaf1a34de16ddf7713be12362de239
-11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/144d93fe5001834830319653842/playlist_eof.m3u8?t=6b0d982d&us=6773a27234&sign=b2be0654b0c325f328311ffc6e01af41
-11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f50c395001834830324393363/playlist_eof.m3u8?t=6b0d982d&us=6773a27234&sign=29af1ada07723b478e262ff3a753a97a
-11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/df84c8fd5001834830370229782/playlist_eof.m3u8?t=6b0d98e0&us=661d84e4a9&sign=236cfe06b5ecb25dfc1200d3962ae006
-11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fa570def5001834830275889739/playlist_eof.m3u8?t=6b0d98e0&us=661d84e4a9&sign=60563c7dc4e1471d3382e07fb4fd56f8
-11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e25538915001834830370393120/playlist_eof.m3u8?t=6b0d98e0&us=661d84e4a9&sign=40b6ddaa0fc085fc291aa6697d6fe520
-11-30 07:00 巴拉甲 圣洛伦佐体育会 vs 艾美利亚诺体育 (4-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c103fda5001834830331962139/playlist_eof.m3u8?t=6b0d980c&us=09e9c4d1b7&sign=6e18ddbf50609ea9d272628699ba92a2
-11-30 07:00 巴拉甲 亚松森自由 vs 五月二日体育会 (3-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c672ea5b5001834830373228580/playlist_eof.m3u8?t=6b0d986a&us=da48ec2fa2&sign=fdf551b6aa23dc828ec726c2d8c4b4cd
-11-30 06:30 委内超 塔奇拉竞技 vs 卡拉波波 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/37fb60685001834830364993674/playlist_eof.m3u8?t=6b0d9880&us=8b2abf0a24&sign=04d925bdd7cb16a0616662f8bf254432
-11-30 06:30 巴西甲 米内罗竞技 vs 瓦斯科达伽马 (0-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a3ab86485001834830369066849/playlist_eof.m3u8?t=6b0d9865&us=161643bb3e&sign=4c6605600541be77475a8a79d1c7222a
-11-30 06:00 NCAA 德州州立 vs 尼古拉斯州立大学 (82-61) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a41d72155001834830281204573/playlist_eof.m3u8?t=6b0d97f7&us=be261ab0cf&sign=fc9b30a4c220daf976af2966663286d1
-11-30 06:00 NCAA 新奥尔良大学 vs 佛罗里达湾岸大学 (86-95) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2a3faebd5001834830330089584/playlist_eof.m3u8?t=6b0d9870&us=39c1b34be1&sign=7a182981fa0bcbe855be00169acf2b14
-11-30 06:00 NCAA 萨姆福德学院 vs 波因特大学 (108-63) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8043e9725001834830331445180/playlist_eof.m3u8?t=6b0d982d&us=6773a27234&sign=5c5f72ddabe9546f39775fda5b8e8968
-11-30 06:00 哥斯乙 格雷西亚市政 vs 萨尔基 (1-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1081566b5001834830367338888/playlist_eof.m3u8?t=6b0d985f&us=bfdb076e27&sign=c096b43cd1dd17e95d6c4cc4bfaf99ba
-11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e07507dd5001834830315660568/playlist_eof.m3u8?t=6b0d98cb&us=820b69458b&sign=32115aebd641ff2c2dc4b6b10bfd2dda
-11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bf24a2445001834830366177980/playlist_eof.m3u8?t=6b0d98cb&us=820b69458b&sign=041af13fc20cdd765dc94498e535d405
-11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/109006555001834830367342142/playlist_eof.m3u8?t=6b0d98cb&us=820b69458b&sign=505d34dbd3a2c827101615f53eff1d7d
-11-30 05:30 巴西甲 米拉索 vs 巴拉纳竞技 (3-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5f7748d85001834830327333950/playlist_eof.m3u8?t=6b0d9862&us=af985fb02e&sign=f8bfc64478d24bd170d4d76abad8bf87
-11-30 05:30 巴西甲 科林蒂安 vs 格雷米奥 (3-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e765b2e05001834830315956518/playlist_eof.m3u8?t=6b0d9837&us=be37762927&sign=301074db14c9f928f65b74ba4bfcfde1
-11-30 05:30 巴西甲 巴西国际 vs 布拉干蒂诺RB (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f042b95001834830365441751/playlist_eof.m3u8?t=6b0d9833&us=1573375ccc&sign=99200f7b889bc174d74caec7773c3787
-11-30 05:15 玻利甲 玻利瓦尔 vs 拉巴斯准备 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/985a50e05001834830355945147/playlist_eof.m3u8?t=6b0d9803&us=377bce52a7&sign=4106a95704745c07ff3f9c7294b99323
-11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9dd22d415001834830362966174/playlist_eof.m3u8?t=6b0d9890&us=73d9c01733&sign=6227142da8f37e428f628e8b2c6638a7
-11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3b2d84145001834830354260722/playlist_eof.m3u8?t=6b0d9890&us=73d9c01733&sign=555c37df1e931f3032d670add1f202fb
-11-30 05:00 NCAA 斯坦福大学 vs 波特兰大学 (81-60) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c2daf9645001834830359532677/playlist_eof.m3u8?t=6b0d9866&us=bc8a1de9a0&sign=d3e88b3098a73db577d0cf1df8081676
-11-30 05:00 NCAA 北达科他州立大学 vs 博伊西州立大学 (73-97) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/84ab9e205001834830365950843/playlist_eof.m3u8?t=6b0d988c&us=e97927c71b&sign=f7661fea3e661bc135f631abfb59d2b9
-11-30 05:00 NCAA 艾德华兹维尔大学 vs 德州圣安东尼大学 (81-65) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fc3b33bd5001834830275921437/playlist_eof.m3u8?t=6b0d97c9&us=419e87c034&sign=50cacdb87b763f004a5da492b3348637
-11-30 05:00 NCAA 美国大学 vs 汉普顿大学 (78-61) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4038514b5001834830201174601/playlist_eof.m3u8?t=6b0d98bd&us=deaa700fc8&sign=d1e832835895bffc178788d8365f13b1
-11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/916e8da05001834830202311002/playlist_eof.m3u8?t=6b0d9874&us=729c149734&sign=c3549c9a9e1c853896b35b656186e8a0
-11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3f946c035001834830354429982/playlist_eof.m3u8?t=6b0d9874&us=729c149734&sign=945f2ea5beba8cfc731e6003a21b36b3
-11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f7fe9ac55001834830275783718/playlist_eof.m3u8?t=6b0d9874&us=729c149734&sign=3b77f57268ea976ff9b830d4ca940a23
-11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/21b6aa965001834830316156515/playlist_eof.m3u8?t=6b0d98be&us=f37a553e58&sign=6e26cadc703fd73d14d6ee5102c4873a
-11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5efa3c75001834830274527599/playlist_eof.m3u8?t=6b0d98be&us=f37a553e58&sign=114659e264963ad06af000ae03a7948d
-11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e635d15b5001834830363779012/playlist_eof.m3u8?t=6b0d98be&us=f37a553e58&sign=6354b93ce21a3013a473f84519af6efa
-11-30 05:00 智利甲 天主大学 vs 瓦奇巴托 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fb96e1d75001834830312727246/playlist_eof.m3u8?t=6b0d97f8&us=0a39ef3959&sign=8cb05058257153fda8a1b25049974dff
-11-30 05:00 智利甲 康塞普西翁 vs 智利大学 (1-5) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d077b4d95001834830356060925/playlist_eof.m3u8?t=6b0d988c&us=e97927c71b&sign=a3d0e8cdcb8a58c039760461aac1d561
-11-30 04:30 NCAA 南佛罗里达大学 vs 圣路易斯大学 (87-84) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c773ad1a5001834830359723242/playlist_eof.m3u8?t=6b0d97f8&us=0a39ef3959&sign=826ffee4ffbf8128cd8d1e6898e9237b
-11-30 04:30 NBA 骑士 vs 热火 (119-124) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f08ef54a5001834830200025408/playlist_eof.m3u8?t=6b0d985e&us=f8f9c09247&sign=bfc685696200f3af57cbee6729327f2e
-11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/eebc47385001834830360048761/playlist_eof.m3u8?t=6b0d985e&us=f8f9c09247&sign=d34ded53b79d7d763eaa4119f9fcbd40
-11-30 04:30 NBA 骑士 vs 热火 (119-124) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/01977ab95001834830360870921/playlist_eof.m3u8?t=6b0d985e&us=f8f9c09247&sign=10b300c355046e450343287816f6fb02
-11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/640791195001834830310833819/playlist_eof.m3u8?t=6b0d97d6&us=e88c985979&sign=5b1c0f19fa2cd6d9ddfe273b023d46a8
-11-30 04:30 葡超 波尔图 vs 葡萄牙体育 (2-0) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5b2e8785001834830311384087/playlist_eof.m3u8?t=6b0d97d6&us=e88c985979&sign=f7eff8beda62bbe7219b6069e107c4e7
-11-30 04:30 巴拉甲 波特诺山丘 vs 亚松森瓜拉尼 (0-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4bf754f75001834830361736116/playlist_eof.m3u8?t=6b0d98a7&us=5c997f3eb3&sign=0972c44efdd30d66fae0b1fb73797a64
+11-30 17:00 缅甸联 蒂察尔阿尔曼 vs 雅丹纳博 (2-4) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7bf050305001834830372345111/playlist_eof.m3u8?t=6b0dad74&us=e5420f5445&sign=75b0d7f237bd1c92839f101ad34b9e04
+11-30 16:30 印尼乙 伯斯古古杜斯 vs 棉兰 (0-3) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/43004fe35001834830259078069/playlist_eof.m3u8?t=6b0dad16&us=4cf4f38ab6&sign=1d8a71bde987bc8a53c1cd2052c433d7
+11-30 16:00 印班超 特克尼克 vs 班加罗尔联合会 (1-7) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d4009b565001834830410658702/playlist_eof.m3u8?t=6b0dacb1&us=35dbb9b4e0&sign=3f6fb697dc785cf865737fa1cfb05b3b
+11-30 13:35 印班超 皇家班加罗尔 vs 星联队 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5eef97935001834830405202917/playlist_eof.m3u8?t=6b0dad01&us=1976065f0d&sign=6b6d7bcb827985b89936911b0180d78f
+11-30 11:35 日篮B2 冈山三环 vs 名古屋战鹰 (72-63) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/062f34ed5001834830343400820/playlist_eof.m3u8?t=6b0dad16&us=4cf4f38ab6&sign=435267e3706e7b13322be697077ecbee
+11-30 11:00 墨西超 蓝十字 vs 莱昂 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/361368a05001834830347295625/playlist_eof.m3u8?t=6b0dad4e&us=30a7f14018&sign=1f63348ec73e0a324ddb49722393cfcb
+11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba9448e05001834830288046654/playlist_eof.m3u8?t=6b0dad9b&us=88c6768646&sign=6f52687e61fce5c87aa290a6f17981f2
+11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0dd66a8b5001834830343799487/playlist_eof.m3u8?t=6b0dad9b&us=88c6768646&sign=c4571d35287c0e488ecbc5a24f3749aa
+11-30 10:00 NBA 国王 vs 森林狼 (98-116) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5586f79b5001834830378850601/playlist_eof.m3u8?t=6b0dad9b&us=88c6768646&sign=83e0555bd5a154b4fa46bc7f15eeedfc
+11-30 09:30 NBA 勇士 vs 快船 (105-103) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d6a734eb5001834830332859996/playlist_eof.m3u8?t=6b0dad3e&us=c694bea062&sign=456281580f85a00918149a954ee7e90f
+11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/506e7fff5001834830218541579/playlist_eof.m3u8?t=6b0dad3e&us=c694bea062&sign=3b2190c7c2d86a56223279f828052630
+11-30 09:30 NBA 勇士 vs 快船 (105-103) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2eb9d895001834830383259778/playlist_eof.m3u8?t=6b0dad3e&us=c694bea062&sign=b5675e18fd374bd38df1a1bf09b6f1be
+11-30 09:00 墨西超 瓜达拉哈拉 vs 帕丘卡 (4-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/168eb93a5001834830381147382/playlist_eof.m3u8?t=6b0dad35&us=cfa3a7eeed&sign=5c57f26f4ddb598855c2a2f01ce400a2
+11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a82e39d75001834830369240019/playlist_eof.m3u8?t=6b0dacee&us=23bdf590e6&sign=1428f16be0debb542a92671bc55fad1f
+11-30 08:10 世预美 波多黎各 vs 乌拉圭 (82-87) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0a30abf05001834830336800511/playlist_eof.m3u8?t=6b0dacee&us=23bdf590e6&sign=6bf466aa20b60435c442e70df1a51c37
+11-30 07:30 哥伦甲 麦德林独立 vs 云斯卡尔达斯 (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c140bebe5001834830366242846/playlist_eof.m3u8?t=6b0dac8e&us=b87b2cb7e2&sign=2d6cae836e3c4b411bb4bbe0d87f81bd
+11-30 07:30 智利甲 拉卡莱拉联 vs 康塞普西翁大学 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/556f33365001834830280191183/playlist_eof.m3u8?t=6b0dac5f&us=85aceb3a79&sign=200ade0550c214d0a88dba5e1a064260
+11-30 07:30 智利甲 努布伦斯 vs 科布雷萨尔 (2-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/804be4655001834830365794923/playlist_eof.m3u8?t=6b0dacc4&us=5041fa3330&sign=59312df42fd98504d27841a0886f260f
+11-30 07:30 阿甲 博卡青年 vs 拉普拉塔体操 (0-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/163e381d5001834830374393407/playlist_eof.m3u8?t=6b0dad14&us=3b4ab88379&sign=dbd0e8ad564509c5bc9c4b1cd2c51ea5
+11-30 07:30 智利甲 埃弗顿VM vs 奥伊金斯 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/172044d35001834830207531174/playlist_eof.m3u8?t=6b0dad13&us=1215409992&sign=ae8ea2abb3cc779293780e2a8c7d1be7
+11-30 07:30 智利甲 奥达科斯 vs 帕莱斯蒂诺 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/98ab6e785001834830321643934/playlist_eof.m3u8?t=6b0dad13&us=1215409992&sign=7596793027ae7d84a02bb5727a89160c
+11-30 07:15 国际友谊 阿根廷女足 vs 德国女足 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/19d191a15001834830207684296/playlist_eof.m3u8?t=6b0dad13&us=1215409992&sign=c208bd71212bb441f92a0dd6aeabd046
+11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ba33a2d35001834830209902107/playlist_eof.m3u8?t=6b0dad60&us=1e7d4386a3&sign=e2178a9b59855f7853dd7a94ab88a811
+11-30 07:10 世预美 巴拿马 vs 巴哈马 (71-82) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/85b98d585001834830277205354/playlist_eof.m3u8?t=6b0dad60&us=1e7d4386a3&sign=69a247cbd6be227bc9dc399b8da39bc2
+11-30 07:00 NCAA 加州州立弗雷斯诺分校 vs 南达科他州立大学 (81-79) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/795029f45001834830372200935/playlist_eof.m3u8?t=6b0dad13&us=1215409992&sign=18008f993092b2a24be2f8356d84ce29
+11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e487ddda5001834830370476325/playlist_eof.m3u8?t=6b0dad73&us=17e58d02e7&sign=147a8c39762b14ab8bd5cd6b50b164cd
+11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e24570035001834830370387873/playlist_eof.m3u8?t=6b0dad73&us=17e58d02e7&sign=5f0e25705a2cd23bcbaca552a03d50f0
+11-30 07:00 NBA 开拓者 vs 鹈鹕 (112-109) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e90b4d795001834830370651662/playlist_eof.m3u8?t=6b0dad73&us=17e58d02e7&sign=9631d5522eb25c530d67945c268e6d0c
+11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d856c1a05001834830363191578/playlist_eof.m3u8?t=6b0daca1&us=a12f2e8c20&sign=0fb9a8f66650a840a270850674d971b8
+11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16e9fa865001834830207501110/playlist_eof.m3u8?t=6b0daca1&us=a12f2e8c20&sign=4eb9ac4365f18490424b6e0fcc671fb7
+11-30 07:00 NBA 猛龙 vs 掘金 (118-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c11edfa5001834830331965370/playlist_eof.m3u8?t=6b0daca1&us=a12f2e8c20&sign=f44b79551066b53d1a0cc67b1be8a5fa
+11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5015d6bf5001834830320808768/playlist_eof.m3u8?t=6b0dac8f&us=8166c962af&sign=32b60ebbce0698ef2519bb5a3e6ca7ee
+11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/144d93fe5001834830319653842/playlist_eof.m3u8?t=6b0dac8f&us=8166c962af&sign=f62aa675bd9fab45b8719c63a14643ef
+11-30 07:00 NBA 尼克斯 vs 老鹰 (108-132) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f50c395001834830324393363/playlist_eof.m3u8?t=6b0dac8f&us=8166c962af&sign=813bbb704c27730f810301b0c6f3714e
+11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/df84c8fd5001834830370229782/playlist_eof.m3u8?t=6b0dad4a&us=3d395cba5f&sign=f613b1daddcd3192e713603028303254
+11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fa570def5001834830275889739/playlist_eof.m3u8?t=6b0dad4a&us=3d395cba5f&sign=219c10dad02c0c5a034536fdaf58aedf
+11-30 07:00 NBA 活塞 vs 魔术 (101-108) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e25538915001834830370393120/playlist_eof.m3u8?t=6b0dad4a&us=3d395cba5f&sign=b324ce6968ebc95cdaa651d5d889a51f
+11-30 07:00 巴拉甲 圣洛伦佐体育会 vs 艾美利亚诺体育 (4-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c103fda5001834830331962139/playlist_eof.m3u8?t=6b0dad15&us=3672ebde9f&sign=213eb592ab80fbeb18021558a59c95d9
+11-30 07:00 巴拉甲 亚松森自由 vs 五月二日体育会 (3-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c672ea5b5001834830373228580/playlist_eof.m3u8?t=6b0dad5b&us=ec1478f492&sign=8bea31bd9b0614d790e77bef4b8211a1
+11-30 06:30 委内超 塔奇拉竞技 vs 卡拉波波 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/37fb60685001834830364993674/playlist_eof.m3u8?t=6b0dac76&us=e51f124e32&sign=17b4a725a2da6e77c5ebbf9c3a281078
+11-30 06:30 巴西甲 米内罗竞技 vs 瓦斯科达伽马 (0-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a3ab86485001834830369066849/playlist_eof.m3u8?t=6b0dad73&us=17e58d02e7&sign=42b164f113e6f8f9f65e8c07505840c5
+11-30 06:00 NCAA 德州州立 vs 尼古拉斯州立大学 (82-61) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a41d72155001834830281204573/playlist_eof.m3u8?t=6b0dacfa&us=4c4e5a354f&sign=39bf073543e9b33e248287656d6d4f3f
+11-30 06:00 NCAA 新奥尔良大学 vs 佛罗里达湾岸大学 (86-95) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2a3faebd5001834830330089584/playlist_eof.m3u8?t=6b0dad7a&us=b65fc8d193&sign=8506d192fb126f0e89df96ea1b7f074c
+11-30 06:00 NCAA 萨姆福德学院 vs 波因特大学 (108-63) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8043e9725001834830331445180/playlist_eof.m3u8?t=6b0dad12&us=5193609623&sign=8a9f5b21614336a93ee71c7c3235fef3
+11-30 06:00 哥斯乙 格雷西亚市政 vs 萨尔基 (1-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1081566b5001834830367338888/playlist_eof.m3u8?t=6b0dad74&us=e5420f5445&sign=a8594faaf6374784cb41efe8847fcb27
+11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e07507dd5001834830315660568/playlist_eof.m3u8?t=6b0dacb5&us=5b98b6ec98&sign=1f0dc9d887be27773f776998c3f11ea3
+11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bf24a2445001834830366177980/playlist_eof.m3u8?t=6b0dacb5&us=5b98b6ec98&sign=e81e548e102ca6238ba64c9621f71209
+11-30 06:00 NBA 爵士 vs 太阳 (112-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/109006555001834830367342142/playlist_eof.m3u8?t=6b0dacb5&us=5b98b6ec98&sign=edb1d95e709f6e082d9a6f08a0ab70e0
+11-30 05:30 巴西甲 米拉索 vs 巴拉纳竞技 (3-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5f7748d85001834830327333950/playlist_eof.m3u8?t=6b0dac6f&us=e6f96de770&sign=eedf7ec6e68f313f6b2b4fc2ac768bbe
+11-30 05:30 巴西甲 科林蒂安 vs 格雷米奥 (3-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e765b2e05001834830315956518/playlist_eof.m3u8?t=6b0dad74&us=e5420f5445&sign=53518de53182b3e91d32b7f0c6883861
+11-30 05:30 巴西甲 巴西国际 vs 布拉干蒂诺RB (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/78f042b95001834830365441751/playlist_eof.m3u8?t=6b0dad12&us=5193609623&sign=faca03f42d2b82589633be44bf9db12e
+11-30 05:15 玻利甲 玻利瓦尔 vs 拉巴斯准备 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/985a50e05001834830355945147/playlist_eof.m3u8?t=6b0daceb&us=bd03dfd1ce&sign=194ab19be153cf56d30a624d43acc2ff
+11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9dd22d415001834830362966174/playlist_eof.m3u8?t=6b0dac91&us=0d95131740&sign=7eb503fd68f7e1b691b4a62544ce5cd2
+11-30 05:10 世预美 阿根廷 vs 加拿大 (85-68) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3b2d84145001834830354260722/playlist_eof.m3u8?t=6b0dac91&us=0d95131740&sign=bfd1e8bbbb892fe3a00d5d8f06377c22
+11-30 05:00 NCAA 斯坦福大学 vs 波特兰大学 (81-60) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c2daf9645001834830359532677/playlist_eof.m3u8?t=6b0dad67&us=be206ef753&sign=0a53fb5ac2b3acce45f6e5b29cc82213
+11-30 05:00 NCAA 北达科他州立大学 vs 博伊西州立大学 (73-97) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/84ab9e205001834830365950843/playlist_eof.m3u8?t=6b0dac63&us=6c63da2311&sign=6f09f2edc8346629fe48c4f4f1b61f77
+11-30 05:00 NCAA 艾德华兹维尔大学 vs 德州圣安东尼大学 (81-65) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fc3b33bd5001834830275921437/playlist_eof.m3u8?t=6b0dacae&us=324c3ba42b&sign=f6046abc6cdf8420229b7709528f8d88
+11-30 05:00 NCAA 美国大学 vs 汉普顿大学 (78-61) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4038514b5001834830201174601/playlist_eof.m3u8?t=6b0dac99&us=314ea66e3f&sign=769c41be1ab1b5a2eb8d2a44477637fb
+11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/916e8da05001834830202311002/playlist_eof.m3u8?t=6b0dad9c&us=6ddbec639a&sign=f379052735a0e5c9411b9928dee3cfec
+11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3f946c035001834830354429982/playlist_eof.m3u8?t=6b0dad9c&us=6ddbec639a&sign=677ad01e7c19a5c7ad70f10ee777e76f
+11-30 05:00 NBA 马刺 vs 凯尔特人 (126-105) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f7fe9ac55001834830275783718/playlist_eof.m3u8?t=6b0dad9c&us=6ddbec639a&sign=535ad83e9dba9ad91137a973e888c698
+11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/21b6aa965001834830316156515/playlist_eof.m3u8?t=6b0daceb&us=bd03dfd1ce&sign=e5a8ceba1033e357649a5964f79d2b38
+11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5efa3c75001834830274527599/playlist_eof.m3u8?t=6b0daceb&us=bd03dfd1ce&sign=f070ebc270f244ac36e66f63a6054f67
+11-30 05:00 NBA 灰熊 vs 湖人 (95-103) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e635d15b5001834830363779012/playlist_eof.m3u8?t=6b0daceb&us=bd03dfd1ce&sign=b9e9d740311593b6ee0ee88150ee2f47
+11-30 05:00 智利甲 天主大学 vs 瓦奇巴托 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fb96e1d75001834830312727246/playlist_eof.m3u8?t=6b0dad11&us=434a570926&sign=066bd2963cbe54609171e78243d80076
+11-30 05:00 智利甲 康塞普西翁 vs 智利大学 (1-5) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d077b4d95001834830356060925/playlist_eof.m3u8?t=6b0dad87&us=03c2c9abce&sign=6d7a3f1b6baabf35e8ee4f14c27086b5
+11-30 04:30 NCAA 南佛罗里达大学 vs 圣路易斯大学 (87-84) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c773ad1a5001834830359723242/playlist_eof.m3u8?t=6b0dad59&us=d8ec82b1bd&sign=f5c5e78b7248cc2d870b815a67ee0c30
 🇨🇳央卫视频道❶,#genre#
 CCTV1综合,http://8.137.121.66:20241/608807420
 CCTV2财经,http://8.137.121.66:20241/631780532
@@ -2743,6 +2758,618 @@ XITE 90s Throwback,https://d284aawtm5vi48.cloudfront.net/v1/manifest/3722c60a815
 Deluxe RAP DE,https://db7hpmv1jrjri.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m380ud5ckv9kb/b0ddd142-6bee-4a68-a804-7c42acd2fbe6/3.m3u8
 🌍国际频道,#genre#
 Chifeng News,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
+Singapore,#genre#
+Channel 5,http://xsmt.ccwu.cc/xsmt/smt.php?id=1601
+Channel 5 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2788
+Channel 8,http://xsmt.ccwu.cc/xsmt/smt.php?id=1602
+Channel 8 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2789
+Channel U,http://xsmt.ccwu.cc/xsmt/smt.php?id=286
+Channel U backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2790
+Suria,http://xsmt.ccwu.cc/xsmt/smt.php?id=284
+Suria backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2791
+Vasantham,http://xsmt.ccwu.cc/xsmt/smt.php?id=287
+Vasantham backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2792
+CNA backup1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2793
+CNA backup2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2664
+CNN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2715
+CNN backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2074
+CNA,http://xsmt.ccwu.cc/xsmt/smt.php?id=677
+test1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2947
+马来西亚,#genre#
+TV1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1667
+TV1 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2702
+TV2,http://xsmt.ccwu.cc/xsmt/smt.php?id=3
+TV3,http://xsmt.ccwu.cc/xsmt/smt.php?id=1652
+TV3 SD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2829
+TV3 backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2894
+TV3 backup2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2895
+TV5,http://xsmt.ccwu.cc/xsmt/smt.php?id=2840
+NTV7,http://xsmt.ccwu.cc/xsmt/smt.php?id=4
+8TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=292
+TV9,http://xsmt.ccwu.cc/xsmt/smt.php?id=6
+Al-Hijrah,http://xsmt.ccwu.cc/xsmt/smt.php?id=25
+Al-Hijrah (Back up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2723
+Quran,http://xsmt.ccwu.cc/xsmt/smt.php?id=2843
+Sunnah,http://xsmt.ccwu.cc/xsmt/smt.php?id=2844
+Bernama,http://xsmt.ccwu.cc/xsmt/smt.php?id=27
+Awani,http://xsmt.ccwu.cc/xsmt/smt.php?id=26
+Ceria,http://xsmt.ccwu.cc/xsmt/smt.php?id=2650
+Oasis,http://xsmt.ccwu.cc/xsmt/smt.php?id=1465
+Boo,http://xsmt.ccwu.cc/xsmt/smt.php?id=2253
+Citra,http://xsmt.ccwu.cc/xsmt/smt.php?id=2718
+Citra backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2818
+Prima,http://xsmt.ccwu.cc/xsmt/smt.php?id=1466
+Prima backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2658
+Prima backup_1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2924
+Ria,http://xsmt.ccwu.cc/xsmt/smt.php?id=2621
+Ria-3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2773
+Ria backup_1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2925
+Awesome TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2012
+Aura,http://xsmt.ccwu.cc/xsmt/smt.php?id=2744
+Sensasi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2750
+Siar,http://xsmt.ccwu.cc/xsmt/smt.php?id=2786
+Rania,http://xsmt.ccwu.cc/xsmt/smt.php?id=2687
+Astro Rusi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2836
+WION,http://xsmt.ccwu.cc/xsmt/smt.php?id=2837
+Astro MTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2775
+NatGeo_Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1255
+Animal_Planet,http://xsmt.ccwu.cc/xsmt/smt.php?id=474
+HBO Family,http://xsmt.ccwu.cc/xsmt/smt.php?id=2711
+Showcase,http://xsmt.ccwu.cc/xsmt/smt.php?id=2528
+RTM Asean,http://xsmt.ccwu.cc/xsmt/smt.php?id=2838
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Foodnetwork Hd,http://xsmt.ccwu.cc/xsmt/smt.php?id=2615
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+HBO Signature,http://xsmt.ccwu.cc/xsmt/smt.php?id=2722
+HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2782
+Dreamworks,http://xsmt.ccwu.cc/xsmt/smt.php?id=2785
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Cartoon Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=959
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+TvN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2123
+KBS World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2629
+Astro Badminton,http://xsmt.ccwu.cc/xsmt/smt.php?id=2832
+Sony HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2340
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+Astrol Kplus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+AEC,http://xsmt.ccwu.cc/xsmt/smt.php?id=38
+AOD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2688
+华丽台 HD (Wah Lai Toi),http://xsmt.ccwu.cc/xsmt/smt.php?id=1077
+欢喜台 HD(Hua Hee Tai),http://xsmt.ccwu.cc/xsmt/smt.php?id=1076
+Astro QJ,http://xsmt.ccwu.cc/xsmt/smt.php?id=1623
+TVB Jade,http://xsmt.ccwu.cc/xsmt/smt.php?id=2728
+爱奇艺 iQiyi,http://xsmt.ccwu.cc/xsmt/smt.php?id=1889
+TVB 星河台  Xing He,http://xsmt.ccwu.cc/xsmt/smt.php?id=1050
+Discovery Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2888
+Dmax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2889
+Astro Badminton 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2833
+TVB Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2729
+TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
+TVB Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2731
+Celestial Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=1587
+Celestial Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1941
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Bollyone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2693
+Astro Sunmusic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2694
+Thangathirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2841
+Vinmeen,http://xsmt.ccwu.cc/xsmt/smt.php?id=2842
+Vellithirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2816
+Eurosport,http://xsmt.ccwu.cc/xsmt/smt.php?id=2890
+Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2651
+Arena 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2710
+Arena Bola 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2691
+Arena Bola 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2781
+Astro LOL,http://xsmt.ccwu.cc/xsmt/smt.php?id=2835
+Al_Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=2893
+CNN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2715
+CNN backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2074
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2113
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+Bloomberg TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2884
+CNA,http://xsmt.ccwu.cc/xsmt/smt.php?id=677
+RTM Sports HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1745
+DW,http://xsmt.ccwu.cc/xsmt/smt.php?id=2886
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2887
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2891
+NHK Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2892
+Siar backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2930
+Mango TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2945
+Panda TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2946
+体育频道,#genre#
+Astro PL 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1788
+Astro PL 1 (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2820
+Astro PL 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2821
+Supersports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1789
+Astro Grandstand,http://xsmt.ccwu.cc/xsmt/smt.php?id=2822
+Astro Grandstand (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1790
+Astro Football,http://xsmt.ccwu.cc/xsmt/smt.php?id=2823
+Astro Football (Back Up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1791
+Astro W-Sports,http://xsmt.ccwu.cc/xsmt/smt.php?id=2834
+Astro Cricket,http://xsmt.ccwu.cc/xsmt/smt.php?id=2653
+Astro Golf,http://xsmt.ccwu.cc/xsmt/smt.php?id=2611
+Astro Sports Plus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2610
+SPOTV 1 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2709
+SPO TV 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2628
+Astro Beinsports 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2825
+Astro Beinsports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2826
+Astro Beinsports 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2827
+Astro Badminton,http://xsmt.ccwu.cc/xsmt/smt.php?id=2832
+Astro Badminton 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2935
+Astro Badminton 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2833
+Elta体育1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
+Elta體育2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1541
+Elta體育3台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2578
+Elta体育4台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+NBA TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1694
+WWE,http://xsmt.ccwu.cc/xsmt/smt.php?id=1922
+Eurosport,http://xsmt.ccwu.cc/xsmt/smt.php?id=2890
+博斯高球2 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2085
+博斯网球 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2086
+Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2651
+Arena 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2710
+Arena Bola 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2691
+Arena Bola 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2781
+RTM Sports HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1745
+TVRi National,http://xsmt.ccwu.cc/xsmt/smt.php?id=1622
+CCTV-5 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=1631
+CCTV-5+ 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=890
+Tnt Sports 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2764
+TNT Sports 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2765
+TNT Sports 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2766
+TNT Sports 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2767
+DAZN 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
+DAZN 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
+Rugby Pass TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2695
+Skysports Cricket,http://xsmt.ccwu.cc/xsmt/smt.php?id=2861
+Skysports EPL,http://xsmt.ccwu.cc/xsmt/smt.php?id=2862
+Skysports F1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2863
+Skysports Golf,http://xsmt.ccwu.cc/xsmt/smt.php?id=2864
+Skysports Main Event,http://xsmt.ccwu.cc/xsmt/smt.php?id=2865
+Skysports Mix,http://xsmt.ccwu.cc/xsmt/smt.php?id=2866
+Skysports Racing,http://xsmt.ccwu.cc/xsmt/smt.php?id=2867
+Skysports Football,http://xsmt.ccwu.cc/xsmt/smt.php?id=2931
+Skysports News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2932
+Skysports Arena,http://xsmt.ccwu.cc/xsmt/smt.php?id=2933
+Skysports Action,http://xsmt.ccwu.cc/xsmt/smt.php?id=2934
+印度尼西亚,#genre#
+RCTI,http://xsmt.ccwu.cc/xsmt/smt.php?id=47
+Kompass TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=43
+Berita Satu,http://xsmt.ccwu.cc/xsmt/smt.php?id=2066
+Indosiar HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1032
+Metro TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1014
+SCTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=44
+AnTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2064
+MNC TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1887
+Trans 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2065
+Transtv,http://xsmt.ccwu.cc/xsmt/smt.php?id=2005
+JTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2069
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+Tvone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2006
+TVMU,http://xsmt.ccwu.cc/xsmt/smt.php?id=2061
+GTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2263
+RTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2606
+Jak TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2264
+iNews TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2265
+Daai TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2266
+Net TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2267
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+EWTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2268
+AlQuran AlKareem,http://xsmt.ccwu.cc/xsmt/smt.php?id=2270
+Tawaf TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2271
+Vision Prime,http://xsmt.ccwu.cc/xsmt/smt.php?id=2272
+Muslim TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2273
+Music TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2275
+Lifestyle&Fashion,http://xsmt.ccwu.cc/xsmt/smt.php?id=2276
+Entertain,http://xsmt.ccwu.cc/xsmt/smt.php?id=2304
+Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2292
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+SCM,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+天映頻道Celestial Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2427
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Diar_Indo,http://xsmt.ccwu.cc/xsmt/smt.php?id=2896
+TVRi National,http://xsmt.ccwu.cc/xsmt/smt.php?id=1622
+中国,#genre#
+CCTV-1 綜合,http://xsmt.ccwu.cc/xsmt/smt.php?id=710
+CCTV-2 財經,http://xsmt.ccwu.cc/xsmt/smt.php?id=711
+CCTV-3 綜藝,http://xsmt.ccwu.cc/xsmt/smt.php?id=712
+CCTV-4 中文國際,http://xsmt.ccwu.cc/xsmt/smt.php?id=2626
+CCTV-4 中文國際 (備:1),http://xsmt.ccwu.cc/xsmt/smt.php?id=1515
+CCTV-6 電影,http://xsmt.ccwu.cc/xsmt/smt.php?id=501
+CCTV-7 軍事農業,http://xsmt.ccwu.cc/xsmt/smt.php?id=717
+CCTV-8 電視劇,http://xsmt.ccwu.cc/xsmt/smt.php?id=718
+CCTV-9 紀錄,http://xsmt.ccwu.cc/xsmt/smt.php?id=719
+CCTV-10 科教,http://xsmt.ccwu.cc/xsmt/smt.php?id=720
+CCTV-11 戲曲,http://xsmt.ccwu.cc/xsmt/smt.php?id=721
+CCTV-12 社會與法,http://xsmt.ccwu.cc/xsmt/smt.php?id=722
+CCTV-14 少兒,http://xsmt.ccwu.cc/xsmt/smt.php?id=2013
+CCTV-15 音樂,http://xsmt.ccwu.cc/xsmt/smt.php?id=726
+湖南卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=690
+浙江卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=693
+江苏卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=691
+CCTV-13 新聞與頻道,http://xsmt.ccwu.cc/xsmt/smt.php?id=723
+深圳卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=1832
+福建东南卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=697
+广东南方卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=601
+广东卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2057
+北京卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=605
+珠江台,http://xsmt.ccwu.cc/xsmt/smt.php?id=609
+广西卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=606
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+湖北卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=608
+四川卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=701
+东方卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=2229
+凤凰卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=60
+鳳凰資訊,http://xsmt.ccwu.cc/xsmt/smt.php?id=61
+CCTV-5 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=1631
+CCTV-5+ 體育,http://xsmt.ccwu.cc/xsmt/smt.php?id=890
+香港,#genre#
+翡翠台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1939
+翡翠台 (Back up 1),http://xsmt.ccwu.cc/xsmt/smt.php?id=2831
+iNews 互動新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1619
+J 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1615
+珍珠台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1617
+凤凰香港,http://xsmt.ccwu.cc/xsmt/smt.php?id=1345
+无线财经资讯台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1820
+RHK 31,http://xsmt.ccwu.cc/xsmt/smt.php?id=1823
+VIUTV1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1825
+RHK 32,http://xsmt.ccwu.cc/xsmt/smt.php?id=2230
+凤凰卫视,http://xsmt.ccwu.cc/xsmt/smt.php?id=60
+鳳凰資訊,http://xsmt.ccwu.cc/xsmt/smt.php?id=61
+TVB Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2729
+TVB Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2730
+TVB Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2731
+Viu6,http://xsmt.ccwu.cc/xsmt/smt.php?id=2469
+台湾,#genre#
+TVBS 歡樂台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1936
+TVBS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=735
+中天娱乐 CTI Entertaiment,http://xsmt.ccwu.cc/xsmt/smt.php?id=529
+中天综合 CTI Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=741
+中天亚洲台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1967
+台视 TTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=744
+台视综合台,http://xsmt.ccwu.cc/xsmt/smt.php?id=745
+中视 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1988
+民视 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2479
+民视台湾台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2033
+华视 CTS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2032
+公视 CTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=530
+八大第一 GTV First,http://xsmt.ccwu.cc/xsmt/smt.php?id=752
+八大综合 GTV Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=754
+八大戏剧 GTV Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=753
+八大娱乐 GTV Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=110
+HBO_HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=898
+HBO_HITS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Signature Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=2868
+Hollywood Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+三立台湾 Sanli Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=543
+三立戏剧台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2236
+三立综合 Sanli Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=756
+三立都会台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2026
+东森综合 ETTV Metro,http://xsmt.ccwu.cc/xsmt/smt.php?id=118
+东森戏剧 ETTV Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=546
+公视2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2830
+大爱1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=550
+龙华戏剧 Lunghua Drama,http://xsmt.ccwu.cc/xsmt/smt.php?id=811
+龙华经典台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2079
+龙华偶像,http://xsmt.ccwu.cc/xsmt/smt.php?id=812
+AXN Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+靖天国际台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2018
+CINEMAX,http://xsmt.ccwu.cc/xsmt/smt.php?id=496
+年代新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=825
+纬来日本台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2048
+纬来电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2049
+纬来体育台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2051
+纬来综合台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2053
+纬来育乐,http://xsmt.ccwu.cc/xsmt/smt.php?id=2470
+纬来精彩,http://xsmt.ccwu.cc/xsmt/smt.php?id=2472
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+好消息 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2023
+大爱2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=508
+亚洲美食,http://xsmt.ccwu.cc/xsmt/smt.php?id=2035
+亚洲旅游 TLC Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
+东森电影 ETTV Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=924
+阿里郎 Arirang,http://xsmt.ccwu.cc/xsmt/smt.php?id=2080
+博斯运动 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2083
+博斯运动 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2084
+东森洋片 ETTV Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=763
+龙华洋片 Lunghua Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=810
+博斯无限,http://xsmt.ccwu.cc/xsmt/smt.php?id=2087
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+龙祥时代,http://xsmt.ccwu.cc/xsmt/smt.php?id=2024
+EYETV 旅游,http://xsmt.ccwu.cc/xsmt/smt.php?id=2100
+靖天卡通台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1585
+EYETV 戏剧,http://xsmt.ccwu.cc/xsmt/smt.php?id=2101
+华艺中文台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2078
+东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
+美亚电影,http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
+爱尔达戏剧台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2043
+TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+東森新聞 ETTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=544
+東森財經新聞 ETTV Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=761
+中天新聞 CTI News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1923
+非凡新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=575
+台視新聞台 TTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2502
+民視新聞台 FTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=746
+Elta体育1台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
+Elta體育2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1541
+Elta體育3台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2578
+Elta体育4台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2922
+博斯高球2 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2085
+博斯网球 HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2086
+寰宇新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
+中視新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1989
+探索频道,http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+DAZN 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
+DAZN 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
+Catchplay电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2936
+动物星球,http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
+壹新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=2944
+印度,#genre#
+Sun TV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=127
+Star Vijay,http://xsmt.ccwu.cc/xsmt/smt.php?id=1648
+Colors Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=2666
+Sun Music,http://xsmt.ccwu.cc/xsmt/smt.php?id=2127
+Astro Sunlife,http://xsmt.ccwu.cc/xsmt/smt.php?id=2763
+Astro Vaanavil,http://xsmt.ccwu.cc/xsmt/smt.php?id=2749
+Zee Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=130
+Zee Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=1593
+News 18 Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1946
+Adithya,http://xsmt.ccwu.cc/xsmt/smt.php?id=2665
+Makkal TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1196
+Zee Action,http://xsmt.ccwu.cc/xsmt/smt.php?id=131
+Astro KTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2770
+Zee TV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=364
+Zee Cinema HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=365
+Color HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=366
+Starplus HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2771
+Picture HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=367
+Zee News,http://xsmt.ccwu.cc/xsmt/smt.php?id=368
+Asianet,http://xsmt.ccwu.cc/xsmt/smt.php?id=1474
+Asianet News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1924
+Discovery World Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1834
+History Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1836
+NatGeo Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1838
+Natgeo Wild Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1839
+Discovery Kids Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1841
+Sony Yay Tamil,http://xsmt.ccwu.cc/xsmt/smt.php?id=1927
+Sun TV India,http://xsmt.ccwu.cc/xsmt/smt.php?id=2279
+Starmaa HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2463
+Starmaa Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2464
+Vijay Super,http://xsmt.ccwu.cc/xsmt/smt.php?id=2772
+Bollyone,http://xsmt.ccwu.cc/xsmt/smt.php?id=2693
+Astro Sunmusic,http://xsmt.ccwu.cc/xsmt/smt.php?id=2694
+Thangathirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2841
+Vinmeen,http://xsmt.ccwu.cc/xsmt/smt.php?id=2842
+Vellithirai,http://xsmt.ccwu.cc/xsmt/smt.php?id=2816
+Sony Pictures HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2857
+新闻频道,#genre#
+ABC News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1766
+iNews 互動新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1619
+CBS HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1768
+CBSN HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1769
+CCTV-13 新聞與頻道,http://xsmt.ccwu.cc/xsmt/smt.php?id=723
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+Fox News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2535
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
+TVBS News 新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=738
+Al-Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=1089
+Bloomberg News,http://xsmt.ccwu.cc/xsmt/smt.php?id=267
+東森新聞 ETTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=544
+東森財經新聞 ETTV Business,http://xsmt.ccwu.cc/xsmt/smt.php?id=761
+中天新聞 CTI News,http://xsmt.ccwu.cc/xsmt/smt.php?id=1923
+非凡新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=575
+台視新聞台 TTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2502
+民視新聞台 FTV News,http://xsmt.ccwu.cc/xsmt/smt.php?id=746
+寰宇新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
+中視新聞台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1989
+Al_Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=2893
+CNN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2715
+CNN backup,http://xsmt.ccwu.cc/xsmt/smt.php?id=2074
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2113
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2717
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+Bloomberg TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2884
+CNA,http://xsmt.ccwu.cc/xsmt/smt.php?id=677
+DW,http://xsmt.ccwu.cc/xsmt/smt.php?id=2886
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=439
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2887
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2891
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2220
+NHK Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=2892
+壹新闻,http://xsmt.ccwu.cc/xsmt/smt.php?id=2944
+儿童频道,#genre#
+Baby TV Eng,http://xsmt.ccwu.cc/xsmt/smt.php?id=2255
+CBeebies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2282
+Kids TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2281
+Momo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=241
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+Baby TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2073
+MiaoMi,http://xsmt.ccwu.cc/xsmt/smt.php?id=2283
+靖天卡通台,http://xsmt.ccwu.cc/xsmt/smt.php?id=1585
+东森幼幼 Yoyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=969
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Cartoon Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=959
+电影频道,#genre#
+CCTV-6 電影,http://xsmt.ccwu.cc/xsmt/smt.php?id=501
+HBO_HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=898
+HBO_HITS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1207
+HBO Signature Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=2868
+Hollywood Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+AXN Taiwan,http://xsmt.ccwu.cc/xsmt/smt.php?id=906
+CINEMAX,http://xsmt.ccwu.cc/xsmt/smt.php?id=496
+Cinemax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2732
+大爱2台,http://xsmt.ccwu.cc/xsmt/smt.php?id=508
+东森电影 ETTV Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=924
+东森洋片 ETTV Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=763
+龙华洋片 Lunghua Western,http://xsmt.ccwu.cc/xsmt/smt.php?id=810
+Animax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2291
+龙祥时代,http://xsmt.ccwu.cc/xsmt/smt.php?id=2024
+Movies Now HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2256
+Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
+华艺中文台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2078
+Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2292
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+美亚电影,http://xsmt.ccwu.cc/xsmt/smt.php?id=2099
+SCM,http://xsmt.ccwu.cc/xsmt/smt.php?id=2295
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+HBO Family,http://xsmt.ccwu.cc/xsmt/smt.php?id=2711
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+HBO Signature,http://xsmt.ccwu.cc/xsmt/smt.php?id=2722
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+HBO Hits,http://xsmt.ccwu.cc/xsmt/smt.php?id=2782
+Dreamworks,http://xsmt.ccwu.cc/xsmt/smt.php?id=2785
+tvN Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2300
+Astrol Kplus,http://xsmt.ccwu.cc/xsmt/smt.php?id=2697
+One,http://xsmt.ccwu.cc/xsmt/smt.php?id=2294
+天映頻道Celestial Movies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2427
+Celestial Classic,http://xsmt.ccwu.cc/xsmt/smt.php?id=1587
+Rock Actions,http://xsmt.ccwu.cc/xsmt/smt.php?id=2713
+Rock Entertainment,http://xsmt.ccwu.cc/xsmt/smt.php?id=2714
+Catchplay电影台,http://xsmt.ccwu.cc/xsmt/smt.php?id=2936
+纪录频道,#genre#
+CI,http://xsmt.ccwu.cc/xsmt/smt.php?id=1243
+Asia Travel,http://xsmt.ccwu.cc/xsmt/smt.php?id=479
+亚洲美食,http://xsmt.ccwu.cc/xsmt/smt.php?id=2035
+NatGeo HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
+Fashion TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2117
+History,http://xsmt.ccwu.cc/xsmt/smt.php?id=472
+BBC Earth HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2037
+BBC Earth Lifestyle,http://xsmt.ccwu.cc/xsmt/smt.php?id=2038
+亚洲旅游 TLC Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+NatGeo_Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1255
+Animal_Planet,http://xsmt.ccwu.cc/xsmt/smt.php?id=474
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Foodnetwork Hd,http://xsmt.ccwu.cc/xsmt/smt.php?id=2615
+Asia Food Network,http://xsmt.ccwu.cc/xsmt/smt.php?id=1042
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+Discovery Asia,http://xsmt.ccwu.cc/xsmt/smt.php?id=2888
+Dmax,http://xsmt.ccwu.cc/xsmt/smt.php?id=2889
+探索频道,http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
+动物星球,http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
+泰国,#genre#
+Channel 3 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=458
+Channel 5 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=459
+Channel 7 Thailand,http://xsmt.ccwu.cc/xsmt/smt.php?id=460
+MCOT HD Thailand-1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1000
+PPTV Thailand1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1001
+Thai Thai,http://xsmt.ccwu.cc/xsmt/smt.php?id=1794
+Amarin,http://xsmt.ccwu.cc/xsmt/smt.php?id=2239
+Ch 8,http://xsmt.ccwu.cc/xsmt/smt.php?id=2240
+GmmOne,http://xsmt.ccwu.cc/xsmt/smt.php?id=2241
+Mono,http://xsmt.ccwu.cc/xsmt/smt.php?id=2242
+Thairath,http://xsmt.ccwu.cc/xsmt/smt.php?id=2243
+Workpoint,http://xsmt.ccwu.cc/xsmt/smt.php?id=2245
+Gmm Channel,http://xsmt.ccwu.cc/xsmt/smt.php?id=2246
+Nation,http://xsmt.ccwu.cc/xsmt/smt.php?id=2247
+Tnn24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2248
+Nbt,http://xsmt.ccwu.cc/xsmt/smt.php?id=2249
+New,http://xsmt.ccwu.cc/xsmt/smt.php?id=2250
+TPTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2251
+T Sports 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2948
+True 4U,http://xsmt.ccwu.cc/xsmt/smt.php?id=2949
+Thai One HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2950
+英国,#genre#
+BBC 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2215
+BBC 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2216
+CBBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=2217
+More4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2218
+Freesports,http://xsmt.ccwu.cc/xsmt/smt.php?id=2219
+Pick TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2221
+itv 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2222
+itv 2,http://xsmt.ccwu.cc/xsmt/smt.php?id=2223
+CGTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2562
+Euronews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2226
+Channel 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2227
+DW (Deutsch),http://xsmt.ccwu.cc/xsmt/smt.php?id=440
+NatGeo HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2235
+CBeebies,http://xsmt.ccwu.cc/xsmt/smt.php?id=2282
+History,http://xsmt.ccwu.cc/xsmt/smt.php?id=472
+Kids TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2281
+BBC Earth HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2037
+BBC Earth Lifestyle,http://xsmt.ccwu.cc/xsmt/smt.php?id=2038
+MTV Live,http://xsmt.ccwu.cc/xsmt/smt.php?id=2046
+Star Movies HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2258
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
+Warner TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2293
+Thrill,http://xsmt.ccwu.cc/xsmt/smt.php?id=2297
+HGTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2508
+TLC,http://xsmt.ccwu.cc/xsmt/smt.php?id=1595
+Axn HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1023
+HBO HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=1015
+Hits Movie,http://xsmt.ccwu.cc/xsmt/smt.php?id=2299
+Nickelodeon,http://xsmt.ccwu.cc/xsmt/smt.php?id=1985
+Al-Jazeera,http://xsmt.ccwu.cc/xsmt/smt.php?id=1089
+Nick Jr,http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+Bloomberg News,http://xsmt.ccwu.cc/xsmt/smt.php?id=267
+Animal Planet (Eng),http://xsmt.ccwu.cc/xsmt/smt.php?id=2011
+NatGeo Wild HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2106
+BBC World News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2224
+CNBC,http://xsmt.ccwu.cc/xsmt/smt.php?id=265
+France 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=439
+Skynews,http://xsmt.ccwu.cc/xsmt/smt.php?id=2220
+越南,#genre#
+ANTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2751
+VTV 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2752
+VTV 3,http://xsmt.ccwu.cc/xsmt/smt.php?id=2753
+VTV 4,http://xsmt.ccwu.cc/xsmt/smt.php?id=2872
+VTV 6,http://xsmt.ccwu.cc/xsmt/smt.php?id=2873
+HTV 7,http://xsmt.ccwu.cc/xsmt/smt.php?id=2754
+HTV 9,http://xsmt.ccwu.cc/xsmt/smt.php?id=2755
+THVL HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2874
+TBKTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2875
+BTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2876
+CTV HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2877
+韩国,#genre#
+Arirang HD,http://xsmt.ccwu.cc/xsmt/smt.php?id=2421
+Yonhap News,http://xsmt.ccwu.cc/xsmt/smt.php?id=2416
+CBS,http://xsmt.ccwu.cc/xsmt/smt.php?id=1975
+EBS 1,http://xsmt.ccwu.cc/xsmt/smt.php?id=2419
+EBS2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1976
+EBS Plus2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1977
+SBS Plus,http://xsmt.ccwu.cc/xsmt/smt.php?id=1978
+YTN,http://xsmt.ccwu.cc/xsmt/smt.php?id=2410
+KBS World 24,http://xsmt.ccwu.cc/xsmt/smt.php?id=2411
+YTN Science,http://xsmt.ccwu.cc/xsmt/smt.php?id=2412
+YTN Korean,http://xsmt.ccwu.cc/xsmt/smt.php?id=2413
+YTN DMB,http://xsmt.ccwu.cc/xsmt/smt.php?id=2414
+Apps TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2415
+All the Kpop,http://xsmt.ccwu.cc/xsmt/smt.php?id=2417
+J the Kpop,http://xsmt.ccwu.cc/xsmt/smt.php?id=2418
+EBS Kids,http://xsmt.ccwu.cc/xsmt/smt.php?id=2420
+CGNTV,http://xsmt.ccwu.cc/xsmt/smt.php?id=2422
+日本,#genre#
+NHK-総合-2,http://xsmt.ccwu.cc/xsmt/smt.php?id=1397
+NHK-E,http://xsmt.ccwu.cc/xsmt/smt.php?id=1398
+テレビ朝日 Asahi TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1400
+JET 綜合,http://xsmt.ccwu.cc/xsmt/smt.php?id=1394
+テレビ東京 Tokyo TV,http://xsmt.ccwu.cc/xsmt/smt.php?id=1402
+TOKYOMX,http://xsmt.ccwu.cc/xsmt/smt.php?id=1404
+NHKBS1,http://xsmt.ccwu.cc/xsmt/smt.php?id=1412
+NHKBSプレミア Premium,http://xsmt.ccwu.cc/xsmt/smt.php?id=1413
+BSジャパン 181,http://xsmt.ccwu.cc/xsmt/smt.php?id=1417
+BSフジ BS Fuji,http://xsmt.ccwu.cc/xsmt/smt.php?id=1418
+CNA Japan,http://xsmt.ccwu.cc/xsmt/smt.php?id=1439
+BS-TBS,http://xsmt.ccwu.cc/xsmt/smt.php?id=2075
+NHK Oaska,http://xsmt.ccwu.cc/xsmt/smt.php?id=2076
+NHK World,http://xsmt.ccwu.cc/xsmt/smt.php?id=2392
 台灣,#genre#
 CNN,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/488932.m3u8
 民視 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476986.m3u8
@@ -3318,7 +3945,6 @@ Rock Entertainment,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0
 Crime & Investigation,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/602241.m3u8
 HITS NOW,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/602206.m3u8
 GOLF CHANNEL,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/499263.m3u8
-越南,#genre#
 TVB VIỆT NAM,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709449.m3u8
 VTV1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708956.m3u8
 VTV2,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708955.m3u8
@@ -3327,7 +3953,6 @@ VTV4,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709307.m3u
 VTV7,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708996.m3u8
 VTV8,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709007.m3u8
 VTV9,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709594.m3u8
-英国,#genre#
 BBC Earth,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477040.m3u8
 BBC Lifestyle,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476671.m3u8
 BBC NEWS,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709032.m3u8
@@ -8563,12 +9188,10 @@ VIUTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 TVB星河,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 永夜星河,https://live.metshop.top/huya/23734169
 笑傲江湖,https://live.metshop.top/huya/23865142
-新闻频道,#genre#
 TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
 中视新闻,https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV09.m3u8
 新闻咨询,http://112.46.105.20:8009/hls/18/index.m3u8
 新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
-体育频道,#genre#
 澳门体育,http://cdn6.163189.xyz/163189/amty
 影视频道,#genre#
 冰冰影剧,http://www.goodiptv.club/douyu/74374
