@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: "https://ilook.epg.one/GFGDU5GN37YRF8"
+    url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
   },
    {
     url: "http://iptv.910501.xyz/"
@@ -13,7 +13,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/807080747/ss/refs/heads/main/ooo.txt"
   },
   {
-    url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
+    url: "https://ilook.epg.one/GFGDU5GN37YRF8"
   },
   {
     url: "http://1.94.31.214/live/live9/dgtv.txt"
