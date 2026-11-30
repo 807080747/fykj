@@ -9,6 +9,10 @@ const SOURCE_LIST = [
    {
     url: "http://iptv.910501.xyz/"
   }, 
+{
+    url: "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/iptvz/refs/heads/main/%E7%BB%84%E6%92%AD_%E9%9D%92%E6%B5%B7%E7%94%B5%E4%BF%A1.txt"
+  }, 
+  
   {
     url: "https://streamshare.wireway.ch/download/xbdaj3c4"
   }, 
