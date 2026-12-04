@@ -17,7 +17,7 @@ const SOURCE_LIST = [
     url: "https://streamshare.wireway.ch/download/xbdaj3c4"
   }, 
   {
-    url: "https://gh-proxy.com/https://raw.githubusercontent.com/807080747/ss/refs/heads/main/ooo.txt"
+    url: "https://hrtv.118138.xyz/tv_proxy.m3u"
   },
   {
     url: "https://ilook.epg.one/GFGDU5GN37YRF8"
