@@ -14,7 +14,7 @@ const SOURCE_LIST = [
   }, 
   
   {
-    url: "https://streamshare.wireway.ch/download/xbdaj3c4"
+    url: "http://110.40.170.5:8890/tg/live/6838.txt"
   }, 
   {
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
