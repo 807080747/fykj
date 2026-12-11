@@ -14,7 +14,7 @@ const SOURCE_LIST = [
   }, 
   
   {
-    url: "http://88.is-great.org/8/i/18816.txt"
+    url: "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/refs/heads/main/huashijie.m3u"
   }, 
   {
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
