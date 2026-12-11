@@ -14,7 +14,7 @@ const SOURCE_LIST = [
   }, 
   
   {
-    url: "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/refs/heads/main/huashijie.m3u"
+    url: "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf"
   }, 
   {
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
