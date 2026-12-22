@@ -1,121 +1,53 @@
-#更新时间：2026/12/22 15:42:49
-印度超,#genre#
-印度超 FC果阿 vs 莫亨巴根 - 直播1,https://hello.ooo0ooo.top/live/4655901.m3u8
-印度超 FC果阿 vs 莫亨巴根 - 原声2,https://pul-tenm.gkykp.com/live/sd-1-4655901.m3u8?txSecret=c64bf924ab243d8e403a0716535b7fae&txTime=6B2BE8F8
-印度超 FC果阿 vs 莫亨巴根 - 高清1,https://hello.ooo0ooo.top/play/4655901.m3u8
-土杯,#genre#
-土杯 巴沙克谢希尔 vs 布尔萨体育 - 直播41,https://hello.ooo0ooo.top/live/4676860.m3u8
-土杯 巴沙克谢希尔 vs 布尔萨体育 - 原声17,https://pul-tenm.gkykp.com/live/sd-1-4676860.m3u8?txSecret=e4ed562c998ac3405d0401ff903dd3da&txTime=6B2BE8F8
-土杯 阿达纳01 vs 阿梅德体育 - 直播37,https://hello.ooo0ooo.top/live/4676857.m3u8
-土杯 阿达纳01 vs 阿梅德体育 - 原声15,https://pul-tenm.gkykp.com/live/sd-1-4676857.m3u8?txSecret=d8f9270c678250b7b846dc28eea9f644&txTime=6B2BE8F8
-土杯 阿达纳01 vs 阿梅德体育 - 高清37,https://hello.ooo0ooo.top/play/4676857.m3u8
-埃及超,#genre#
-埃及超 佩特雷姆 vs 恩比 - 直播3,https://hello.ooo0ooo.top/live/4614767.m3u8
-埃及超 佩特雷姆 vs 恩比 - 原声4,https://pul-tenm.gkykp.com/live/sd-1-4614767.m3u8?txSecret=162d9e6aee625658e1df95938128aa09&txTime=6B2BE8F8
-埃及超 佩特雷姆 vs 恩比 - 高清3,https://hello.ooo0ooo.top/play/4614767.m3u8
-埃及超 西梅德斯 vs 瓦迪格拉 - 直播2,https://hello.ooo0ooo.top/live/4614766.m3u8
-埃及超 西梅德斯 vs 瓦迪格拉 - 原声3,https://pul-tenm.gkykp.com/live/sd-1-4614766.m3u8?txSecret=72a1ac0b077fa6096bbd80b7470ef485&txTime=6B2BE8F8
-埃及超 西梅德斯 vs 瓦迪格拉 - 高清2,https://hello.ooo0ooo.top/play/4614766.m3u8
-欧俱杯,#genre#
-欧俱杯 占贾BC vs 克拉约瓦大学 - 直播6,https://hello.ooo0ooo.top/live/3933135.m3u8
-欧俱杯 占贾BC vs 克拉约瓦大学 - 原声10,https://pul-tenm.gkykp.com/live/sd-2-3933135.m3u8?txSecret=03d6eec094d4bbd67f0c4d05606bfda8&txTime=6B2BE8F8
-欧俱杯 占贾BC vs 克拉约瓦大学 - 高清6,https://hello.ooo0ooo.top/play/3933135.m3u8
-葡U23,#genre#
-葡U23 吉维森特U23 vs 本菲卡U23 - 直播34,https://hello.ooo0ooo.top/live/4609564.m3u8
-葡U23 吉维森特U23 vs 本菲卡U23 - 原声11,https://pul-tenm.gkykp.com/live/sd-1-4609564.m3u8?txSecret=80a7e24e0daf90fa736ca57082b0a92e&txTime=6B2BE8F8
-葡U23 吉维森特U23 vs 本菲卡U23 - 高清34,https://hello.ooo0ooo.top/play/4609564.m3u8
-葡U23 埃斯托里尔U23 vs 维泽拉U23 - 直播33,https://hello.ooo0ooo.top/live/4609562.m3u8
-葡U23 埃斯托里尔U23 vs 维泽拉U23 - 原声8,https://pul-tenm.gkykp.com/live/sd-1-4609562.m3u8?txSecret=64a8a6939403753921ede25fdcf859c9&txTime=6B2BE8F8
-葡U23 埃斯托里尔U23 vs 维泽拉U23 - 高清33,https://hello.ooo0ooo.top/play/4609562.m3u8
-葡U23 摩里伦斯U23 vs 莱里亚U23 - 直播36,https://hello.ooo0ooo.top/live/4609735.m3u8
-葡U23 摩里伦斯U23 vs 莱里亚U23 - 原声14,https://pul-tenm.gkykp.com/live/sd-1-4609735.m3u8?txSecret=ff9b6dcbc9e75ad514ac6209186b1f6f&txTime=6B2BE8F8
-葡U23 摩里伦斯U23 vs 莱里亚U23 - 高清36,https://hello.ooo0ooo.top/play/4609735.m3u8
-葡U23 杜连斯U23 vs 马里迪莫U23 - 直播35,https://hello.ooo0ooo.top/live/4609567.m3u8
-葡U23 杜连斯U23 vs 马里迪莫U23 - 原声12,https://pul-tenm.gkykp.com/live/sd-1-4609567.m3u8?txSecret=b5fb4296a766ed2274c3a4456e6d949d&txTime=6B2BE8F8
-葡U23 杜连斯U23 vs 马里迪莫U23 - 高清35,https://hello.ooo0ooo.top/play/4609567.m3u8
-葡U23 法马利康U23 vs 维塞乌U23 - 直播42,https://hello.ooo0ooo.top/live/4609563.m3u8
-葡U23 法马利康U23 vs 维塞乌U23 - 原声18,https://pul-tenm.gkykp.com/live/sd-1-4609563.m3u8?txSecret=f2924186460d2e35d00d70b46b03c343&txTime=6B2BE8F8
-葡U23 法马利康U23 vs 维塞乌U23 - 高清42,https://hello.ooo0ooo.top/play/4609563.m3u8
-葡U23 费尔格拉斯U23 vs 葡萄牙体育U23 - 直播7,https://hello.ooo0ooo.top/live/4609734.m3u8
-葡U23 费尔格拉斯U23 vs 葡萄牙体育U23 - 原声6,https://pul-tenm.gkykp.com/live/sd-1-4609734.m3u8?txSecret=3e4b6d7726bd4da757700cd6f6cb34f8&txTime=6B2BE8F8
-葡U23 费尔格拉斯U23 vs 葡萄牙体育U23 - 高清7,https://hello.ooo0ooo.top/play/4609734.m3u8
-葡U23 辛达卡拉U23 vs 阿维河U23 - 直播5,https://hello.ooo0ooo.top/live/4609566.m3u8
-葡U23 辛达卡拉U23 vs 阿维河U23 - 原声5,https://pul-tenm.gkykp.com/live/sd-1-4609566.m3u8?txSecret=8e316707dc63f5ee6239447ebb1b4ef4&txTime=6B2BE8F8
-葡U23 辛达卡拉U23 vs 阿维河U23 - 高清5,https://hello.ooo0ooo.top/play/4609566.m3u8
-阿塞超,#genre#
-阿塞超 萨姆加耶特 vs 卡帕兹PFK - 直播32,https://hello.ooo0ooo.top/live/4595673.m3u8
-阿塞超 萨姆加耶特 vs 卡帕兹PFK - 原声7,https://pul-tenm.gkykp.com/live/sd-1-4595673.m3u8?txSecret=6bac89ffc5aad84a789ba33be2f72d2e&txTime=6B2BE8F8
-阿塞超 萨姆加耶特 vs 卡帕兹PFK - 高清32,https://hello.ooo0ooo.top/play/4595673.m3u8
+#更新时间：2026/12/22 21:20:22
+NBA发展联盟,#genre#
+NBA发展联盟 爱荷华狼队 vs 莱克敦中队 - 直播14,https://hello.ooo0ooo.top/live/3965177.m3u8
+NBA发展联盟 爱荷华狼队 vs 莱克敦中队 - 原声28,https://pul-tenm.gkykp.com/live/sd-2-3965177.m3u8?txSecret=02d7aa8a8930d1dded87e1f0d9daaf98&txTime=6B2C37B8
+意大利超级,#genre#
+意大利超级 国米 vs 拉齐奥 - 直播2,https://hello.ooo0ooo.top/live/4654851.m3u8
+意大利超级 国米 vs 拉齐奥 - 原声10,https://pul-tenm.gkykp.com/live/hd-en-1-4654851.m3u8?txSecret=7c9120d82ca848209e4bf9ef2b15ec85&txTime=6B2C37B8
+意大利超级 国米 vs 拉齐奥 - 高清2,https://hello.ooo0ooo.top/play/4654851.m3u8
+欧协杯,#genre#
+欧协杯 圣帕罗布哥斯 vs 托尔托纳 - 直播36,https://hello.ooo0ooo.top/live/3961663.m3u8
+欧协杯 圣帕罗布哥斯 vs 托尔托纳 - 原声21,https://pul-tenm.gkykp.com/live/sd-2-3961663.m3u8?txSecret=349b302b2736548c8ffe305b37770cb5&txTime=6B2C37B8
+欧协杯 圣帕罗布哥斯 vs 托尔托纳 - 高清36,https://hello.ooo0ooo.top/play/3961663.m3u8
+欧协杯 罗马SPQR vs 曼雷萨 - 直播9,https://hello.ooo0ooo.top/live/3944498.m3u8
+欧协杯 罗马SPQR vs 曼雷萨 - 原声23,https://pul-tenm.gkykp.com/live/sd-2-3944498.m3u8?txSecret=32895cb01a9ff68b8ab93daea1ae71b4&txTime=6B2C37B8
+欧协杯 罗马SPQR vs 曼雷萨 - 高清9,https://hello.ooo0ooo.top/play/3944498.m3u8
+欧篮联,#genre#
+欧篮联 博洛尼亚 vs 皇家马德里 - 直播37,https://hello.ooo0ooo.top/live/3926474.m3u8
+欧篮联 博洛尼亚 vs 皇家马德里 - 原声40,https://pul-tenm.gkykp.com/live/sd-2-3926474.m3u8?txSecret=8d8b13a39de371bf85efcc4ca86c0069&txTime=6B2C37B8
+欧篮联 博洛尼亚 vs 皇家马德里 - 高清37,https://hello.ooo0ooo.top/play/3926474.m3u8
+英甲,#genre#
+英甲 曼斯菲尔德 vs 莱顿东方 - 直播41,https://hello.ooo0ooo.top/live/4562465.m3u8
+英甲 曼斯菲尔德 vs 莱顿东方 - 原声22,https://pul-tenm.gkykp.com/live/sd-1-4562465.m3u8?txSecret=15675a109273613ec418fad57c82407b&txTime=6B2C37B8
+英甲 曼斯菲尔德 vs 莱顿东方 - 高清41,https://hello.ooo0ooo.top/play/4562465.m3u8
+葡超,#genre#
+葡超 葡萄牙体育 vs 埃斯托里尔 - 直播3,https://hello.ooo0ooo.top/live/4578284.m3u8
+葡超 葡萄牙体育 vs 埃斯托里尔 - 原声14,https://pul-tenm.gkykp.com/live/sd-1-4578284.m3u8?txSecret=082c1fa8b3ff63f764be39357d2e518e&txTime=6B2C37B8
+葡超 葡萄牙体育 vs 埃斯托里尔 - 高清3,https://hello.ooo0ooo.top/play/4578284.m3u8
 赛事回放,#genre#
-12-22 20:00 中NBL 贵州猛龙 vs 重庆苏科雄狮 (93-94) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/87fa47965001834833212282832/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=1868810c13b3eb9f12263cabd3fc6872
-12-22 20:00 印尼甲 杰帕拉 vs 佩西加雅加达 (1-4) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/640de3c65001834833378960418/playlist_eof.m3u8?t=6b2add79&us=b1e9d15544&sign=aba156d12d909e55c942dd4eb79ab155
-12-22 20:00 印尼甲 帕尔斯巴亚 vs 佩斯克谏义里 (0-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5ca3fc7e5001834833378604181/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=d1c3c703253b0c1130975acc9bfb5690
-12-22 20:00 泰超 曼谷联 vs 清莱联 (0-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e74d3275001834833379177616/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=07abef4b11ec7af86debf69616d7c255
-12-22 19:35 CBA 北京 vs 江苏 (98-86) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6c0d2b695001834833351769378/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=48bc0ae904ca888b396535a14487e87b
-12-22 19:35 CBA 北京 vs 江苏 (98-86) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e64275395001834833322168605/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=27b97040af215d3df3de0d4c3ed4644f
-12-22 19:35 CBA 吉林 vs 山东 (85-80) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/75db2cbe5001834833375627530/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=e9e730afb3c0a0eba7dd0b13654d680a
-12-22 19:35 CBA 吉林 vs 山东 (85-80) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6c0b0a455001834833351765729/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=b60bed33d2f952442749304612f17533
-12-22 19:30 土杯 科尼亚 vs 于姆拉尼耶体育 (2-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0e6a19665001834833384364972/playlist_eof.m3u8?t=6b2add34&us=93982c992c&sign=f1f31f20e61b511bb923ea4d5a552a47
-12-22 19:30 WCBA 河南豫光金铅女篮 vs 山西竹叶青酒女篮 (83-90) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/330326f15001834833323132821/playlist_eof.m3u8?t=6b2add3e&us=21dfaa929b&sign=ea2da76607a68bda947bb67e97dff9ec
-12-22 19:30 WCBA 河南豫光金铅女篮 vs 山西竹叶青酒女篮 (83-90) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9dc87ef85001834833202348706/playlist_eof.m3u8?t=6b2add3e&us=21dfaa929b&sign=53ee045afc0e1686f7bff82809e4ced4
-12-22 19:30 WCBA 石家庄英励女篮 vs 大连文体旅女篮 (76-81) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d865260a5001834833206602101/playlist_eof.m3u8?t=6b2add82&us=c7900564bd&sign=dce9a860c0868af4cbe74884a6a79b34
-12-22 19:30 WCBA 石家庄英励女篮 vs 大连文体旅女篮 (76-81) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1820a1bb5001834833350470448/playlist_eof.m3u8?t=6b2add82&us=c7900564bd&sign=c640d8b62860bda670076228cddf6e38
-12-22 19:30 WCBA 四川远达美乐女篮 vs 武汉盛帆黄鹤女篮 (84-81) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/876505d35001834833270910143/playlist_eof.m3u8?t=6b2addc8&us=233640ef36&sign=18b2eeed807b7f43b84ce6c98b09e2ac
-12-22 19:30 WCBA 四川远达美乐女篮 vs 武汉盛帆黄鹤女篮 (84-81) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/68494b3d5001834833375088204/playlist_eof.m3u8?t=6b2addc8&us=233640ef36&sign=ee77aec0a68d7763f0e7d93e759ef275
-12-22 19:30 WCBA 广西金海女篮 vs 福建金篮女篮 (63-102) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bc7e35865001834833383126689/playlist_eof.m3u8?t=6b2add3d&us=72e524faab&sign=5cf391eddc33995f73aae19d4cdc76b5
-12-22 19:30 WCBA 广西金海女篮 vs 福建金篮女篮 (63-102) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/787701ea5001834833375764189/playlist_eof.m3u8?t=6b2add3d&us=72e524faab&sign=c937d3b867cbc2e9c9137324d0f32644
-12-22 19:30 WCBA 陕西榆林天泽女篮 vs 贵州三力女篮 (84-58) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/35a131775001834833323273542/playlist_eof.m3u8?t=6b2addd4&us=4c2f18e5ea&sign=0781132c0e0b7afe0cfab954cbfcde5b
-12-22 19:30 WCBA 陕西榆林天泽女篮 vs 贵州三力女篮 (84-58) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/21bd519d5001834833374307814/playlist_eof.m3u8?t=6b2addd4&us=4c2f18e5ea&sign=f57514d1461045422ede33b80cda82fa
-12-22 19:30 WCBA 北京首钢园女篮 vs 浙江稠州银行女篮 (98-60) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f21f26b75001834833322692052/playlist_eof.m3u8?t=6b2adde3&us=696fe1d36a&sign=43c5f301a32199d6013765f829b2d975
-12-22 19:30 WCBA 北京首钢园女篮 vs 浙江稠州银行女篮 (98-60) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cd532f3b5001834833325184705/playlist_eof.m3u8?t=6b2adde3&us=696fe1d36a&sign=9582a902b269ac6ea164eec81105340e
-12-22 19:30 印度超 班加罗尔 vs 旁遮普 (0-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6c1b645b5001834833351772145/playlist_eof.m3u8?t=6b2addc4&us=f0cfb05ead&sign=95e63d10bb8ef2c118420a6630f58add
-12-22 19:00 葡U23 法鲁人体育U23 vs 佩纳菲耶尔U23 (1-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2043593d5001834833381030499/playlist_eof.m3u8?t=6b2add83&us=9b689f5979&sign=1244c796b4e69b93a6d9198bb067be67
-12-22 19:00 葡U23 波尔蒂芒人U23 vs 雷克索斯U23 (1-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ccdf07c25001834833264837282/playlist_eof.m3u8?t=6b2add96&us=33d8903173&sign=87e44c56071e7005581b7669c2a98395
-12-22 19:00 葡U23 布拉加U23 vs 埃什特雷拉U23 (1-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e85e09695001834833380948557/playlist_eof.m3u8?t=6b2addc5&us=9b0e44ee3c&sign=4a8fff7c87150f8eba9973dec982c6f2
-12-22 19:00 越南联 宁平FC vs 越电信体工 (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/87d9d4a25001834833372315795/playlist_eof.m3u8?t=6b2adcdb&us=5011b2b3b9&sign=2c389de344598edf94455573b6bc1c99
-12-22 19:00 泰超 罗勇 vs 四色菊联 (4-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8a411e295001834833372425989/playlist_eof.m3u8?t=6b2adcea&us=47e206e2d5&sign=3be92dff564ae4c5b8f152ea220fefd1
-12-22 18:00 韩篮甲 首尔三星雷电 vs 蔚山现代太阳神 (99-96) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e0d95dc35001834833373867315/playlist_eof.m3u8?t=6b2add21&us=764f758f38&sign=00b9b0be547e8d7c5a77a63d72e75bd6
-12-22 18:00 越南联 嘉莱黄英 vs 河静鸿岭 (1-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/91143f895001834833365991817/playlist_eof.m3u8?t=6b2addc6&us=50a6aa914c&sign=5a65441cde8376327aaa52f6d434c14f
-12-22 16:30 印尼甲 爪哇联 vs 斯莱曼 (3-3) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/138936985001834833329931302/playlist_eof.m3u8?t=6b2add33&us=1524c32050&sign=05322a4e78b143f8cb53caa1b0a22505
-12-22 16:30 印尼甲 爪哇联 vs 斯莱曼 (3-3) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/54b042b85001834833188165111/playlist_eof.m3u8?t=6b2add33&us=1524c32050&sign=be6c374840c718848fb89bea9753407d
-12-22 16:30 印尼甲 德瓦 vs 巴厘联 (1-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8c6948dd5001834833365790250/playlist_eof.m3u8?t=6b2addc7&us=a47e0b19ee&sign=75b7727f24b46bae875ea16b645fc988
-12-22 16:30 印尼甲 德瓦 vs 巴厘联 (1-1) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/72da10e35001834833310989094/playlist_eof.m3u8?t=6b2addc7&us=a47e0b19ee&sign=c1ee07266a6f6e8cf21733c4e4244819
-12-22 16:30 孟加拉杯 法基拉普尔年轻人 vs 乔塔格拉姆城 (0-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3f3db7b85001834833306053465/playlist_eof.m3u8?t=6b2add04&us=bcc3ce8af8&sign=3cc0fef094fe3820b8a6177024021941
-12-22 16:30 孟加拉杯 兄弟联盟 vs 富通FC (1-4) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3ef33c895001834833364725976/playlist_eof.m3u8?t=6b2add84&us=5f79ccae14&sign=dde879c6ec054ee5798d81224c7d6d6d
-12-22 16:30 孟加拉杯 阿巴哈尼 vs MFS拉汉马特 (2-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8bee6be35001834833365727085/playlist_eof.m3u8?t=6b2addc8&us=233640ef36&sign=2c41612a6a7926f0de548fce39fc1f1e
-12-22 16:30 印尼甲 永亚卡达 vs 加鲁达亚克萨 (3-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2e07da1d5001834833357234832/playlist_eof.m3u8?t=6b2add9f&us=347a24c623&sign=f5439f6b3598cae0593a5f7896533638
-12-22 16:30 印尼甲 永亚卡达 vs 加鲁达亚克萨 (3-1) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/675009025001834833249244179/playlist_eof.m3u8?t=6b2add9f&us=347a24c623&sign=f0fce9e5a23039515cf950b72a6cb110
-12-22 16:00 澳女篮 阿德莱德闪电女篮 vs 本迪高精灵女篮 (63-93) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/703bfb635001834833185287075/playlist_eof.m3u8?t=6b2adcdc&us=747101e801&sign=7e8b218a0b44c953f81dc68a4c47ef18
-12-22 16:00 澳女篮 阿德莱德闪电女篮 vs 本迪高精灵女篮 (63-93) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6fd0a7665001834833185229973/playlist_eof.m3u8?t=6b2adcdc&us=747101e801&sign=20fcf60721ff7243dac5c792672fd089
-12-22 14:30 澳NBL 新西兰破坏者 vs 布里斯班子弹 (98-86) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/213e11025001834833231849591/playlist_eof.m3u8?t=6b2addc9&us=4ceb46cbad&sign=108dcb0d1ef937d07eb0bbfb0b7bf431
-12-22 14:30 澳NBL 新西兰破坏者 vs 布里斯班子弹 (98-86) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b64523995001834833352608414/playlist_eof.m3u8?t=6b2addc9&us=4ceb46cbad&sign=ee54e67e6892d6a1c14731e583f9979f
-12-22 11:30 NBA 快船 vs 掘金 (88-126) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e01350b75001834833332702293/playlist_eof.m3u8?t=6b2add00&us=9869d89c6d&sign=42d4b5fea4f010cc4a41223ed0f70924
-12-22 11:30 NBA 快船 vs 掘金 (88-126) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1d2830305001834833333066102/playlist_eof.m3u8?t=6b2add00&us=9869d89c6d&sign=0c38e43b7e1587b9c338f9db901ad0de
-12-22 11:30 NBA 快船 vs 掘金 (88-126) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/29be289a5001834833279140029/playlist_eof.m3u8?t=6b2add00&us=9869d89c6d&sign=666fb71b9fc20829c927974fe33f79c7
-12-22 11:00 NBA 湖人 vs 步行者 (109-108) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0f04afc35001834833329754085/playlist_eof.m3u8?t=6b2addf1&us=197f839898&sign=4f9cb6e7e51ed15886ce60777ace8d0e
-12-22 11:00 NBA 湖人 vs 步行者 (109-108) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/555523dd5001834833276921433/playlist_eof.m3u8?t=6b2addf1&us=197f839898&sign=f3b63507c346b830af16e0fa4d9e0571
-12-22 11:00 NBA 湖人 vs 步行者 (109-108) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/311c14525001834833323095013/playlist_eof.m3u8?t=6b2addf1&us=197f839898&sign=ec5307d355bc48325f625e72b617c005
-12-22 10:00 NCAA 伊利诺州立大学 vs 贝尔蒙特大学 (75-67) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/598d3cd25001834833273043124/playlist_eof.m3u8?t=6b2addff&us=437fcdec0a&sign=cd2710f5f7be536791cfa240848cd6e5
-12-22 10:00 NCAA 蒙大拿大学 vs 普罗维登斯医疗技术学院 (97-52) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1895ba605001834833272590744/playlist_eof.m3u8?t=6b2adcec&us=d391e1c312&sign=18e7107c0dfeac2f288cf2c1e7bb5350
-12-22 09:00 NCAA 得州哥普斯克里斯分校 vs 史提夫奥斯汀州立大学 (81-78) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a5992a035001834833267208918/playlist_eof.m3u8?t=6b2addd5&us=4c8ecd08b8&sign=36026298d1dbef9f2f703f551fc60b6e
-12-22 09:00 NCAA 犹他河谷大学 vs 正义学院 (101-52) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/50d04e975001834833320341864/playlist_eof.m3u8?t=6b2adda0&us=3190020a1c&sign=4c6e22a7310e8b2f261b3a83cc7d391c
-12-22 09:00 NCAA 南印第安纳大学 vs 莱特州立大学湖滨分校 (107-62) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ee2d989f5001834833268041738/playlist_eof.m3u8?t=6b2addf5&us=b3037858ca&sign=8d750a7e9f6d032d38b0c8185676623a
-12-22 09:00 NCAA 德克萨斯大学 vs 普雷里维尤农工大学 (117-55) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6002413b5001834833147563270/playlist_eof.m3u8?t=6b2adcdd&us=24e9328496&sign=7fdf16e55d197d9fbb9f7dfbbb0be2b4
-12-22 09:00 NCAA 堪萨斯州立大学 vs 林登伍德 (89-62) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4e7f8d5e5001834833320249972/playlist_eof.m3u8?t=6b2add3a&us=3d3f3839f2&sign=a7ce3a9226da2856ed6667692a79608c
-12-22 09:00 NCAA 奥斯汀皮耶州立 vs 利普斯科姆勃大学 (86-78) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/95d940295001834833314200340/playlist_eof.m3u8?t=6b2add01&us=4783335be1&sign=436d18172278df4c5427eea829a8e806
-12-22 09:00 牙买超 阿内特加登斯 vs 竞技联队 (2-0) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d37375415001834833318654068/playlist_eof.m3u8?t=6b2addca&us=bad75e0b88&sign=7a9af0a28012f5ead3284f73ea929604
-12-22 09:00 NBA 马刺 vs 雄鹿 (118-103) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b3bdfbb85001834833311429354/playlist_eof.m3u8?t=6b2add01&us=4783335be1&sign=542f31135ea3d17ef375d1f9e1bcb780
-12-22 09:00 NBA 马刺 vs 雄鹿 (118-103) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6927191f5001834833266934711/playlist_eof.m3u8?t=6b2add01&us=4783335be1&sign=5cda7d665759b5749cb6f40c53c5d73b
-12-22 09:00 NBA 马刺 vs 雄鹿 (118-103) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bfe3fc7f5001834833271088706/playlist_eof.m3u8?t=6b2add01&us=4783335be1&sign=36a5526b2698fbbb225162bc3676faf1
-12-22 09:00 NBA 鹈鹕 vs 灰熊 (90-102) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0a64183e5001834833312873671/playlist_eof.m3u8?t=6b2add2e&us=05418744a4&sign=58669d7ef8e43a995da95a921f5d191b
-12-22 09:00 NBA 鹈鹕 vs 灰熊 (90-102) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5b06a17f5001834833266319336/playlist_eof.m3u8?t=6b2add2e&us=05418744a4&sign=6bdf786dadbfaebb0d8682e0ec62b1f1
-12-22 09:00 NBA 鹈鹕 vs 灰熊 (90-102) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/07a48d985001834833312717632/playlist_eof.m3u8?t=6b2add2e&us=05418744a4&sign=9372f9e7ca3f9435612bd2ab5ed64ec2
-12-22 09:00 NBA 森林狼 vs 太阳 (113-119) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f082c1195001834833268141722/playlist_eof.m3u8?t=6b2ade02&us=2cf402db7e&sign=1bb1536e13e86bc08e066f85a901fb56
-12-22 09:00 NBA 森林狼 vs 太阳 (113-119) - 超清中文1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b401ff145001834833311461462/playlist_eof.m3u8?t=6b2ade02&us=2cf402db7e&sign=66670eb473368d1bd9925833d786cc70
-12-22 09:00 NBA 森林狼 vs 太阳 (113-119) - 超清外语1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2028db5d5001834833143026768/playlist_eof.m3u8?t=6b2ade02&us=2cf402db7e&sign=79e3b05eed9f159371babe54513186c3
-12-22 08:30 NBA发展联盟 孟菲斯疾行 vs 首都前进 (115-94) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ecba0de25001834833315682791/playlist_eof.m3u8?t=6b2addd6&us=2a8d5ffae7&sign=af359553b42c515c2f60ddfe34dc7c28
-12-22 08:30 NCAA 东德克萨斯农工大学 vs 麦克尼斯州立 (69-78) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/620386eb5001834833310212541/playlist_eof.m3u8?t=6b2add1b&us=b77a6a82ae&sign=196e8fc2e17aa2c2ef346af524901f44
-12-22 08:30 NCAA 西北州立大学 vs 东南路易斯安纳大学 (81-55) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3b19ca7d5001834833309945034/playlist_eof.m3u8?t=6b2adcde&us=9689d704d0&sign=6fb423abe4029e0cd1b8afa18a5f22b5
+12-23 02:45 欧篮联 特拉维夫夏普尔 vs 贝尔格莱德游击 (101-90) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/69cba9b05001834833249368699/playlist_eof.m3u8?t=6b2b2b7d&us=30bff4823b&sign=50ac5d213a3ab68b103172d1b221b9dc
+12-23 02:30 篮冠联 沙龙维尔帕斯 vs 法尔科 (88-75) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/18d57a015001834833414874184/playlist_eof.m3u8?t=6b2b2b7d&us=30bff4823b&sign=da7717f94fea308b962fc41e3043ce37
+12-23 02:00 NCAA 肯塔基大学 vs 圣心大学 (91-66) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e4e14d995001834833427552431/playlist_eof.m3u8?t=6b2b2c07&us=f2f6fa1b19&sign=40bf46967372803fad0012f71f3bd1b3
+12-23 02:00 NCAA 中佛罗里达大学 vs 陶森大学 (83-48) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9181fa1c5001834833253763730/playlist_eof.m3u8?t=6b2b2c72&us=5a53017302&sign=42e21272eff2e637e0610d61a4111d22
+12-23 02:00 NCAA 新罕布什尔大学 vs 费尔菲尔德大学 (66-70) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1b3bef465001834833374076685/playlist_eof.m3u8?t=6b2b2b3e&us=09a58f9625&sign=c150833aeda407258b14dc078c0f055a
+12-23 02:00 欧协杯 阿里斯 vs 罗斯托克 (95-93) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/174e6bdd5001834833421596217/playlist_eof.m3u8?t=6b2b2bb1&us=7bc13431cf&sign=2aa05c03616a89f7efbfcbe604f455ca
+12-23 02:00 欧协杯 斯拉斯克 vs 开姆尼茨 (81-90) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fb74815b5001834833305434664/playlist_eof.m3u8?t=6b2b2bfe&us=80fece980d&sign=63e2f8b87de402e2ac561ddabdf88c85
+12-23 02:00 欧协杯 特伦托 vs 布尔格 (100-87) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c58f95ec5001834833257784289/playlist_eof.m3u8?t=6b2b2b87&us=3b0090b6e9&sign=38ae9e8b48f43ad77bace994a5c3b441
+12-23 02:00 埃及超 马哈拉 vs 阿拉伯建筑 (1-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6c5d85065001834833368499601/playlist_eof.m3u8?t=6b2b2b7e&us=d8b8460325&sign=d67a9ce0b5600e85ddbb3df7785eb47f
+12-23 02:00 埃及超 埃及国家银行 vs 阿尔卡纳 (2-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/64b9963c5001834833368106903/playlist_eof.m3u8?t=6b2b2bdd&us=e8ee3f94a1&sign=1c9442dfdc731a2f4d4c45fb2d93193d
+12-23 02:00 葡甲 波尔图B队 vs 葡萄牙体育B队 (1-2) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f9d9b9075001834833370859735/playlist_eof.m3u8?t=6b2b2b83&us=c41f021fac&sign=2bd3f6dcd5fe42b0af3e2fd215b80c79
+12-23 01:30 篮冠联 瓦雷泽 vs 穆尔西亚 (90-81) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/359e0d7d5001834833364324960/playlist_eof.m3u8?t=6b2b2b96&us=fef6a2cdad&sign=5903c578f2881b8de4d273156fe8d42c
+12-23 01:30 篮冠联 保罗沙 vs 佩里斯特里 (81-78) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/aad96b845001834833409734926/playlist_eof.m3u8?t=6b2b2b9a&us=0a2c8195b3&sign=0d40daae9dbe0187aa21ad2ad7b4bf28
+12-23 01:30 土杯 费内巴切 vs 埃尔津詹体育 (6-1) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2435d425001834833369184182/playlist_eof.m3u8?t=6b2b2c63&us=b883216e36&sign=4d0d19dd1927ec877aa7fd85abb8e9be
+12-23 01:00 欧篮联 贝西克塔斯 vs 费内巴切 (71-90) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/eb15129d5001834833244440784/playlist_eof.m3u8?t=6b2b2b88&us=20b2ea85b8&sign=8e3abe3fc4b810a07f45f8666c504916
+12-23 01:00 欧协杯 特彻哈萨斯 vs 巴尔坎 (92-90) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6ac543435001834833303829387/playlist_eof.m3u8?t=6b2b2c74&us=8540f61e7c&sign=7b654a1bdc947f2c615b931a820856fe
+12-23 01:00 篮冠联 巴库萨巴赫 vs 利杜禾斯 (99-109) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e84d585a5001834833237570406/playlist_eof.m3u8?t=6b2b2c33&us=0ce2e99c9c&sign=758c26258cb7664b85dd3bc106c070c7
+12-23 01:00 篮冠联 南泰尔 vs 特拉布宗体育 (91-84) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/639f60cc5001834833415795687/playlist_eof.m3u8?t=6b2b2b38&us=7068893a97&sign=b5ea17a4df2daa877a4e3b3a0451a06e
+12-23 01:00 欧协杯 内普图纳斯 vs 布杜克诺斯特 (75-96) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2da6ac25001834833416881257/playlist_eof.m3u8?t=6b2b2c8a&us=d4673d6976&sign=788113cd20b1e5c887e98aa13319a02c
+12-23 00:30 VTB 圣彼得堡泽尼特 vs 海参崴迪纳摩 (111-65) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/06dfafea5001834833360597686/playlist_eof.m3u8?t=6b2b2c47&us=0790c5f7db&sign=02352dbe2a6e5dfe73071d35138cca94
+12-23 00:00 欧协杯 巴赫斯塞希尔科勒吉 vs 波斯纳 (93-95) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f633163c5001834833400757715/playlist_eof.m3u8?t=6b2b2bdd&us=e8ee3f94a1&sign=e9ffb298a79c5e76bba97d2cc8eb5369
+12-23 00:00 VTB 莫斯科中央陆军 vs BC萨马拉 (94-75) - 高清回放1,https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/35525b2b5001834833357579294/playlist_eof.m3u8?t=6b2b2b35&us=f42c9284b3&sign=c2c1cfb4f7a6f8634b0603619533d548
 🇨🇳央卫视频道,#genre#
 CCTV1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 CCTV2,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
@@ -1937,33 +1869,22 @@ CTV Laughs CA,https://dvsxtm7eutazd.cloudfront.net/v1/manifest/3722c60a815c199d9
 Stingray DJAZZ,https://d1or3dijypy7w9.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fnc447z72mkdf/220c440a-5b8b-4760-b6fd-57ac5c97bcc8/3.m3u8
 Deluxe RAP DE,https://db7hpmv1jrjri.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m380ud5ckv9kb/b0ddd142-6bee-4a68-a804-7c42acd2fbe6/3.m3u8
 港澳台-电影剧集,#genre#
-POPC,https://hrtv.118138.xyz/hr/UE9QQw.m3u8
-THRILL,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
-TVB 粤语片,https://hrtv.118138.xyz/hr/VFZCIOeypOivreeJhw.m3u8
 TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
 TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
 TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
-东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
-东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
 中国电影,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
-壹电视电影,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
 天映电影,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
 天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
-民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
-爱尔达影剧,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5b2x5Ymn.m3u8
-纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
-靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
 靖洋戏剧,https://hrtv.118138.xyz/hr/6Z2W5rSL5oiP5Ymn.m3u8
+龙华电影,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
 龙华经典,https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
 港澳台-香港,#genre#
 HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
 HOY 77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
 HOY 78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
-RTHK 32,https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
-TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
 TVB 北京,https://hrtv.118138.xyz/hr/VFZCIOWMl-S6rA.m3u8
 TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
-TVB 星河,https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 TVBE,https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
 TVBJ1,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
 TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
@@ -1973,7 +1894,7 @@ TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
 TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
-TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
 TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
 TVB识叹,https://hrtv.118138.xyz/hr/VFZC6K-G5Y-5.m3u8
@@ -1988,40 +1909,26 @@ TVB金曲,https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
 NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
 NOW爆谷粤,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
-NOW财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
-RHK31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
-VIUTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
-VIUTV6,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
 三立iNEWS,https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
 东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
 中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
-中视,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
 中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 中视精彩,https://hrtv.118138.xyz/hr/5Lit6KeG57K-5b2p.m3u8
-亚洲旅游,https://hrtv.118138.xyz/hr/5Lqa5rSy5peF5ri4.m3u8
 公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
 创世电视,https://hrtv.118138.xyz/hr/5Yib5LiW55S16KeG.m3u8
-动物星球,https://hrtv.118138.xyz/hr/5Yqo54mp5pif55CD.m3u8
-华视,https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
 华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
 卫视中文,https://hrtv.118138.xyz/hr/5Y2r6KeG5Lit5paH.m3u8
-台视,https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
-台视新闻,https://hrtv.118138.xyz/hr/5Y-w6KeG5paw6Ze7.m3u8
 台视综合,https://hrtv.118138.xyz/hr/5Y-w6KeG57u85ZCI.m3u8
 台视财经,https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
 壹电视,https://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
 寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
 寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
-年代MUCH,https://hrtv.118138.xyz/hr/5bm05LujTVVDSA.m3u8
 年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
-民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+民视台湾,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
 民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
 民视旅游,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
 爱尔达日华,https://hrtv.118138.xyz/hr/54ix5bCU6L6-5pel5Y2O.m3u8
-爱尔达综合,https://hrtv.118138.xyz/hr/54ix5bCU6L6-57u85ZCI.m3u8
-纬来综合,https://hrtv.118138.xyz/hr/57qs5p2l57u85ZCI.m3u8
-纬来育乐,https://hrtv.118138.xyz/hr/57qs5p2l6IKy5LmQ.m3u8
 靖天国际,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
 靖天娱乐,https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
 靖天综合,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
@@ -2029,7 +1936,6 @@ VIUTV6,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
 非凡商业,https://hrtv.118138.xyz/hr/6Z2e5Yeh5ZWG5Lia.m3u8
 非凡新闻,https://hrtv.118138.xyz/hr/6Z2e5Yeh5paw6Ze7.m3u8
 龙华日韩,https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
-龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
 Общие,#genre#
 Первый канал FHD,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5GN37YRF8/2402/index.m3u8
 Первый канал HD orig,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5GN37YRF8/7253/index.m3u8
@@ -6194,7 +6100,147 @@ Sky History HD UK,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5
 Venera.TV Микки Маус,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5GN37YRF8/30179/index.m3u8
 Первый канал UHD,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5GN37YRF8/19241/index.m3u8
 НТВ UHD,http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/GFGDU5GN37YRF8/19405/index.m3u8
+央视,#genre#
+CCTV1综合,http://113.98.11.46:3000/608807420
+CCTV2财经,http://113.98.11.46:3000/631780532
+CCTV3综艺,http://113.98.11.46:3000/624878271
+CCTV4中文国际,http://113.98.11.46:3000/631780421
+CCTV5体育,http://113.98.11.46:3000/641886683
+CCTV5+体育赛事,http://113.98.11.46:3000/641886773
+CCTV6电影,http://113.98.11.46:3000/624878396
+CCTV7国防军事,http://113.98.11.46:3000/673168121
+CCTV8电视剧,http://113.98.11.46:3000/624878356
+CCTV9纪录,http://113.98.11.46:3000/673168140
+CCTV10科教,http://113.98.11.46:3000/624878405
+CCTV11戏曲,http://113.98.11.46:3000/667987558
+CCTV12社会与法,http://113.98.11.46:3000/673168185
+CCTV13新闻,http://113.98.11.46:3000/608807423
+CCTV14少儿,http://113.98.11.46:3000/624878440
+CCTV15音乐,http://113.98.11.46:3000/673168223
+CCTV17农业农村,http://113.98.11.46:3000/673168256
+CCTV4欧洲,http://113.98.11.46:3000/608807419
+CCTV4美洲,http://113.98.11.46:3000/608807416
+CGTN外语纪录,http://113.98.11.46:3000/609006487
+CGTN阿拉伯语,http://113.98.11.46:3000/609154345
+CGTN西班牙语,http://113.98.11.46:3000/609006450
+CGTN法语,http://113.98.11.46:3000/609006476
+CGTN俄语,http://113.98.11.46:3000/609006446
+老故事,http://113.98.11.46:3000/884121956
+发现之旅,http://113.98.11.46:3000/624878970
+CGTN,http://113.98.11.46:3000/609017205
+卫视,#genre#
+东方卫视,http://113.98.11.46:3000/651632648
+江苏卫视,http://113.98.11.46:3000/623899368
+广东卫视,http://113.98.11.46:3000/608831231
+北京卫视,http://113.98.11.46:3000/630287636
+辽宁卫视,http://113.98.11.46:3000/630291707
+河北卫视,http://113.98.11.46:3000/962042070
+江西卫视,http://113.98.11.46:3000/783847495
+河南卫视,http://113.98.11.46:3000/790187291
+陕西卫视,http://113.98.11.46:3000/738910838
+大湾区卫视,http://113.98.11.46:3000/608917627
+湖北卫视,http://113.98.11.46:3000/947472496
+吉林卫视,http://113.98.11.46:3000/947472500
+青海卫视,http://113.98.11.46:3000/947472506
+东南卫视,http://113.98.11.46:3000/849116810
+海南卫视,http://113.98.11.46:3000/947472502
+海峡卫视,http://113.98.11.46:3000/849119120
+中国农林卫视,http://113.98.11.46:3000/956904896
+兵团卫视,http://113.98.11.46:3000/956923145
+宁夏卫视,http://113.98.11.46:3000/738910535
+重庆卫视,http://113.98.11.46:3000/738910914
+三沙卫视,http://113.98.11.46:3000/961023778
+黑龙江卫视,http://113.98.11.46:3000/738906901
+地方,#genre#
+上视新闻综合,http://113.98.11.46:3000/651632657
+上视东方影视,http://113.98.11.46:3000/617290047
+上海第一财经,http://113.98.11.46:3000/608780988
+南京新闻综合频道,http://113.98.11.46:3000/838109047
+南京教科频道,http://113.98.11.46:3000/838153729
+南京十八频道,http://113.98.11.46:3000/838151753
+体育休闲频道,http://113.98.11.46:3000/626064707
+江苏城市频道,http://113.98.11.46:3000/626064714
+江苏国际,http://113.98.11.46:3000/626064674
+江苏教育,http://113.98.11.46:3000/628008321
+江苏影视频道,http://113.98.11.46:3000/626064697
+江苏综艺频道,http://113.98.11.46:3000/626065193
+公共新闻频道,http://113.98.11.46:3000/626064693
+盐城新闻综合,http://113.98.11.46:3000/639731825
+淮安新闻综合,http://113.98.11.46:3000/639731826
+泰州新闻综合,http://113.98.11.46:3000/639731818
+连云港新闻综合,http://113.98.11.46:3000/639731715
+宿迁新闻综合,http://113.98.11.46:3000/639731832
+徐州新闻综合,http://113.98.11.46:3000/639731747
+优漫卡通频道,http://113.98.11.46:3000/626064703
+南通新闻综合,http://113.98.11.46:3000/955227985
+宜兴新闻综合,http://113.98.11.46:3000/955227996
+溧水新闻综合,http://113.98.11.46:3000/639737327
+陕西银龄频道,http://113.98.11.46:3000/956909362
+陕西都市青春频道,http://113.98.11.46:3000/956909358
+陕西秦腔频道,http://113.98.11.46:3000/956909303
+陕西新闻资讯频道,http://113.98.11.46:3000/956909289
+财富天下,http://113.98.11.46:3000/956923159
+镇江新闻综合,http://113.98.11.46:3000/639731783
+海南广播电视总台新闻频道,http://113.98.11.46:3000/962067517
+海南广播电视总台自贸频道,http://113.98.11.46:3000/962045226
+海南广播电视总台社会与法频道,http://113.98.11.46:3000/962045223
+海南广播电视总台文旅频道,http://113.98.11.46:3000/962067526
+海南广播电视总台少儿频道,http://113.98.11.46:3000/962067523
+广东珠江频道,http://113.98.11.46:3000/639731952
+吉林生活频道,http://113.98.11.46:3000/968553133
+吉林综艺文化频道,http://113.98.11.46:3000/968553163
+吉林乡村频道,http://113.98.11.46:3000/968553176
+吉林影视频道,http://113.98.11.46:3000/968553184
+吉林都市频道,http://113.98.11.46:3000/968553190
+其他,#genre#
+赛事最经典,http://113.98.11.46:3000/646596895
+体坛名栏汇,http://113.98.11.46:3000/629943305
+四海钓鱼,http://113.98.11.46:3000/637444975
+陕西体育休闲频道,http://113.98.11.46:3000/956909356
+24小时城市联赛轮播台,http://113.98.11.46:3000/915512915
+武术世界,http://113.98.11.46:3000/958475359
+快乐垂钓,http://113.98.11.46:3000/961930263
+建党105周年巡礼,http://113.98.11.46:3000/713600957
+经典香港电影,http://113.98.11.46:3000/625703337
+新片放映厅,http://113.98.11.46:3000/619495952
+CHC影迷电影,http://113.98.11.46:3000/952383261
+CHC动作电影,http://113.98.11.46:3000/644368714
+CHC家庭影院,http://113.98.11.46:3000/644368373
+和美乡途轮播台,http://113.98.11.46:3000/713591450
+南方影视,http://113.98.11.46:3000/614961829
+CETV1,http://113.98.11.46:3000/923287154
+CETV2,http://113.98.11.46:3000/923287211
+CETV4,http://113.98.11.46:3000/923287339
+山东教育,http://113.98.11.46:3000/609154353
+书画频道,http://113.98.11.46:3000/968663920
+熊猫频道01高清,http://113.98.11.46:3000/609158151
+熊猫频道1,http://113.98.11.46:3000/608933610
+熊猫频道2,http://113.98.11.46:3000/608933640
+熊猫频道3,http://113.98.11.46:3000/608934619
+熊猫频道4,http://113.98.11.46:3000/608934721
+熊猫频道5,http://113.98.11.46:3000/608935104
+熊猫频道6,http://113.98.11.46:3000/608935797
+熊猫频道7,http://113.98.11.46:3000/609169286
+熊猫频道8,http://113.98.11.46:3000/609169287
+熊猫频道9,http://113.98.11.46:3000/609169226
+熊猫频道10,http://113.98.11.46:3000/609169285
+最强综艺趴,http://113.98.11.46:3000/629942228
+嘉佳卡通,http://113.98.11.46:3000/614952364
+经典动画大集合,http://113.98.11.46:3000/629942219
+新动力量创一流,http://113.98.11.46:3000/713589837
+中华特产,http://113.98.11.46:3000/959986618
+环球旅游,http://113.98.11.46:3000/958475356
+梨园频道,http://113.98.11.46:3000/961930369
 体育-昨天12-21,#genre#
+乒乓球欧冠 布拉格埃尔尼诺金球盘2-0打入8强 全场回放（王睿涓） 00:00,http://113.98.11.46:3000/970611046
+乒乓球欧冠 布拉格埃尔尼诺金球盘2-0打入8强 全场回放 00:00,http://113.98.11.46:3000/970614899
+英超 阿森纳VS曼联 全场回放（詹俊、张路、李国旭、郭小仙儿） 00:25,http://113.98.11.46:3000/970612116
+英超 阿森纳VS曼联 全场回放（娄一晨、徐阳、丁伟杰） 00:25,http://113.98.11.46:3000/970617920
+英超 阿森纳VS曼联 全场回放（石庆圣、刘越、姚安妮） 00:25,http://113.98.11.46:3000/970614885
+英超 阿森纳VS曼联 全场回放（陈凯冬、何辉） 00:25,http://113.98.11.46:3000/970614828
+英超 阿森纳VS曼联 全场回放（洪荒） 00:25,http://113.98.11.46:3000/970612023
+英超 阿森纳VS曼联 全场回放（AI智慧观赛） 00:25,http://113.98.11.46:3000/970612524
+英超 阿森纳VS曼联 全场回放（智能解说） 00:25,http://113.98.11.46:3000/970612538
 德甲 柏林联VS霍芬海姆 全场回放（赵宇） 00:15,http://113.98.11.46:3000/970610595
 意甲 热那亚VS乌迪内斯 全场回放（吴奕博） 00:45,http://113.98.11.46:3000/970611822
 意甲 热那亚VS乌迪内斯 全场回放（AI智慧观赛） 00:45,http://113.98.11.46:3000/970611852
@@ -6249,6 +6295,8 @@ CBA 北京控股VS浙江浙商证券 全场回放（邵化谦、苏群、季孟�
 CBA 北京控股VS浙江浙商证券 全场回放（周赫） 19:25,http://113.98.11.46:3000/970643108
 CBA 北京控股VS浙江浙商证券 全场回放（郭知昊） 19:25,http://113.98.11.46:3000/970643112
 CBA 北京控股VS浙江浙商证券 全场回放（赛场原声） 19:25,http://113.98.11.46:3000/970644346
+CBA 北京控股VS浙江浙商证券 全场回放 19:25,http://113.98.11.46:3000/970672062
+CBA 北京控股VS浙江浙商证券 全场回放 19:25,http://113.98.11.46:3000/970672069
 CBA 福建晋江文旅VS南京同曦宙光 全场回放（刘圳展） 19:25,http://113.98.11.46:3000/970643200
 CBA 福建晋江文旅VS南京同曦宙光 全场回放（洪荒） 19:25,http://113.98.11.46:3000/970643189
 CBA 福建晋江文旅VS南京同曦宙光 全场回放（王港） 19:25,http://113.98.11.46:3000/970643195
@@ -6308,56 +6356,47 @@ NBA 湖人VS步行者 全场回放（闽南语） 10:55,http://113.98.11.46:3000
 NBA 快船VS掘金 全场回放（王冠证、殷文玉） 11:25,http://113.98.11.46:3000/970660651
 NBA 快船VS掘金 全场回放（英文原声） 11:25,http://113.98.11.46:3000/970660507
 CBA经典赛事 2022-2023赛季第13轮 辽粤大战 全场回放：（孙博、霍楠、杨毅） 13:00,http://113.98.11.46:3000/755344367
-CBA经典赛事 2022-2023赛季第28轮 辽粤大战 解说 15:30,http://113.98.11.46:3000/970544320
-乒乓狂想 外协强手如云 共探谁是国乒男线最强劲敌 刘国正 程靖淇 徐晨皓 周冠达 17:00,http://113.98.11.46:3000/970524745
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 徐儒叶 18:00,http://113.98.11.46:3000/970432947
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 肖扬 18:00,http://113.98.11.46:3000/970432974
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 3号桌 18:00,http://113.98.11.46:3000/970660207
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 4号桌 18:00,http://113.98.11.46:3000/970660235
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 5号桌 18:00,http://113.98.11.46:3000/970660303
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 1号桌 18:00,http://113.98.11.46:3000/970432904
-全国乒乓球锦标赛 林高远迎左手对决 蒯曼PK王晓彤 2号桌 18:00,http://113.98.11.46:3000/970432931
-BWF 羽毛球经典回顾-总决赛小组赛 伪直播 18:00,http://113.98.11.46:3000/970442994
-NBA经典赛事 NBA精彩重播：76人vs黄蜂 庄宁宇 刘炜 陈正昊 18:00,http://113.98.11.46:3000/970627115
+全国青少年三大球运动会 女足 U18/1-8排位赛 陕西vs上海 2026全国青少年三大球运动会女足U18/1-8排位赛全场回放：陕西1:1上海（点球2:4）（赛场原声） 14:50,http://113.98.11.46:3000/970671247
+全国青少年三大球运动会 女足 U18/1-8排位赛 广东vs浙江 2026全国青少年三大球运动会女足U18/1-8排位赛全场回放：广东2:2浙江（点球1:3）（赛场原声） 14:50,http://113.98.11.46:3000/970667664
+U17女足亚洲杯 U17女足亚洲杯抽签仪式 全场回放（涂远） 14:55,http://113.98.11.46:3000/970465389
+CBA经典赛事 2022-2023赛季第28轮 辽粤大战 全场回放（杨健、霍楠、曾令旭、金佳悦） 15:30,http://113.98.11.46:3000/761800403
+NBA经典赛事 NBA精彩重播：76人vs黄蜂 全场回放（庄宁宇、刘炜、陈正昊、王羽希） 18:00,http://113.98.11.46:3000/970656170
 斯诺克 冠军联赛邀请赛第一小组循环赛 1号桌 19:00,http://113.98.11.46:3000/970547483
-斯诺克 冠军联赛邀请赛第一小组循环赛 2号桌 19:00,http://113.98.11.46:3000/970547545
 斯诺克 冠军联赛邀请赛第一小组循环赛 AI智慧观赛 19:00,http://113.98.11.46:3000/970547684
-WCBA 广西中桂金海VS晋江众腾 解说 19:20,http://113.98.11.46:3000/970206044
-WCBA 广西中桂金海VS晋江众腾 赛场原声 19:20,http://113.98.11.46:3000/970206083
-WCBA 石家庄英励VS大连文体旅 解说 19:20,http://113.98.11.46:3000/970206188
-WCBA 石家庄英励VS大连文体旅 赛场原声 19:20,http://113.98.11.46:3000/970206208
-WCBA 河南豫光金铅VS山西竹叶青酒 解说 19:20,http://113.98.11.46:3000/970206223
-WCBA 河南豫光金铅VS山西竹叶青酒 赛场原声 19:20,http://113.98.11.46:3000/970206255
-WCBA 北京首钢VS浙江稠州银行 赛场原声 19:20,http://113.98.11.46:3000/970206268
-WCBA 陕西榆林天泽VS贵州三力 赛场原声 19:20,http://113.98.11.46:3000/970205898
-WCBA 四川远达美乐VS武汉盛帆黄鹤 解说 19:20,http://113.98.11.46:3000/970206114
-WCBA 四川远达美乐VS武汉盛帆黄鹤 赛场原声 19:20,http://113.98.11.46:3000/970206131
-浙BA 永康VS富阳 赛场原声 19:30,http://113.98.11.46:3000/970623551
-CBA 长白山恩都里VS山东高速 邵化谦 孙悦 丁彦雨航 18:45,http://113.98.11.46:3000/970622814
-CBA 长白山恩都里VS山东高速 吉林主队 19:25,http://113.98.11.46:3000/970622828
-CBA 长白山恩都里VS山东高速 山东主队 19:25,http://113.98.11.46:3000/970622853
-CBA 长白山恩都里VS山东高速 赛场原声 19:25,http://113.98.11.46:3000/970622872
-CBA 北京首钢VS江苏肯帝亚 李天宇 刘炜 徐咏 18:45,http://113.98.11.46:3000/970622886
-CBA 北京首钢VS江苏肯帝亚 北京主队 19:25,http://113.98.11.46:3000/970622969
-CBA 北京首钢VS江苏肯帝亚 江苏主队 19:25,http://113.98.11.46:3000/970622985
-CBA 北京首钢VS江苏肯帝亚 赛场原声 19:25,http://113.98.11.46:3000/970623053
+WCBA 广西中桂金海VS晋江众腾 全场回放（赛场原声） 19:20,http://113.98.11.46:3000/970672697
+WCBA 广西中桂金海VS晋江众腾 全场回放（官方解说） 19:20,http://113.98.11.46:3000/970673144
+WCBA 石家庄英励VS大连文体旅 全场回放（赛场原声） 19:20,http://113.98.11.46:3000/970672635
+WCBA 石家庄英励VS大连文体旅 全场回放 19:20,http://113.98.11.46:3000/970673022
+WCBA 河南豫光金铅VS山西竹叶青酒 全场回放 19:20,http://113.98.11.46:3000/970673061
+WCBA 河南豫光金铅VS山西竹叶青酒 全场回放 19:20,http://113.98.11.46:3000/970673153
+WCBA 北京首钢VS浙江稠州银行 全场回放（赛场原声） 19:20,http://113.98.11.46:3000/970672506
+WCBA 陕西榆林天泽VS贵州三力 全场回放（赛场原声） 19:20,http://113.98.11.46:3000/970672548
+WCBA 四川远达美乐VS武汉盛帆黄鹤 全场回放 19:20,http://113.98.11.46:3000/970673148
+CBA 长白山恩都里VS山东高速 全场回放（邵化谦、孙悦、丁彦雨航） 19:25,http://113.98.11.46:3000/970672240
+CBA 长白山恩都里VS山东高速 全场回放（陈涛） 19:25,http://113.98.11.46:3000/970672152
+CBA 长白山恩都里VS山东高速 全场回放（王新通） 19:25,http://113.98.11.46:3000/970672147
+CBA 北京首钢VS江苏肯帝亚 全场回放（李天宇、刘炜、徐咏、魏欣怡） 19:25,http://113.98.11.46:3000/970672257
+CBA 北京首钢VS江苏肯帝亚 全场回放（贾磊） 19:25,http://113.98.11.46:3000/970672156
+CBA 北京首钢VS江苏肯帝亚 全场回放（田宏强） 19:25,http://113.98.11.46:3000/970672096
+CBA 北京首钢VS江苏肯帝亚 全场回放（赛场原声） 19:25,http://113.98.11.46:3000/970672331
 CBA经典赛事 2020-2021赛季总决赛G1 辽粤大战 解说 21:30,http://113.98.11.46:3000/970544353
-CBA 《球你别说了》杜兰特解约！？ 连睿 周鹏 马健 21:30,http://113.98.11.46:3000/970654611
 体育-明天12-23,#genre#
+中国围棋协会系列赛事 顶级赛事-围棋 解说 00:05,http://113.98.11.46:3000/970666049
 斯诺克 冠军联赛邀请赛第一小组循环赛 1号桌 00:30,http://113.98.11.46:3000/970547460
 斯诺克 冠军联赛邀请赛第一小组循环赛 2号桌 00:30,http://113.98.11.46:3000/970547533
 斯诺克 冠军联赛邀请赛第一小组循环赛 AI智慧观赛 00:30,http://113.98.11.46:3000/970547692
+短道速滑世界巡回赛 加拿大蒙特利尔站 25分钟版 解说 00:37,http://113.98.11.46:3000/970666255
 意超杯 国际米兰VS拉齐奥 刘腾 贺宇 03:45,http://113.98.11.46:3000/970483834
 意超杯 国际米兰VS拉齐奥 赛场原声 03:45,http://113.98.11.46:3000/970483882
+速度滑冰世界杯 荷兰海伦芬站 1 解说 07:30,http://113.98.11.46:3000/970666333
 NBA 奇才VS猛龙 罗森 07:55,http://113.98.11.46:3000/970520104
 NBA 奇才VS猛龙 英文原声 07:55,http://113.98.11.46:3000/970520145
 咪咕体育日报 undefined 咪咕体育日报 第280期 08:00,http://113.98.11.46:3000/969921244
 NBA 雷霆VS活塞 邵化谦 闫宇峰 08:45,http://113.98.11.46:3000/970520213
 NBA 雷霆VS活塞 英文原声 08:55,http://113.98.11.46:3000/970520236
-全国乒乓球锦标赛 男女单半决赛 周冠达 10:00,http://113.98.11.46:3000/970433092
-全国乒乓球锦标赛 男女单半决赛 张靖松 10:00,http://113.98.11.46:3000/970433071
-全国乒乓球锦标赛 男女单半决赛 1号桌 10:00,http://113.98.11.46:3000/970433012
-全国乒乓球锦标赛 男女单半决赛 2号桌 10:00,http://113.98.11.46:3000/970433034
+全国乒乓球锦标赛 蒯曼冲决赛席位 林高远PK向鹏 张靖松 周冠达 10:00,http://113.98.11.46:3000/970433071
+全国乒乓球锦标赛 蒯曼冲决赛席位 林高远PK向鹏 1号桌 10:00,http://113.98.11.46:3000/970433012
+全国乒乓球锦标赛 蒯曼冲决赛席位 林高远PK向鹏 2号桌 10:00,http://113.98.11.46:3000/970433034
 BWF 羽毛球经典回顾-总决赛小组赛 伪直播 10:00,http://113.98.11.46:3000/970443011
 NBA 勇士VS独行侠 孙博 霍楠 曾令旭 11:00,http://113.98.11.46:3000/970520279
 NBA 勇士VS独行侠 莫俊祺 11:25,http://113.98.11.46:3000/970520396
@@ -6375,9 +6414,9 @@ BWF 羽毛球经典回顾-总决赛小组赛 伪直播 14:00,http://113.98.11.46
 CBA经典赛事 中国篮球放映室：2023-2024赛季第43轮 辽粤大战 解说 15:30,http://113.98.11.46:3000/970544378
 全国青少年三大球运动会 男篮 1-4名排位赛 赛场原声 16:55,http://113.98.11.46:3000/970285960
 全国青少年三大球运动会 女篮 1/4淘汰赛 赛场原声 16:55,http://113.98.11.46:3000/970286046
+东亚超级联赛 长崎维尔卡VS台北富邦勇士 孔德昕 17:50,http://113.98.11.46:3000/970652160
 东亚超级联赛 长崎维尔卡VS台北富邦勇士 英文解说 17:50,http://113.98.11.46:3000/968075484
 东亚超级联赛 长崎维尔卡VS台北富邦勇士 赛场原声 17:50,http://113.98.11.46:3000/968075496
-东亚超级联赛 长崎维尔卡VS台北富邦勇士 孔德昕 17:50,http://113.98.11.46:3000/970652160
 全国乒乓球锦标赛 男女单决赛 徐晨皓 18:00,http://113.98.11.46:3000/970433134
 全国乒乓球锦标赛 男女单决赛 赛场原声 18:00,http://113.98.11.46:3000/970433107
 BWF 羽毛球经典回顾-总决赛小组赛 伪直播 18:00,http://113.98.11.46:3000/970443062
@@ -14825,7 +14864,6 @@ GRTN生活频道,https://kai.xiangz.qzz.io/xiang/php12.2/guangdong.php?id=102
 红牛REDBULL TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 环球电视,http://utv1.hqtvzb.com:9999/hls/world.m3u8
 吉祥新闻,https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/da805d8d77a24db8aaa62328eb6d874e/index.m3u8
-其他,#genre#
 都市青春,http://gxlive.snrtv.com/sx2-SD.m3u8
 发现之旅,http://106.52.119.159:1234/624878970
 反转星球,https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/3ccdecc7d6e341c1920ad4eac5d82f38/1200.m3u8
