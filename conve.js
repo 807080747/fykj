@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========在这里添加所有源，txt、m3u都支持=========
 const SOURCE_LIST = [
   {
-    url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
+    url: ""
   },
    {
     url: "http://iptv.910501.xyz/"
@@ -14,7 +14,7 @@ const SOURCE_LIST = [
   }, 
   
   {
-    url: "1111111"
+    url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
   }, 
   {
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
